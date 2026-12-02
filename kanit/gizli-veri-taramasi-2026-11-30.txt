@@ -1,0 +1,23 @@
+﻿# gitleaks 8.30.1, 2026-11-30T16:39:44, commit e3bd46e
+# Bulunan degerler --redact ile gizlenir; sahte ornek/test degerleri .gitleaksignore icinde (proxy/.dev.vars.example, proxy/test/helpers.js).
+--- gitleaks git . (tum git gecmisi):
+gitleaks.exe : 4:39PM INF 6 commits scanned.
+At line:1 char:448
++ ... $v=(& $gl version); $a=(& $gl git . --redact --no-banner 2>&1 | Out-S ...
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (4:39PM INF 6 commits scanned.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+4:39PM INF scanned ~9121597 bytes (9.12 MB) in 4.23s
+4:39PM INF no leaks found
+
+--- gitleaks dir . (calisma klasoru):
+gitleaks.exe : 4:39PM INF scanned ~218014977 bytes (218.01 MB) in 9.88s
+At line:1 char:505
++ ... 2>&1 | Out-String); $b=(& $gl dir . --redact --no-banner 2>&1 | Out-S ...
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (4:39PM INF scan...01 MB) in 9.88s:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+4:39PM INF no leaks found
+

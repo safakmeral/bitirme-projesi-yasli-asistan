@@ -1,0 +1,149 @@
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:processResources NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :speech:preBuild UP-TO-DATE
+> Task :speech:preDebugBuild UP-TO-DATE
+> Task :speech:processDebugNavigationResources
+> Task :speech:writeDebugAarMetadata
+> Task :app:processDebugNavigationResources
+> Task :app:generateDebugResValues
+> Task :app:compileDebugNavigationResources
+> Task :speech:generateDebugResValues
+> Task :speech:generateDebugResources
+> Task :app:checkDebugAarMetadata
+> Task :speech:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :speech:extractDeepLinksDebug
+> Task :speech:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :speech:javaPreCompileDebug
+> Task :speech:compileDebugLibraryResources
+> Task :speech:processDebugManifest
+> Task :speech:parseDebugLocalResources
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:processDebugManifestForPackage
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:buildKotlinToolingMetadata
+
+> Task :app:preReleaseBuild
+UYARI (G-30, KVKK): Aydınlatma metnindeki veri sorumlusu bilgisi eksik: [VERI_SORUMLUSU_AD, ILETISIM]. app/veri-sorumlusu.properties dosyasını doldurun (docs/KURULUM-SON.md).
+
+> Task :app:generateReleaseBuildConfig
+> Task :speech:preReleaseBuild UP-TO-DATE
+> Task :speech:writeReleaseAarMetadata
+> Task :speech:generateDebugRFile
+> Task :speech:processReleaseNavigationResources
+> Task :app:processReleaseNavigationResources
+> Task :app:compileReleaseNavigationResources
+> Task :app:generateReleaseResValues
+> Task :app:checkReleaseAarMetadata
+> Task :speech:generateReleaseResValues
+> Task :speech:generateReleaseResources
+> Task :speech:packageReleaseResources
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:processDebugResources
+> Task :app:packageReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:parseReleaseLocalResources
+> Task :app:extractDeepLinksRelease
+> Task :speech:extractDeepLinksRelease
+> Task :speech:parseReleaseLocalResources
+> Task :speech:processReleaseManifest
+> Task :app:mergeReleaseResources
+> Task :speech:javaPreCompileRelease
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :speech:generateReleaseRFile
+> Task :app:preReleaseUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileReleaseUnitTest
+> Task :app:javaPreCompileRelease
+> Task :core:processTestResources
+> Task :speech:preDebugUnitTestBuild UP-TO-DATE
+> Task :speech:preReleaseUnitTestBuild UP-TO-DATE
+> Task :speech:javaPreCompileDebugUnitTest
+> Task :speech:generateDebugUnitTestStubRFile
+> Task :speech:generateReleaseUnitTestStubRFile
+> Task :speech:javaPreCompileReleaseUnitTest
+> Task :app:processReleaseManifestForPackage
+> Task :app:processReleaseResources
+> Task :core:compileKotlin
+> Task :core:compileJava NO-SOURCE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar
+
+> Task :speech:compileReleaseKotlin
+w: file:///%USERPROFILE%/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/tts/AndroidTtsBackend.kt:131:39 'static field KEY_FEATURE_NETWORK_SYNTHESIS: String' is deprecated. Deprecated in Java.
+w: file:///%USERPROFILE%/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/whisper/WhisperEngine.kt:137:22 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :speech:compileDebugKotlin
+w: file:///%USERPROFILE%/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/tts/AndroidTtsBackend.kt:131:39 'static field KEY_FEATURE_NETWORK_SYNTHESIS: String' is deprecated. Deprecated in Java.
+w: file:///%USERPROFILE%/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/whisper/WhisperEngine.kt:137:22 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :speech:compileReleaseJavaWithJavac NO-SOURCE
+> Task :speech:compileDebugJavaWithJavac NO-SOURCE
+> Task :speech:processDebugJavaRes
+> Task :speech:bundleLibCompileToJarDebug
+> Task :speech:bundleLibRuntimeToJarDebug
+> Task :speech:bundleLibCompileToJarRelease
+> Task :speech:processReleaseJavaRes
+> Task :speech:bundleLibRuntimeToJarRelease
+
+> Task :core:compileTestKotlin
+w: file:///%USERPROFILE%/Desktop/muratproje/core/src/test/kotlin/tr/yasliasistan/core/masking/CorpusLeaks.kt:15:57 Unchecked cast of 'Any?' to 'Map<String, Any?>?'.
+w: file:///%USERPROFILE%/Desktop/muratproje/core/src/test/kotlin/tr/yasliasistan/core/screen/ScreenFixtures.kt:25:27 Unchecked cast of 'Any?' to 'Map<String, Any?>?'.
+
+> Task :core:compileTestJava NO-SOURCE
+> Task :core:testClasses
+> Task :speech:compileDebugUnitTestKotlin
+> Task :speech:compileReleaseUnitTestKotlin
+> Task :core:test
+> Task :speech:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :speech:processDebugUnitTestJavaRes
+> Task :speech:testDebugUnitTest
+> Task :speech:compileReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :speech:processReleaseUnitTestJavaRes
+> Task :speech:testReleaseUnitTest
+> Task :speech:test
+> Task :app:kspReleaseKotlin
+> Task :app:kspDebugKotlin
+
+> Task :app:compileDebugKotlin
+w: file:///%USERPROFILE%/Desktop/muratproje/app/src/main/java/tr/yasliasistan/app/accessibility/NodeTreeCopier.kt:53:28 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileReleaseKotlin
+w: file:///%USERPROFILE%/Desktop/muratproje/app/src/main/java/tr/yasliasistan/app/accessibility/NodeTreeCopier.kt:53:28 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:processReleaseJavaRes
+> Task :app:bundleReleaseClassesToRuntimeJar
+> Task :app:bundleReleaseClassesToCompileJar
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:kspReleaseUnitTestKotlin
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:compileReleaseUnitTestKotlin
+> Task :app:testDebugUnitTest
+> Task :app:compileReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processReleaseUnitTestJavaRes
+> Task :app:testReleaseUnitTest
+> Task :app:test
+
+BUILD SUCCESSFUL in 1m 21s
+102 actionable tasks: 102 executed

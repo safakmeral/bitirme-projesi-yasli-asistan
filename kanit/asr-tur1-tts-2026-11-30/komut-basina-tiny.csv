@@ -1,0 +1,41 @@
+kimlik,referans,temiz_hata,temiz_kelime,temiz_dogru,gurultulu_hata,gurultulu_kelime,gurultulu_dogru
+k01,"Ayarları aç",2,2,0,4,2,0
+k02,"WhatsApp'ı aç",2,2,0,2,2,0
+k03,"Kamerayı aç",1,2,0,2,2,0
+k04,"Galeriyi aç ve son fotoğrafı göster",2,6,0,6,6,0
+k05,"Ayşe'yi ara",2,2,0,2,2,0
+k06,"Mehmet'e mesaj gönder",2,3,0,3,3,0
+k07,"Kızıma mesaj yaz, akşam yemeğe geliyorum de",0,7,1,7,7,0
+k08,"Oğlumu görüntülü ara",3,3,0,5,3,0
+k09,"Fatma Teyze'ye sesli mesaj gönder",2,5,0,5,5,0
+k10,"Son gelen mesajı oku",1,4,0,4,4,0
+k11,"Ekranın parlaklığını biraz artır lütfen",1,5,0,5,5,0
+k12,"Yazıları büyüt",0,2,1,2,2,0
+k13,"Sesi kıs",2,2,0,1,2,0
+k14,"Zil sesini aç",2,3,0,3,3,0
+k15,"Wi-Fi'yi kapat",3,3,0,3,3,0
+k16,"Bluetooth'u aç",2,2,0,2,2,0
+k17,"Fener'i yak",2,2,0,2,2,0
+k18,"Yarın sabah yedide alarm kur",3,5,0,6,5,0
+k19,"Saat on beş otuzda ilacımı hatırlat",4,4,0,4,4,0
+k20,"Beş dakika sonra beni uyar",3,5,0,4,5,0
+k21,"Bugün hava nasıl olacak",3,4,0,3,4,0
+k22,"Saat kaç",0,2,1,2,2,0
+k23,"Bugün günlerden ne",0,3,1,3,3,0
+k24,"Sıfır beş yüz elli beş, yüz on bir, yirmi iki, otuz üç numarayı ara",5,3,0,12,3,0
+k25,"Telefonumun şarjı yüzde kaç",2,4,0,4,4,0
+k26,"Ali'nin numarasını kaydet",2,3,0,4,3,0
+k27,"Rehberde Zeynep'i bul",5,3,0,5,3,0
+k28,"Son aramaları göster",0,3,1,0,3,1
+k29,"Cevapsız aramaları göster",2,3,0,3,3,0
+k30,"WhatsApp'ta Hasan'a fotoğraf gönder",2,4,0,4,4,0
+k31,"Bu nasıl yapılır, bana göster",1,5,0,4,5,0
+k32,"Ben yapayım, sen bana yol göster",0,6,1,4,6,0
+k33,"Sen yap",2,2,0,3,2,0
+k34,"Bu düğme ne işe yarıyor",4,5,0,5,5,0
+k35,"Neden bunu yaptın",0,3,1,3,3,0
+k36,"Baştan anlat",1,2,0,1,2,0
+k37,"Tamam, hatırladım",0,2,1,2,2,0
+k38,"Evet, onaylıyorum",0,2,1,2,2,0
+k39,"Hayır, vazgeç",0,2,1,1,2,0
+k40,"Dur",1,1,0,4,1,0

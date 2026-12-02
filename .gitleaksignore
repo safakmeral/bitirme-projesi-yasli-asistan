@@ -1,0 +1,10 @@
+# Sahte değerler: örnek yer tutucu ve test sabiti (gerçek anahtar değil)
+3991889ef7517a7af4427b7bc530a5acb1a856de:proxy/.dev.vars.example:generic-api-key:5
+3991889ef7517a7af4427b7bc530a5acb1a856de:proxy/test/helpers.js:generic-api-key:6
+proxy/.dev.vars.example:generic-api-key:5
+proxy/test/helpers.js:generic-api-key:6
+# UD-4 D-1: testapp sahte parola sabiti (G-29 ölçümü) ve denetim belgesindeki alıntısı; gerçek sır değil
+edc72948d2c8caa67e161e26e82a547c84efc8a5:testapp/src/main/java/tr/yasliasistan/testapp/Ekranlar.kt:generic-api-key:186
+testapp/src/main/java/tr/yasliasistan/testapp/Ekranlar.kt:generic-api-key:186
+31c6daf3fd7e90975dfaebc98a755fd1af044607:docs/denetim/UD-4.md:generic-api-key:29
+docs/denetim/UD-4.md:generic-api-key:31

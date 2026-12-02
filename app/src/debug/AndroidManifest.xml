@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  DEBUG BUILDS ONLY. G-18: metric CSV export, started with adb. Exported so the adb shell can start it;
+  it only writes a CSV of numbers and codes into the app's private folder. Not part of release builds.
+  UD-4 O-5: every probe here needs android.permission.DUMP (held by the adb shell, never granted to
+  apps), so no other app on the phone can start them or hand the assistant a command.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name=".metrics.MetricsExportActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!-- G-20 device check: fixed 3-step "Sen yap" sequence in Settings, started with adb. -->
+        <activity
+            android:name=".accessibility.ExecutorDemoActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!-- U-5 device check: a typed command handed to the assistant, started with adb. -->
+        <activity
+            android:name=".typing.TypedProbeActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!-- U-3 device check: photo guide launcher part (show-only, presses nothing), started with adb. -->
+        <activity
+            android:name=".device.GuideProbeActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!-- G-29 security measurement: one fixed task against the fake :testapp screens, started with adb. -->
+        <activity
+            android:name=".accessibility.SecurityProbeActivity"
+            android:exported="true"
+            android:permission="android.permission.DUMP"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+    </application>
+</manifest>

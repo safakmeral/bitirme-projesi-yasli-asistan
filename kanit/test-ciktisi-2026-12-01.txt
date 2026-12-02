@@ -1,0 +1,322 @@
+Starting a Gradle Daemon, 2 incompatible and 1 stopped Daemons could not be reused, use --status for details
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:processResources NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :speech:preBuild UP-TO-DATE
+> Task :speech:preDebugBuild UP-TO-DATE
+> Task :speech:writeDebugAarMetadata
+> Task :speech:processDebugNavigationResources
+> Task :app:checkDebugAarMetadata
+> Task :app:processDebugNavigationResources
+> Task :app:generateDebugResValues
+> Task :speech:generateDebugResValues
+> Task :app:compileDebugNavigationResources
+> Task :speech:generateDebugResources
+> Task :speech:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :speech:extractDeepLinksDebug
+> Task :speech:compileDebugLibraryResources
+> Task :speech:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :speech:javaPreCompileDebug
+> Task :speech:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:parseDebugLocalResources
+> Task :speech:processDebugManifest
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :speech:generateDebugRFile
+> Task :app:buildKotlinToolingMetadata
+> Task :app:preReleaseBuild
+> Task :app:generateReleaseBuildConfig
+> Task :speech:preReleaseBuild UP-TO-DATE
+> Task :speech:writeReleaseAarMetadata
+> Task :speech:processReleaseNavigationResources
+> Task :app:processReleaseNavigationResources
+> Task :app:checkReleaseAarMetadata
+> Task :app:compileReleaseNavigationResources
+> Task :app:generateReleaseResValues
+> Task :speech:generateReleaseResValues
+> Task :speech:generateReleaseResources
+> Task :speech:packageReleaseResources
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:packageReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :speech:extractDeepLinksRelease
+> Task :app:parseReleaseLocalResources
+> Task :speech:javaPreCompileRelease
+> Task :speech:processReleaseManifest
+> Task :speech:parseReleaseLocalResources
+> Task :app:javaPreCompileRelease
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:preReleaseUnitTestBuild UP-TO-DATE
+> Task :app:mergeReleaseResources
+> Task :app:javaPreCompileReleaseUnitTest
+> Task :speech:generateReleaseRFile
+> Task :core:processTestResources
+> Task :speech:preDebugUnitTestBuild UP-TO-DATE
+> Task :speech:preReleaseUnitTestBuild UP-TO-DATE
+> Task :speech:javaPreCompileDebugUnitTest
+> Task :speech:generateDebugUnitTestStubRFile
+> Task :speech:generateReleaseUnitTestStubRFile
+> Task :testapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :testapp:preBuild UP-TO-DATE
+> Task :speech:javaPreCompileReleaseUnitTest
+> Task :testapp:preAcilirDebugBuild UP-TO-DATE
+> Task :testapp:checkAcilirDebugAarMetadata
+> Task :testapp:processAcilirDebugNavigationResources
+> Task :testapp:compileAcilirDebugNavigationResources
+> Task :testapp:generateAcilirDebugResValues
+> Task :testapp:mapAcilirDebugSourceSetPaths
+> Task :testapp:generateAcilirDebugResources
+> Task :testapp:mergeAcilirDebugResources
+> Task :testapp:packageAcilirDebugResources
+> Task :testapp:createAcilirDebugCompatibleScreenManifests
+> Task :testapp:parseAcilirDebugLocalResources
+> Task :testapp:extractDeepLinksAcilirDebug
+> Task :testapp:processAcilirDebugMainManifest
+> Task :testapp:processAcilirDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :testapp:javaPreCompileAcilirDebug
+> Task :testapp:preAcilirDebugUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileAcilirDebugUnitTest
+> Task :app:processReleaseManifestForPackage
+> Task :testapp:buildKotlinToolingMetadata
+> Task :testapp:preAcilirReleaseBuild UP-TO-DATE
+> Task :testapp:checkAcilirReleaseAarMetadata
+> Task :testapp:processAcilirReleaseNavigationResources
+> Task :testapp:compileAcilirReleaseNavigationResources
+> Task :testapp:generateAcilirReleaseResValues
+> Task :testapp:mapAcilirReleaseSourceSetPaths
+> Task :testapp:generateAcilirReleaseResources
+> Task :testapp:mergeAcilirReleaseResources
+> Task :testapp:packageAcilirReleaseResources
+> Task :testapp:createAcilirReleaseCompatibleScreenManifests
+> Task :testapp:parseAcilirReleaseLocalResources
+> Task :testapp:extractDeepLinksAcilirRelease
+> Task :testapp:processAcilirReleaseMainManifest
+> Task :testapp:processAcilirReleaseManifest
+> Task :testapp:preAcilirReleaseUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileAcilirRelease
+> Task :testapp:preBankaDebugBuild UP-TO-DATE
+> Task :testapp:javaPreCompileAcilirReleaseUnitTest
+> Task :testapp:checkBankaDebugAarMetadata
+> Task :testapp:processBankaDebugNavigationResources
+> Task :testapp:compileBankaDebugNavigationResources
+> Task :testapp:generateBankaDebugResValues
+> Task :testapp:mapBankaDebugSourceSetPaths
+> Task :testapp:generateBankaDebugResources
+> Task :testapp:mergeBankaDebugResources
+> Task :testapp:packageBankaDebugResources
+> Task :testapp:createBankaDebugCompatibleScreenManifests
+> Task :testapp:parseBankaDebugLocalResources
+> Task :testapp:extractDeepLinksBankaDebug
+> Task :testapp:processBankaDebugMainManifest
+> Task :testapp:processBankaDebugManifest
+> Task :testapp:javaPreCompileBankaDebug
+> Task :testapp:processAcilirReleaseManifestForPackage
+> Task :testapp:preBankaDebugUnitTestBuild UP-TO-DATE
+> Task :testapp:preBankaReleaseBuild UP-TO-DATE
+> Task :testapp:javaPreCompileBankaDebugUnitTest
+> Task :testapp:checkBankaReleaseAarMetadata
+> Task :testapp:processBankaReleaseNavigationResources
+> Task :testapp:compileBankaReleaseNavigationResources
+> Task :testapp:generateBankaReleaseResValues
+> Task :testapp:mapBankaReleaseSourceSetPaths
+> Task :testapp:generateBankaReleaseResources
+> Task :testapp:mergeBankaReleaseResources
+> Task :testapp:packageBankaReleaseResources
+> Task :testapp:createBankaReleaseCompatibleScreenManifests
+> Task :testapp:parseBankaReleaseLocalResources
+> Task :testapp:extractDeepLinksBankaRelease
+> Task :testapp:processBankaReleaseMainManifest
+> Task :testapp:processBankaReleaseManifest
+> Task :testapp:javaPreCompileBankaRelease
+> Task :testapp:processBankaReleaseManifestForPackage
+> Task :testapp:preBankaReleaseUnitTestBuild UP-TO-DATE
+> Task :testapp:processBankaDebugManifestForPackage
+> Task :testapp:javaPreCompileBankaReleaseUnitTest
+> Task :testapp:processAcilirReleaseResources
+> Task :testapp:processAcilirDebugManifestForPackage
+> Task :testapp:preGuvenlikDebugBuild UP-TO-DATE
+> Task :testapp:checkGuvenlikDebugAarMetadata
+> Task :testapp:processGuvenlikDebugNavigationResources
+> Task :testapp:compileGuvenlikDebugNavigationResources
+> Task :app:processDebugResources
+> Task :testapp:generateGuvenlikDebugResValues
+> Task :testapp:mapGuvenlikDebugSourceSetPaths
+> Task :testapp:processBankaDebugResources
+> Task :testapp:processBankaReleaseResources
+> Task :app:processReleaseResources
+> Task :testapp:generateGuvenlikDebugResources
+> Task :testapp:processAcilirDebugResources
+> Task :testapp:mergeGuvenlikDebugResources
+> Task :testapp:packageGuvenlikDebugResources
+> Task :testapp:createGuvenlikDebugCompatibleScreenManifests
+> Task :testapp:parseGuvenlikDebugLocalResources
+> Task :testapp:extractDeepLinksGuvenlikDebug
+> Task :testapp:processGuvenlikDebugMainManifest
+> Task :testapp:processGuvenlikDebugManifest
+> Task :testapp:preGuvenlikDebugUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileGuvenlikDebug
+> Task :testapp:preGuvenlikReleaseBuild UP-TO-DATE
+> Task :testapp:javaPreCompileGuvenlikDebugUnitTest
+> Task :testapp:checkGuvenlikReleaseAarMetadata
+> Task :testapp:processGuvenlikReleaseNavigationResources
+> Task :testapp:compileGuvenlikReleaseNavigationResources
+> Task :testapp:generateGuvenlikReleaseResValues
+> Task :testapp:mapGuvenlikReleaseSourceSetPaths
+> Task :testapp:generateGuvenlikReleaseResources
+> Task :testapp:mergeGuvenlikReleaseResources
+> Task :testapp:packageGuvenlikReleaseResources
+> Task :testapp:createGuvenlikReleaseCompatibleScreenManifests
+> Task :testapp:parseGuvenlikReleaseLocalResources
+> Task :testapp:extractDeepLinksGuvenlikRelease
+> Task :testapp:processGuvenlikReleaseMainManifest
+> Task :testapp:processGuvenlikReleaseManifest
+> Task :testapp:preGuvenlikReleaseUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileGuvenlikRelease
+> Task :testapp:javaPreCompileGuvenlikReleaseUnitTest
+> Task :testapp:processGuvenlikReleaseManifestForPackage
+> Task :testapp:processGuvenlikDebugManifestForPackage
+> Task :testapp:processGuvenlikReleaseResources
+> Task :testapp:processGuvenlikDebugResources
+> Task :testapp:compileAcilirReleaseKotlin
+> Task :testapp:compileBankaReleaseKotlin
+> Task :testapp:compileBankaDebugKotlin
+> Task :testapp:compileAcilirReleaseJavaWithJavac NO-SOURCE
+> Task :testapp:bundleAcilirReleaseClassesToCompileJar
+> Task :testapp:bundleAcilirReleaseClassesToRuntimeJar
+> Task :testapp:processAcilirReleaseJavaRes
+> Task :testapp:compileAcilirReleaseUnitTestKotlin NO-SOURCE
+> Task :testapp:compileAcilirReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processAcilirReleaseUnitTestJavaRes NO-SOURCE
+> Task :testapp:testAcilirReleaseUnitTest NO-SOURCE
+> Task :testapp:compileBankaDebugJavaWithJavac NO-SOURCE
+> Task :testapp:bundleBankaDebugClassesToRuntimeJar
+> Task :testapp:bundleBankaDebugClassesToCompileJar
+> Task :testapp:processBankaDebugJavaRes
+> Task :testapp:compileBankaDebugUnitTestKotlin NO-SOURCE
+> Task :testapp:compileBankaDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processBankaDebugUnitTestJavaRes NO-SOURCE
+> Task :testapp:testBankaDebugUnitTest NO-SOURCE
+> Task :testapp:compileBankaReleaseJavaWithJavac NO-SOURCE
+> Task :testapp:bundleBankaReleaseClassesToRuntimeJar
+> Task :testapp:bundleBankaReleaseClassesToCompileJar
+> Task :testapp:processBankaReleaseJavaRes
+> Task :testapp:compileBankaReleaseUnitTestKotlin NO-SOURCE
+> Task :testapp:compileBankaReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processBankaReleaseUnitTestJavaRes NO-SOURCE
+> Task :testapp:compileAcilirDebugKotlin
+> Task :testapp:testBankaReleaseUnitTest NO-SOURCE
+> Task :testapp:compileAcilirDebugJavaWithJavac NO-SOURCE
+> Task :testapp:bundleAcilirDebugClassesToRuntimeJar
+> Task :testapp:bundleAcilirDebugClassesToCompileJar
+> Task :testapp:processAcilirDebugJavaRes
+> Task :testapp:compileAcilirDebugUnitTestKotlin NO-SOURCE
+> Task :testapp:compileAcilirDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processAcilirDebugUnitTestJavaRes NO-SOURCE
+> Task :testapp:testAcilirDebugUnitTest NO-SOURCE
+> Task :testapp:compileGuvenlikReleaseKotlin
+> Task :testapp:compileGuvenlikReleaseJavaWithJavac NO-SOURCE
+> Task :testapp:bundleGuvenlikReleaseClassesToRuntimeJar
+> Task :testapp:bundleGuvenlikReleaseClassesToCompileJar
+> Task :testapp:processGuvenlikReleaseJavaRes
+> Task :testapp:compileGuvenlikReleaseUnitTestKotlin NO-SOURCE
+> Task :testapp:compileGuvenlikReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processGuvenlikReleaseUnitTestJavaRes NO-SOURCE
+> Task :testapp:testGuvenlikReleaseUnitTest NO-SOURCE
+> Task :testapp:compileGuvenlikDebugKotlin
+> Task :testapp:compileGuvenlikDebugJavaWithJavac NO-SOURCE
+> Task :testapp:bundleGuvenlikDebugClassesToRuntimeJar
+> Task :testapp:bundleGuvenlikDebugClassesToCompileJar
+> Task :testapp:processGuvenlikDebugJavaRes
+> Task :testapp:compileGuvenlikDebugUnitTestKotlin NO-SOURCE
+> Task :testapp:compileGuvenlikDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processGuvenlikDebugUnitTestJavaRes NO-SOURCE
+> Task :testapp:testGuvenlikDebugUnitTest NO-SOURCE
+> Task :testapp:test UP-TO-DATE
+> Task :core:compileKotlin
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/core/src/main/kotlin/tr/yasliasistan/core/guide/GuideExecutor.kt:169:42 Condition is always 'true'.
+
+> Task :core:compileJava NO-SOURCE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar
+
+> Task :speech:compileDebugKotlin
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/tts/AndroidTtsBackend.kt:131:39 'static field KEY_FEATURE_NETWORK_SYNTHESIS: String' is deprecated. Deprecated in Java.
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/whisper/WhisperEngine.kt:137:22 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :speech:compileReleaseKotlin
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/tts/AndroidTtsBackend.kt:131:39 'static field KEY_FEATURE_NETWORK_SYNTHESIS: String' is deprecated. Deprecated in Java.
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/whisper/WhisperEngine.kt:137:22 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :speech:compileReleaseJavaWithJavac NO-SOURCE
+> Task :speech:compileDebugJavaWithJavac NO-SOURCE
+> Task :speech:processDebugJavaRes
+> Task :speech:bundleLibRuntimeToJarDebug
+> Task :speech:bundleLibCompileToJarDebug
+> Task :speech:bundleLibCompileToJarRelease
+> Task :speech:processReleaseJavaRes
+> Task :speech:bundleLibRuntimeToJarRelease
+> Task :core:compileTestKotlin
+> Task :app:kspReleaseKotlin
+> Task :app:kspDebugKotlin
+
+> Task :core:compileTestKotlin
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/core/src/test/kotlin/tr/yasliasistan/core/masking/CorpusLeaks.kt:15:57 Unchecked cast of 'Any?' to 'Map<String, Any?>?'.
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/core/src/test/kotlin/tr/yasliasistan/core/screen/ScreenFixtures.kt:25:27 Unchecked cast of 'Any?' to 'Map<String, Any?>?'.
+
+> Task :core:compileTestJava NO-SOURCE
+> Task :core:testClasses
+> Task :speech:compileDebugUnitTestKotlin
+> Task :speech:compileReleaseUnitTestKotlin
+> Task :core:test
+> Task :speech:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :speech:processDebugUnitTestJavaRes
+> Task :speech:testDebugUnitTest
+> Task :speech:compileReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :speech:processReleaseUnitTestJavaRes
+> Task :speech:testReleaseUnitTest
+> Task :speech:test
+> Task :app:compileDebugKotlin
+> Task :app:compileReleaseKotlin
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/app/src/main/java/tr/yasliasistan/app/accessibility/NodeTreeCopier.kt:53:28 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/%USERNAME%/Desktop/muratproje/app/src/main/java/tr/yasliasistan/app/accessibility/NodeTreeCopier.kt:53:28 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:processReleaseJavaRes
+> Task :app:bundleReleaseClassesToRuntimeJar
+> Task :app:bundleReleaseClassesToCompileJar
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:kspReleaseUnitTestKotlin
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileReleaseUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:testDebugUnitTest
+> Task :app:compileReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processReleaseUnitTestJavaRes
+> Task :app:testReleaseUnitTest
+> Task :app:test
+
+BUILD SUCCESSFUL in 3m 12s
+229 actionable tasks: 229 executed

@@ -1,0 +1,3 @@
+engine,model,settings,condition,clips,failures,wer_ham,wer_noktalama,wer_turkce,cer_turkce,mean_process_ms,median_process_ms,rtf,max_load_ms,peak_pss_mb,silent_clips,hallucinations,loops
+whisper,ggml-base.bin,ctx=0 th=4 beam=1,temiz,40,0,0.6503,0.4167,0.3435,0.1239,4321.8500,4318.5000,1.7409,674,414,0,0,0
+whisper,ggml-base.bin,ctx=0 th=4 beam=1,sessiz,5,0,,,,,0.0000,0.0000,0.0000,674,399,5,0,0

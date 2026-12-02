@@ -1,0 +1,75 @@
+﻿### 2026-11-30T16:36:25 Galaxy A15 (16 / sdk 36)
+--- airplane_mode_on: 1
+--- dumpsys connectivity (Active default network):
+Active default network: none
+--- ping 8.8.8.8:
+connect: Network is unreachable
+--- am instrument WhisperDeviceTest:
+INSTRUMENTATION_STATUS: class=tr.yasliasistan.speech.whisper.WhisperDeviceTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+tr.yasliasistan.speech.whisper.WhisperDeviceTest:
+INSTRUMENTATION_STATUS: test=a_nativeLibraryLoads
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=tr.yasliasistan.speech.whisper.WhisperDeviceTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=a_nativeLibraryLoads
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=tr.yasliasistan.speech.whisper.WhisperDeviceTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=b_engineReportsModelAvailable
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=tr.yasliasistan.speech.whisper.WhisperDeviceTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=b_engineReportsModelAvailable
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=tr.yasliasistan.speech.whisper.WhisperDeviceTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=c_transcribesTurkishSpeechFromMemory
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=tr.yasliasistan.speech.whisper.WhisperDeviceTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=c_transcribesTurkishSpeechFromMemory
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 8,424
+
+OK (3 tests)
+
+
+INSTRUMENTATION_CODE: -1
+--- logcat (WhisperDeviceTest satirlari):
+--- sonra airplane_mode_on: 0
+--- logcat G12Whisper (ayni kosu; logcat test oncesi temizlendi):
+--------- beginning of main
+11-30 16:36:28.567 I/G12Whisper(18843): model from device folder: whisper
+11-30 16:36:28.587 I/G12Whisper(18843): sdk=36 abi=arm64-v8a lib=whisper_v82 cores=8
+11-30 16:36:28.590 I/G12Whisper(18843): system_info=WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | REPACK = 1 | 
+11-30 16:36:29.541 I/G12Whisper(18843): tts engine=com.google.android.tts voice=tr-TR-language
+11-30 16:36:29.852 I/G12Whisper(18843): model=ggml-tiny.bin load=310 ms nativeHeap +717 MB
+11-30 16:36:30.533 I/G12Whisper(18843): vad: speech=1294 ms clip=1950 ms
+11-30 16:36:32.617 I/G12Whisper(18843): s0 audio=1950 ms decode=2045 ms rtf=1.05 threads=4 expected='Ayarları aç' got='Ayarlıraht'
+11-30 16:36:32.828 I/G12Whisper(18843): vad: speech=1891 ms clip=2520 ms
+11-30 16:36:34.709 I/G12Whisper(18843): s1 audio=2520 ms decode=1880 ms rtf=0.75 threads=4 expected='Kızıma mesaj gönder' got='Kızım amesaj göndersin.'
+11-30 16:36:34.961 I/G12Whisper(18843): vad: speech=3124 ms clip=3660 ms
+11-30 16:36:36.892 I/G12Whisper(18843): s2 audio=3660 ms decode=1930 ms rtf=0.53 threads=4 expected='Ekranın parlaklığını biraz artır lütfen' got='Ekranın parlaklığını biraz artır lütfen.'
+11-30 16:36:36.932 I/G12Whisper(18843): process PSS with model loaded = 278 MB
+11-30 16:36:36.958 I/G12Whisper(18843): after unload nativeHeap=7 MB

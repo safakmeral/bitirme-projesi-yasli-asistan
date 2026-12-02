@@ -1,0 +1,46 @@
+run,engine,model,settings,source,condition,clip,audio_ms,process_ms,rtf,load_ms,peak_pss_mb,vad,n_ham,err_ham,wer_ham,n_noktalama,err_noktalama,wer_noktalama,n_turkce,err_turkce,wer_turkce,cer_turkce,hallucination,loop,error,reference,hypothesis
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k01,1950,3919,2.0097,616,396,kesildi,2,2,1.0000,2,2,1.0000,2,2,1.0000,0.5455,,0,,Ayarları aç,Bayarlı Rats.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k02,2010,4115,2.0473,616,398,kesildi,2,2,1.0000,2,1,0.5000,2,1,0.5000,0.0833,,0,,WhatsApp'ı aç,WhatsApp aç.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k03,1770,4072,2.3006,616,398,kesildi,2,2,1.0000,2,2,1.0000,2,2,1.0000,0.3636,,0,,Kamerayı aç,Ameriyac.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k04,3240,4371,1.3491,616,382,kesildi,6,2,0.3333,6,1,0.1667,6,1,0.1667,0.0571,,0,,Galeriyi aç ve son fotoğrafı göster,Galeri aç ve son fotoğrafı göster.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k05,1860,3991,2.1457,616,378,kesildi,2,1,0.5000,2,0,0.0000,2,0,0.0000,0.0000,,0,,Ayşe'yi ara,Ayşe'yi ara.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k06,2520,3978,1.5786,616,374,kesildi,3,1,0.3333,3,1,0.3333,3,1,0.3333,0.0500,,0,,Mehmet'e mesaj gönder,Mehmet'e mesaj yönder.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k07,3870,4097,1.0587,616,374,kesildi,7,4,0.5714,7,2,0.2857,7,2,0.2857,0.0476,,0,,"Kızıma mesaj yaz, akşam yemeğe geliyorum de",Hızıma mesaj yaz akşam yemeği geliyorum de.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k08,2340,4221,1.8038,616,373,kesildi,3,3,1.0000,3,2,0.6667,3,2,0.6667,0.1500,,0,,Oğlumu görüntülü ara,Oğlumla görüntüle ara.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k09,3120,4447,1.4253,616,367,kesildi,5,3,0.6000,5,2,0.4000,5,2,0.4000,0.1875,,0,,Fatma Teyze'ye sesli mesaj gönder,Patmatize sesli mesaj gönder.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k10,2490,4112,1.6514,616,367,kesildi,4,1,0.2500,4,0,0.0000,4,0,0.0000,0.0000,,0,,Son gelen mesajı oku,Son gelen mesajı oku.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k11,3480,4411,1.2675,616,368,kesildi,5,3,0.6000,5,2,0.4000,5,2,0.4000,0.0513,,0,,Ekranın parlaklığını biraz artır lütfen,Ekranın parlaklığına biraz arttır lütfen.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k12,1860,4336,2.3312,616,368,kesildi,2,1,0.5000,2,0,0.0000,2,0,0.0000,0.0000,,0,,Yazıları büyüt,Yazıları büyüt.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k13,1710,4533,2.6509,616,412,kesildi,2,1,0.5000,2,1,0.5000,2,1,0.5000,0.1250,,0,,Sesi kıs,Sesi kız.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k14,1980,4738,2.3929,616,412,kesildi,3,3,1.0000,3,3,1.0000,3,3,1.0000,0.7692,,0,,Zil sesini aç,Sizi sünnet.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k15,2100,4389,2.0900,616,412,kesildi,2,3,1.5000,3,2,0.6667,3,2,0.6667,0.4615,,0,,Wi-Fi'yi kapat,Vayfa ye kapat.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k16,1950,4454,2.2841,616,408,kesildi,2,3,1.5000,2,3,1.5000,2,3,1.5000,0.6923,,0,,Bluetooth'u aç,Bıydı to at.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k17,1680,4184,2.4905,616,407,kesildi,2,2,1.0000,2,2,1.0000,2,2,1.0000,0.1000,,0,,Fener'i yak,Feneriyak.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k18,2970,4349,1.4643,616,404,kesildi,5,3,0.6000,5,3,0.6000,5,2,0.4000,0.1739,,0,,Yarın sabah yedide alarm kur,Yarın sabah yedi de alarm kuru.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k19,3750,4192,1.1179,616,404,kesildi,6,4,0.6667,6,3,0.5000,4,0,0.0000,0.0000,,0,,Saat on beş otuzda ilacımı hatırlat,Saat 15-30'da ilacımı hatırlat.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k20,2880,4155,1.4427,616,404,kesildi,5,2,0.4000,5,1,0.2000,5,0,0.0000,0.0000,,0,,Beş dakika sonra beni uyar,5 dakika sonra beni uyar.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k21,2280,4189,1.8373,616,405,kesildi,4,1,0.2500,4,0,0.0000,4,0,0.0000,0.0000,,0,,Bugün hava nasıl olacak,Bugün hava nasıl olacak?
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k22,1740,4019,2.3098,616,405,kesildi,2,1,0.5000,2,0,0.0000,2,0,0.0000,0.0000,,0,,Saat kaç,Saat kaç?
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k23,2280,3790,1.6623,616,405,kesildi,3,1,0.3333,3,0,0.0000,3,0,0.0000,0.0000,,0,,Bugün günlerden ne,Bugün günlerden ne?
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k24,6270,4185,0.6675,616,406,kesildi,14,12,0.8571,14,11,0.7857,3,1,0.3333,0.0833,,0,,"Sıfır beş yüz elli beş, yüz on bir, yirmi iki, otuz üç numarayı ara",Sıfır 555 112133 numarayı ara.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k25,2670,4406,1.6502,616,407,kesildi,4,5,1.2500,4,5,1.2500,4,5,1.2500,0.7407,,0,,Telefonumun şarjı yüzde kaç,Telefonu onları çağıracağız da kranti.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k26,2580,4444,1.7225,616,407,kesildi,3,2,0.6667,3,1,0.3333,3,1,0.3333,0.0417,,0,,Ali'nin numarasını kaydet,Aginin numarasını kaydet.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k27,2970,4343,1.4623,616,408,kesildi,3,3,1.0000,3,1,0.3333,3,1,0.3333,0.1000,,0,,Rehberde Zeynep'i bul,Rehbarda zeynepi bul.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k28,2280,4265,1.8706,616,408,kesildi,3,1,0.3333,3,0,0.0000,3,0,0.0000,0.0000,,0,,Son aramaları göster,Son aramaları göster.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k29,2490,4415,1.7731,616,408,kesildi,3,4,1.3333,3,3,1.0000,3,3,1.0000,0.2400,,0,,Cevapsız aramaları göster,cevap sızlarım onları göster.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k30,3210,4338,1.3514,616,409,kesildi,4,2,0.5000,4,1,0.2500,4,1,0.2500,0.0303,,0,,WhatsApp'ta Hasan'a fotoğraf gönder,WhatsApp'da Hasan'a fotoğraf gönder.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k31,3060,4349,1.4212,616,409,kesildi,5,3,0.6000,5,0,0.0000,5,0,0.0000,0.0000,,0,,"Bu nasıl yapılır, bana göster",Bu nasıl yapılır? Bana göster.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k32,3240,4360,1.3457,616,400,kesildi,6,1,0.1667,6,0,0.0000,6,0,0.0000,0.0000,,0,,"Ben yapayım, sen bana yol göster","Ben yapayım, sen bana yol göster."
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k33,1410,4219,2.9922,616,401,kesildi,2,2,1.0000,2,2,1.0000,2,2,1.0000,0.2857,,0,,Sen yap,Saniyap.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k34,2190,4349,1.9858,616,401,kesildi,5,1,0.2000,5,0,0.0000,5,0,0.0000,0.0000,,0,,Bu düğme ne işe yarıyor,Bu düğme ne işe yarıyor?
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k35,2040,4215,2.0662,616,401,kesildi,3,1,0.3333,3,0,0.0000,3,0,0.0000,0.0000,,0,,Neden bunu yaptın,Neden bunu yaptın?
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k36,1860,4194,2.2548,616,402,kesildi,2,1,0.5000,2,0,0.0000,2,0,0.0000,0.0000,,0,,Baştan anlat,Baştan anlat.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k37,1770,4138,2.3379,616,397,kesildi,2,2,1.0000,2,0,0.0000,2,0,0.0000,0.0000,,0,,"Tamam, hatırladım",Tamam hatırladım.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k38,2130,4228,1.9850,616,397,kesildi,2,2,1.0000,2,2,1.0000,2,2,1.0000,0.2500,,0,,"Evet, onaylıyorum","Evet, onu aileyorum."
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k39,2100,4278,2.0371,616,398,kesildi,2,1,0.5000,2,0,0.0000,2,0,0.0000,0.0000,,0,,"Hayır, vazgeç","Hayır, vazgeç."
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,temiz,k40,1200,4278,3.5650,616,398,kesildi,1,1,1.0000,1,1,1.0000,1,1,1.0000,0.3333,,0,,Dur,Duz.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,sessiz,s01,3000,4707,1.5690,616,400,reddetti,0,9,,0,9,,0,9,,,1,0,,,Bu dizinin betimlemesi TRT tarafından Sesli Betimleme Derneğine yaptırılmıştır.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,sessiz,s02,3000,4699,1.5663,616,400,reddetti,0,9,,0,9,,0,9,,,1,0,,,Bu dizinin betimlemesi TRT tarafından Sesli Betimleme Derneğine yaptırılmıştır.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,sessiz,s03,3000,4783,1.5943,616,400,reddetti,0,9,,0,9,,0,9,,,1,0,,,Bu dizinin betimlemesi TRT tarafından Sesli Betimleme Derneğine yaptırılmıştır.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,sessiz,s04,3000,4678,1.5593,616,401,reddetti,0,9,,0,9,,0,9,,,1,0,,,Bu dizinin betimlemesi TRT tarafından Sesli Betimleme Derneğine yaptırılmıştır.
+tur2-insan-base,whisper,ggml-base.bin,ctx=0 th=4 beam=1,kayit,sessiz,s05,3000,4761,1.5870,616,401,reddetti,0,9,,0,9,,0,9,,,1,0,,,Bu dizinin betimlemesi TRT tarafından Sesli Betimleme Derneğine yaptırılmıştır.

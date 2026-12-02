@@ -1,0 +1,11 @@
+# UD-4 D-8: one line ending for text files in the repository (LF); Windows scripts keep CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.jar binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.wav binary
+*.docx binary
+*.pdf binary

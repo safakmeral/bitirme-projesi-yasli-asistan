@@ -1,0 +1,14 @@
+# Gitleaks varsayilan kurallari + yalniz bilinen SAHTE deger listesi (gercek sir degil).
+# .gitleaksignore parmak izleri tarama yoluna bagli oldugundan (mutlak yolla "gitleaks dir"),
+# ayni sahte degerler burada tam esleme ile de muaf tutulur. Yeni deger eklemeden once gercek olmadigini dogrulayin.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Sahte test/ornek degerleri: proxy ornek erisim kodu, proxy test sabiti, testapp G-29 sahte parolasi"
+regexTarget = "secret"
+regexes = [
+  '''^enAz12KarakterlikKod$''',
+  '''^TestKodu123456$''',
+  '''^Sahte-Parola-2026$''',
+]

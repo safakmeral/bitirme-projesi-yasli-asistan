@@ -1,0 +1,18 @@
+# Test sayilari, Gradle JUnit XML raporlarindan (<modul>/build/test-results/<gorev>/TEST-*.xml)
+# Kosu: 01.12.2026, gradlew test --rerun-tasks --no-build-cache (UD-4 duzeltmelerinden sonra); ham konsol: test-ciktisi-2026-12-01.txt
+# Rapor zamanlari: 2026-12-01T13:17:43Z ile 2026-12-01T13:19:02Z arasi (hepsi bu kosudan)
+# Moduller: core, app, speech, testapp (testapp'in test gorevi yok, 0 rapor)
+
+modul	gorev	rapor_dosyasi	kosu	hata	farkli_test
+core	test	84	1162	0	1162
+app	testDebugUnitTest	28	196	0	196
+app	testReleaseUnitTest	28	196	0	196
+speech	testDebugUnitTest	16	128	0	128
+speech	testReleaseUnitTest	16	128	0	128
+TOPLAM	-	172	1810	0	1486
+
+# Hesap:
+# kosu = 1162 + 196 + 196 + 128 + 128 = 1810
+# farkli test = 1162 (core) + 196 (app) + 128 (speech) = 1486; app ve speech testleri debug ve release icin ikiser kez kosar,
+# bu nedenle kosu - farkli = 196 + 128 = 324.
+# BUILD SUCCESSFUL, hata 0.

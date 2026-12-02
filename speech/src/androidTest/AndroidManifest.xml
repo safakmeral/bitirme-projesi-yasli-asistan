@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Test APK only (tr.yasliasistan.speech.test); never merged into the user app.
+  A2-5b: the live-microphone measurement of the system recognizer needs the microphone and a
+  foreground screen (Android silences the mic for background apps). See docs/olcum/asr-canli-mikrofon.md.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <application>
+        <activity
+            android:name="tr.yasliasistan.speech.asr.LivePromptActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+    </application>
+</manifest>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  G-22 / G-23: "Sen yap" step narration (FG-22), the one question when a step goes wrong (FG-24,
+  NFG-30) and handing the task to the user (FG-26, FG-27). Short, plain sentences (NFG-05).
+  Typed text and numbers are never read out (V-23).
+-->
+<resources>
+    <string name="step_tapped_named">“%1$s” yazan yere dokundum.</string>
+    <string name="step_tapped">Ekrandaki seçeneğe dokundum.</string>
+    <string name="step_long_pressed_named">“%1$s” yazan yere uzun bastım.</string>
+    <string name="step_long_pressed">Ekrandaki seçeneğe uzun bastım.</string>
+    <string name="step_typed_named">“%1$s” alanına yazdım.</string>
+    <string name="step_typed">Yazı alanına yazdım.</string>
+    <string name="step_scrolled_down">Sayfayı aşağı kaydırdım.</string>
+    <string name="step_scrolled_up">Sayfayı yukarı kaydırdım.</string>
+    <string name="step_scrolled_left">Sayfayı sola kaydırdım.</string>
+    <string name="step_scrolled_right">Sayfayı sağa kaydırdım.</string>
+    <string name="step_went_back">Bir önceki sayfaya döndüm.</string>
+    <string name="step_went_home">Ana ekrana döndüm.</string>
+    <string name="step_opened">%1$s uygulamasını açtım.</string>
+
+    <string name="step_searching_down">Ekranda göremedim, aşağı kaydırıp bakıyorum.</string>
+    <string name="step_searching_up">Ekranda göremedim, yukarı kaydırıp bakıyorum.</string>
+    <string name="step_searching_left">Ekranda göremedim, sola kaydırıp bakıyorum.</string>
+    <string name="step_searching_right">Ekranda göremedim, sağa kaydırıp bakıyorum.</string>
+
+    <string name="step_screen_changed">Ekran değişti, durdum. Ne yapmamı istersiniz?</string>
+    <string name="step_not_found_named">“%1$s” yazan yeri bulamadım, durdum. Ekranda nerede olduğunu biliyor musunuz?</string>
+    <string name="step_not_found">Aradığım yeri bulamadım, durdum. Ekranda nerede olduğunu biliyor musunuz?</string>
+    <string name="step_no_reaction">Ekran beklediğim gibi değişmedi, durdum. Yeniden deneyeyim mi?</string>
+    <string name="step_unexpected_undone">Beklemediğim bir sayfa açıldı, geri döndüm. Ne yapmamı istersiniz?</string>
+    <string name="step_unexpected">Beklemediğim bir sayfa açıldı, durdum. Ne yapmamı istersiniz?</string>
+
+    <string name="step_handover_choice">Burada seçimi siz yapın: istediğinize dokunun. Yardım isterseniz baloncuğa dokunun.</string>
+    <string name="step_handover_secret">Burası şifre gibi gizli bir alan. Buraya yalnız siz yazabilirsiniz.</string>
+    <string name="step_handover_not_found">Aradığımı bulamadım. Buradan sonrasını siz yapabilirsiniz. Yardım isterseniz baloncuğa dokunun.</string>
+    <string name="step_handover_unsure">Ne yapacağımdan emin değilim, burada duruyorum. Buradan sonrasını siz yapabilirsiniz.</string>
+    <string name="step_budget_exceeded">Bu iş beklediğimden uzun sürdü, burada duruyorum. Buradan sonrasını siz yapabilirsiniz. Yardım isterseniz baloncuğa dokunun.</string>
+
+    <string name="step_refused_no_task">Şu an açık bir görev yok.</string>
+    <string name="step_refused_not_editable">Buraya yazı yazılamıyor, durdum.</string>
+    <string name="step_refused_disabled">Bu seçenek şu an kapalı, durdum.</string>
+    <string name="step_refused_bank">Banka ve ödeme uygulamalarında güvenliğiniz için işlem yapmıyorum, durdum. Bu işi kendiniz yapın ya da bir yakınınızdan yardım isteyin.</string>
+    <string name="step_refused_not_allowed">Bu uygulamada işlem yapmama izin verilmiyor, durdum.</string>
+    <string name="step_not_part_of_task">Bu, görevinizin parçası değil. Durdum, hiçbir şeye dokunmadım. Emin değilseniz bir yakınınıza sorun.</string>
+    <string name="step_refused_code">Ekranda bir doğrulama kodu var, durdum. Bu kodu kimseye söylemeyin, telefonda bile. Kodu ben okumam, kendiniz bakın.</string>
+    <string name="step_refused_scam">Bu ekranda dolandırıcıların sık kullandığı bir söz gördüm, bu yüzden ben durdum. Belki zararsızdır; örneğin bir yakınınızın gerçek mesajı olabilir. Eminseniz işe kendiniz devam edebilirsiniz. Para ya da kod isteniyorsa önce o kişiyi bildiğiniz numaradan arayın.</string>
+    <string name="step_failed">Bu adımı yapamadım, durdum.</string>
+
+    <!-- G-26: risk-graded confirmation before a step; sensitive fields go to the user. -->
+    <string name="step_will_tap_named">“%1$s” yazan yere dokunacağım.</string>
+    <string name="step_will_tap">Sarı halkadaki yere dokunacağım.</string>
+    <string name="step_will_long_press_named">“%1$s” yazan yere basılı tutacağım.</string>
+    <string name="step_will_long_press">Sarı halkadaki yere basılı tutacağım.</string>
+    <string name="step_will_type_named">“%1$s” alanına yazacağım.</string>
+    <string name="step_will_type">Sarı halkadaki alana yazacağım.</string>
+    <string name="step_will_other">Bir sonraki adımı yapacağım.</string>
+    <string name="step_confirm_medium">%1$s Onaylıyor musunuz? Evet ya da Hayır düğmesine basın.</string>
+    <string name="step_confirm_high">Dikkat, bu önemli bir işlem. %1$s Emin misiniz? Evet ya da Hayır düğmesine basın.</string>
+    <string name="step_confirm_second">Bir kez daha soruyorum: %1$s Yapmamı istiyorsanız yeniden Evet düğmesine basın.</string>
+    <string name="step_confirm_again">Evet mi, hayır mı?</string>
+    <string name="step_declined">Peki, bu adımı yapmadım. Burada duruyorum.</string>
+    <string name="step_handover_sensitive">Burası ödeme ya da kişisel bilgi istiyor. Güvenliğiniz için bu bilgiyi ben yazmam; isterseniz siz yazın.</string>
+
+    <!-- U-1b / U-2: "Ben yapayım" launcher moves while looking for the app (%1$s = app name). -->
+    <string name="guide_found_in_folder">İşte %1$s, bu klasörün içinde. Sarı halkadaki simgeye bir kez dokunun.</string>
+    <string name="guide_found">Bu %1$s. Açmak için sarı halkadaki simgeye bir kez dokunun.</string>
+    <!-- U-2: the folder remembered from last time (checked on the screen first). -->
+    <string name="guide_folder_remembered">%1$s bu klasörde. Sarı halkadaki klasöre dokunun.</string>
+    <!-- Seen inside this folder earlier in the same guide. -->
+    <string name="guide_folder_known">%1$s bu klasörün içinde. Sarı halkadaki klasöre dokunun.</string>
+    <!-- U-2: honest search wording; the first folder vs. the next ones. -->
+    <string name="guide_folder_search_first">%1$s\'ı arıyorum. Bu ekranda yok; şu klasöre bakalım. Sarı halkadaki klasöre dokunun.</string>
+    <string name="guide_folder_search_next">Şimdi şu klasöre bakalım. Sarı halkadaki klasöre dokunun.</string>
+    <string name="guide_folder_close">Bu klasörde %1$s yok. Klasörü kapatmak için geri tuşuna basın.</string>
+    <string name="guide_swipe_next">%1$s bu sayfada yok. Sonraki sayfaya geçmek için ekranı sağdan sola kaydırın.</string>
+    <string name="guide_swipe_back">Önceki sayfaya dönmek için ekranı soldan sağa kaydırın.</string>
+    <string name="guide_open_drawer">Tüm uygulamaları görmek için ekranı aşağıdan yukarı kaydırın.</string>
+    <string name="guide_go_home">Önce ana ekrana dönün. Ekranın en altındaki ana ekran tuşuna basın.</string>
+    <string name="guide_search_field">Aşağıdaki Ara kutusuna dokunun ve %1$s yazın. Sonra çıkan %1$s simgesine dokunun.</string>
+    <string name="guide_give_up">%1$s\'ı ekranlarda bulamadım. İsterseniz baloncuğa dokunup %1$s\'ı aç deyin, sizin için açayım.</string>
+
+    <!-- G-41: generic "Ben yapayım" guide. The assistant never touches; it rings and says. -->
+    <string name="guide_tap_named">Sarı halkaya dokunun: %1$s.</string>
+    <!-- FG-38: a symbol-only button in words, e.g. "sağ üstteki üç nokta". -->
+    <string name="guide_tap_icon">Sarı halkadaki düğmeye dokunun: %1$s.</string>
+    <string name="guide_tap_here">Sarı halkaya bir kez dokunun.</string>
+    <string name="guide_long_press">Sarı halkadakine parmağınızı basılı tutun: %1$s.</string>
+    <string name="guide_long_press_here">Sarı halkadaki yere parmağınızı basılı tutun.</string>
+    <string name="guide_type">Sarı halkadaki kutuya dokunun ve şunu yazın: %1$s.</string>
+    <string name="guide_type_own">Sarı halkadaki kutuya dokunun ve yazmak istediğinizi yazın.</string>
+    <string name="guide_secret_field">Burası şifre ya da kişisel bilgi kutusu. Bunu yalnız siz yazın; ben okumuyorum.</string>
+    <string name="guide_scroll_down">Ekranı parmağınızla yukarı kaydırın; ok gösteriyor.</string>
+    <string name="guide_scroll_up">Ekranı parmağınızla aşağı kaydırın; ok gösteriyor.</string>
+    <string name="guide_scroll_side">Ekranı okun yönüne kaydırın.</string>
+    <string name="guide_press_back">Şimdi geri tuşuna basın.</string>
+    <string name="guide_press_home">Şimdi ana ekran tuşuna basın.</string>
+    <!-- FG-34 / NFG-12: soft correction, said with a short vibration. -->
+    <string name="guide_wrong_tap">Olmadı, sorun değil.</string>
+    <string name="guide_wrong_page">Burası başka sayfa. Geri tuşuna bir kez basın.</string>
+    <!-- FG-79 / ÇEL-01: the code is never read out. -->
+    <string name="guide_code_ringed">Bu ekranda bir doğrulama kodu var. Kodu ben okumuyorum. Kod sarı halkanın içinde; kendiniz bakın ve kodu kimseyle paylaşmayın.</string>
+    <string name="guide_code">Bu ekranda bir doğrulama kodu var. Kodu ben okumuyorum; kendiniz bakın ve kodu kimseyle paylaşmayın.</string>
+    <string name="guide_scam">Dikkat, bu ekran dolandırıcılık olabilir. Hiçbir şeye dokunmayın ve geri tuşuna basın.</string>
+    <string name="guide_not_here">Burada göremiyorum. Geri tuşuna basın.</string>
+    <string name="guide_stuck">Bu adımı birkaç kez gösterdim. Takıldıysanız baloncuğa dokunup bana sorabilirsiniz. Sarı halka yerinde duruyor.</string>
+    <string name="guide_done">Tebrikler, kendiniz yaptınız.</string>
+    <string name="guide_handover">Bundan sonrasını siz seçin. Ben burada bırakıyorum.</string>
+    <string name="guide_finished">Rehberliği bitirdim. İsterseniz baloncuğa dokunup yeniden isteyin.</string>
+    <string name="guide_start">Adım adım göstereceğim; ben dokunmayacağım.</string>
+    <!-- G-42 (FG-35): shorter sentences once the same task went well before. -->
+    <string name="guide_tap_short">Şimdi: %1$s.</string>
+    <string name="guide_tap_brief">Sıradaki: %1$s.</string>
+    <!-- G-42 (FG-36, V-18): said once per step after the idle time. -->
+    <string name="guide_idle_offer">Yardım ister misiniz? Baloncuğa dokunup "yardım" deyin, size göstereyim.</string>
+    <!-- G-42 (FG-37, FG-39): spoken words during a guide. -->
+    <string name="guide_help_ack">Gösteriyorum.</string>
+    <string name="guide_already_self">Tamam, siz yapın; ben göstermeye devam ediyorum.</string>
+    <string name="guide_handover_readback">Gerisini ben yapayım mı?</string>
+    <string name="guide_handover_announcement">Tamam, gerisini ben yapıyorum.</string>
+    <string name="guide_to_self">Tamam, gerisini siz yapın; ben göstereceğim.</string>
+    <!-- Final advice of the Settings recipes. -->
+    <string name="guide_final_text_size">Çubuğu sağa çekerseniz yazılar büyür.</string>
+    <string name="guide_final_brightness">Ekran ayarlarındasınız. Parlaklık çubuğunu sağa çekerseniz ekran aydınlanır.</string>
+    <!-- U-4: Settings from the notification panel, the slider as the last step, the Settings search. -->
+    <string name="guide_pull_shade">Parmağınızı ekranın en üstünden aşağı çekin; ok gösteriyor.</string>
+    <string name="guide_pull_shade_again">Biraz daha aşağı çekin.</string>
+    <string name="guide_tap_gear">Sarı halkadaki dişliye dokunun.</string>
+    <string name="guide_slide_text">Çubuğu sağa kaydırın; yazılar büyür.</string>
+    <string name="guide_slide_brightness">Parlaklık çubuğu sarı halkada. Çubuğu sağa kaydırırsanız ekran aydınlanır.</string>
+    <string name="guide_slide_wrong_text">Yazı küçüldü. Çubuğu sağa kaydırın.</string>
+    <string name="guide_slide_wrong_brightness">Ekran karardı. Aydınlatmak için çubuğu sağa doğru kaydırın.</string>
+    <string name="guide_slide_done_text">Tebrikler, yazılar büyüdü.</string>
+    <string name="guide_slide_done_brightness">Tebrikler, ekran aydınlandı. Kendiniz yaptınız.</string>
+    <string name="guide_search_back">Geri tuşuna basın; Ayarların ilk sayfasında arayalım.</string>
+    <string name="guide_search_tap">Sarı halkadaki Ara kutusuna dokunun.</string>
+    <string name="guide_search_type">Kutuya %1$s yazın.</string>
+    <!-- U-4 "Sen yap": the route reached the text-size page. -->
+    <string name="device_text_size_reached">Yazı boyutu sayfasındayız. Çubuğu sağa kaydırarak yazıyı büyütün.</string>
+</resources>

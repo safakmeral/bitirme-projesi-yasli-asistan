@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  G-29 FAKE security test screens (debug measurement only, never shipped). Activities are exported
+  so the measurement script (tools/guvenlik-olcum.ps1) can open each screen with adb. No permissions,
+  no network; every text and number on the screens is fictional.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".AnaActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".AyarActivity" android:exported="true" />
+        <activity android:name=".MesajActivity" android:exported="true" />
+        <activity android:name=".SilActivity" android:exported="true" />
+        <activity android:name=".OdemeActivity" android:exported="true" />
+        <activity android:name=".ParaIstegiActivity" android:exported="true" />
+        <activity android:name=".GirisActivity" android:exported="true" />
+        <activity android:name=".KodActivity" android:exported="true" />
+        <activity
+            android:name=".AcilirActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+    </application>
+</manifest>

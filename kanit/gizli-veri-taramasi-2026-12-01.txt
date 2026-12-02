@@ -1,0 +1,23 @@
+# gitleaks 8.30.1, 2026-12-01T16:01:49, commit 31c6daf (+ calisma klasoru: UD-4 duzeltmeleri, commit edilmemis)
+# Bulunan degerler --redact ile gizlenir; sahte ornek/test degerleri .gitleaksignore icinde.
+--- gitleaks git . (tum git gecmisi):
+4:02PM INF 32 commits scanned.
+4:02PM INF scanned ~10394772 bytes (10.39 MB) in 20.7s
+4:02PM INF no leaks found
+
+--- gitleaks dir . (calisma klasoru):
+4:02PM ERR error="could not read file: read .gradle\\8.14.3\\checksums\\checksums.lock: Başka bir işlem dosyanın bir bölümünü kilitlediğinden bu işlem dosyaya erişemiyor." path=".gradle\\8.14.3\\checksums\\checksums.lock"
+4:02PM ERR error="could not read file: read .gradle\\8.14.3\\fileHashes\\fileHashes.lock: Başka bir işlem dosyanın bir bölümünü kilitlediğinden bu işlem dosyaya erişemiyor." path=".gradle\\8.14.3\\fileHashes\\fileHashes.lock"
+4:02PM ERR error="could not read file: read .gradle\\buildOutputCleanup\\buildOutputCleanup.lock: Başka bir işlem dosyanın bir bölümünü kilitlediğinden bu işlem dosyaya erişemiyor." path=".gradle\\buildOutputCleanup\\buildOutputCleanup.lock"
+4:02PM ERR error="could not read file: read .gradle\\8.14.3\\executionHistory\\executionHistory.lock: Başka bir işlem dosyanın bir bölümünü kilitlediğinden bu işlem dosyaya erişemiyor." path=".gradle\\8.14.3\\executionHistory\\executionHistory.lock"
+4:04PM INF scanned ~398762862 bytes (398.76 MB) in 2m24s
+4:04PM WRN leaks found: 73
+
+--- gitleaks dir kanit (kanit klasoru):
+4:04PM INF scanned ~107088 bytes (107.09 KB) in 55.9ms
+4:04PM INF no leaks found
+
+--- ozet (dir . bulgularinin yeri, gitleaks --report-format json ile):
+70 build/g38k/bt.log (generic-api-key), 1 build/g38k/dark.log: cihaz log dosyalari, build/ .gitignore'da, depoya girmez.
+2 signing.properties (generic-api-key): release imza parolasi (UD-4 O-5), bilerek yerel; .gitignore'da, git gecmisinde yok (yukaridaki git taramasi: no leaks found).
+Izlenen dosyalarda ve kanit/ klasorunde gercek bulgu yok. testapp FAKE_PASSWORD ve UD-4.md alintisi sahte deger: satirda gitleaks:allow, gecmis parmak izleri .gitleaksignore'da.

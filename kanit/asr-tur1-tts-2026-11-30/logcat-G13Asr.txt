@@ -1,0 +1,175 @@
+--------- beginning of main
+11-30 16:25:29.966 31986 32023 I G13Asr  : run=a2-5-tts-20261130 clips=85 engines=[system, ggml-tiny.bin]
+11-30 16:25:31.488 31986 32023 I G13Asr  : system 1/85 k01 after_end=495 ms total=1445 ms 
+11-30 16:25:32.210 31986 32023 I G13Asr  : system 2/85 k01g after_end=611 ms total=661 ms no_match
+11-30 16:25:32.835 31986 32023 I G13Asr  : system 3/85 k02 after_end=525 ms total=586 ms 
+11-30 16:25:33.533 31986 32023 I G13Asr  : system 4/85 k02g after_end=598 ms total=665 ms no_match
+11-30 16:25:34.159 31986 32023 I G13Asr  : system 5/85 k03 after_end=508 ms total=578 ms 
+11-30 16:25:34.900 31986 32023 I G13Asr  : system 6/85 k03g after_end=636 ms total=704 ms 
+11-30 16:25:35.776 31986 32023 I G13Asr  : system 7/85 k04 after_end=727 ms total=831 ms 
+11-30 16:25:36.788 31986 32023 I G13Asr  : system 8/85 k04g after_end=845 ms total=956 ms no_match
+11-30 16:25:37.538 31986 32023 I G13Asr  : system 9/85 k05 after_end=611 ms total=700 ms 
+11-30 16:25:38.196 31986 32023 I G13Asr  : system 10/85 k05g after_end=539 ms total=609 ms no_match
+11-30 16:25:38.943 31986 32023 I G13Asr  : system 11/85 k06 after_end=616 ms total=698 ms 
+11-30 16:25:39.799 31986 32023 I G13Asr  : system 12/85 k06g after_end=725 ms total=802 ms 
+11-30 16:25:40.753 31986 32023 I G13Asr  : system 13/85 k07 after_end=806 ms total=909 ms 
+11-30 16:25:41.696 31986 32023 I G13Asr  : system 14/85 k07g after_end=836 ms total=904 ms 
+11-30 16:25:42.394 31986 32023 I G13Asr  : system 15/85 k08 after_end=571 ms total=646 ms 
+11-30 16:25:43.231 31986 32023 I G13Asr  : system 16/85 k08g after_end=685 ms total=786 ms no_match
+11-30 16:25:44.087 31986 32023 I G13Asr  : system 17/85 k09 after_end=717 ms total=807 ms 
+11-30 16:25:44.985 31986 32023 I G13Asr  : system 18/85 k09g after_end=756 ms total=857 ms no_match
+11-30 16:25:45.291 31986 32023 I G13Asr  : system 19/85 k10 after_end=205 ms total=273 ms error_5
+11-30 16:25:46.375 31986 32023 I G13Asr  : system 20/85 k10g after_end=673 ms total=1036 ms no_match
+11-30 16:25:47.873 31986 32023 I G13Asr  : system 21/85 k11 after_end=1384 ms total=1459 ms error_5
+11-30 16:25:50.883 31986 32023 I G13Asr  : system 22/85 k11g after_end=2890 ms total=2963 ms no_match
+11-30 16:25:51.545 31986 32023 I G13Asr  : system 23/85 k12 after_end=532 ms total=620 ms 
+11-30 16:25:53.867 31986 32023 I G13Asr  : system 24/85 k12g after_end=2222 ms total=2296 ms no_match
+11-30 16:25:54.517 31986 32023 I G13Asr  : system 25/85 k13 after_end=556 ms total=620 ms 
+11-30 16:25:56.892 31986 32023 I G13Asr  : system 26/85 k13g after_end=2274 ms total=2323 ms no_match
+11-30 16:25:57.608 31986 32023 I G13Asr  : system 27/85 k14 after_end=574 ms total=661 ms 
+11-30 16:25:58.328 31986 32023 I G13Asr  : system 28/85 k14g after_end=580 ms total=670 ms 
+11-30 16:25:59.890 31986 32023 I G13Asr  : system 29/85 k15 after_end=1419 ms total=1510 ms error_5
+11-30 16:26:02.895 31986 32023 I G13Asr  : system 30/85 k15g after_end=2851 ms total=2949 ms no_match
+11-30 16:26:03.594 31986 32023 I G13Asr  : system 31/85 k16 after_end=537 ms total=637 ms 
+11-30 16:26:05.886 31986 32023 I G13Asr  : system 32/85 k16g after_end=2166 ms total=2242 ms no_match
+11-30 16:26:06.563 31986 32023 I G13Asr  : system 33/85 k17 after_end=553 ms total=630 ms 
+11-30 16:26:08.900 31986 32023 I G13Asr  : system 34/85 k17g after_end=2185 ms total=2276 ms no_match
+11-30 16:26:09.676 31986 32023 I G13Asr  : system 35/85 k18 after_end=600 ms total=714 ms 
+11-30 16:26:11.902 31986 32023 I G13Asr  : system 36/85 k18g after_end=2073 ms total=2167 ms error_5
+11-30 16:26:12.729 31986 32023 I G13Asr  : system 37/85 k19 after_end=704 ms total=786 ms 
+11-30 16:26:14.907 31986 32023 I G13Asr  : system 38/85 k19g after_end=2008 ms total=2115 ms no_match
+11-30 16:26:15.729 31986 32023 I G13Asr  : system 39/85 k20 after_end=650 ms total=766 ms 
+11-30 16:26:17.907 31986 32023 I G13Asr  : system 40/85 k20g after_end=2020 ms total=2118 ms error_5
+11-30 16:26:18.664 31986 32023 I G13Asr  : system 41/85 k21 after_end=594 ms total=698 ms 
+11-30 16:26:19.519 31986 32023 I G13Asr  : system 42/85 k21g after_end=726 ms total=807 ms 
+11-30 16:26:20.139 31986 32023 I G13Asr  : system 43/85 k22 after_end=489 ms total=564 ms 
+11-30 16:26:20.907 31986 32023 I G13Asr  : system 44/85 k22g after_end=623 ms total=708 ms no_match
+11-30 16:26:21.636 31986 32023 I G13Asr  : system 45/85 k23 after_end=583 ms total=683 ms 
+11-30 16:26:22.359 31986 32023 I G13Asr  : system 46/85 k23g after_end=593 ms total=684 ms 
+11-30 16:26:23.911 31986 32023 I G13Asr  : system 47/85 k24 after_end=1389 ms total=1489 ms error_5
+11-30 16:26:25.236 31986 32023 I G13Asr  : system 48/85 k24g after_end=1147 ms total=1267 ms 
+11-30 16:26:26.069 31986 32023 I G13Asr  : system 49/85 k25 after_end=674 ms total=783 ms 
+11-30 16:26:26.912 31986 32023 I G13Asr  : system 50/85 k25g after_end=692 ms total=783 ms no_match
+11-30 16:26:27.666 31986 32023 I G13Asr  : system 51/85 k26 after_end=607 ms total=707 ms 
+11-30 16:26:28.537 31986 32023 I G13Asr  : system 52/85 k26g after_end=728 ms total=823 ms 
+11-30 16:26:29.268 31986 32023 I G13Asr  : system 53/85 k27 after_end=593 ms total=676 ms 
+11-30 16:26:30.074 31986 32023 I G13Asr  : system 54/85 k27g after_end=666 ms total=746 ms 
+11-30 16:26:30.844 31986 32023 I G13Asr  : system 55/85 k28 after_end=632 ms total=721 ms 
+11-30 16:26:31.683 31986 32023 I G13Asr  : system 56/85 k28g after_end=689 ms total=784 ms 
+11-30 16:26:32.480 31986 32023 I G13Asr  : system 57/85 k29 after_end=650 ms total=746 ms 
+11-30 16:26:33.287 31986 32023 I G13Asr  : system 58/85 k29g after_end=650 ms total=749 ms 
+11-30 16:26:34.139 31986 32023 I G13Asr  : system 59/85 k30 after_end=694 ms total=803 ms 
+11-30 16:26:35.141 31986 32023 I G13Asr  : system 60/85 k30g after_end=839 ms total=942 ms 
+11-30 16:26:35.996 31986 32023 I G13Asr  : system 61/85 k31 after_end=707 ms total=803 ms 
+11-30 16:26:36.917 31986 32023 I G13Asr  : system 62/85 k31g after_end=771 ms total=865 ms 
+11-30 16:26:37.788 31986 32023 I G13Asr  : system 63/85 k32 after_end=726 ms total=812 ms 
+11-30 16:26:37.938 31986 32023 I G13Asr  : system 64/85 k32g after_end=9 ms total=104 ms error_5
+11-30 16:26:38.686 31986 32023 I G13Asr  : system 65/85 k33 after_end=5 ms total=720 ms error_5
+11-30 16:26:39.745 31986 32023 I G13Asr  : system 66/85 k33g after_end=557 ms total=1014 ms no_match
+11-30 16:26:40.512 31986 32023 I G13Asr  : system 67/85 k34 after_end=623 ms total=712 ms 
+11-30 16:26:41.297 31986 32023 I G13Asr  : system 68/85 k34g after_end=636 ms total=730 ms no_match
+11-30 16:26:42.025 31986 32023 I G13Asr  : system 69/85 k35 after_end=568 ms total=665 ms 
+11-30 16:26:42.809 31986 32023 I G13Asr  : system 70/85 k35g after_end=626 ms total=720 ms error_5
+11-30 16:26:43.487 31986 32023 I G13Asr  : system 71/85 k36 after_end=508 ms total=619 ms 
+11-30 16:26:45.802 31986 32023 I G13Asr  : system 72/85 k36g after_end=2177 ms total=2258 ms no_match
+11-30 16:26:46.544 31986 32023 I G13Asr  : system 73/85 k37 after_end=607 ms total=692 ms 
+11-30 16:26:47.296 31986 32023 I G13Asr  : system 74/85 k37g after_end=600 ms total=701 ms 
+11-30 16:26:48.088 31986 32023 I G13Asr  : system 75/85 k38 after_end=642 ms total=734 ms 
+11-30 16:26:48.885 31986 32023 I G13Asr  : system 76/85 k38g after_end=642 ms total=750 ms 
+11-30 16:26:49.021 31986 32023 I G13Asr  : system 77/85 k39 after_end=9 ms total=94 ms error_5
+11-30 16:26:52.035 31986 32023 I G13Asr  : system 78/85 k39g after_end=2402 ms total=2961 ms no_match
+11-30 16:26:52.724 31986 32023 I G13Asr  : system 79/85 k40 after_end=521 ms total=613 ms 
+11-30 16:26:55.034 31986 32023 I G13Asr  : system 80/85 k40g after_end=2176 ms total=2258 ms no_match
+11-30 16:26:58.044 31986 32023 I G13Asr  : system 81/85 s01 after_end=2863 ms total=2949 ms no_match
+11-30 16:27:01.028 31986 32023 I G13Asr  : system 82/85 s02 after_end=2848 ms total=2941 ms no_match
+11-30 16:27:04.060 31986 32023 I G13Asr  : system 83/85 s03 after_end=2884 ms total=2968 ms no_match
+11-30 16:27:07.048 31986 32023 I G13Asr  : system 84/85 s04 after_end=2838 ms total=2927 ms no_match
+11-30 16:27:10.047 31986 32023 I G13Asr  : system 85/85 s05 after_end=2854 ms total=2941 ms no_match
+11-30 16:27:11.267 31986 32023 I G13Asr  : model ggml-tiny.bin copied from test assets
+11-30 16:27:11.484 31986 32023 I G13Asr  : model=ggml-tiny.bin loaded=true load=196 ms peakPss=175 MB
+11-30 16:27:13.328 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 1/85 k01 1809 ms 
+11-30 16:27:15.724 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 2/85 k01g 2354 ms 
+11-30 16:27:17.949 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 3/85 k02 2184 ms 
+11-30 16:27:20.124 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 4/85 k02g 2126 ms 
+11-30 16:27:22.035 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 5/85 k03 1875 ms 
+11-30 16:27:24.102 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 6/85 k03g 2037 ms 
+11-30 16:27:26.127 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 7/85 k04 1992 ms 
+11-30 16:27:28.273 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 8/85 k04g 2102 ms 
+11-30 16:27:30.211 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 9/85 k05 1898 ms 
+11-30 16:27:32.257 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 10/85 k05g 2010 ms 
+11-30 16:27:34.262 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 11/85 k06 1972 ms 
+11-30 16:27:36.559 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 12/85 k06g 2264 ms 
+11-30 16:27:38.661 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 13/85 k07 2065 ms 
+11-30 16:27:40.778 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 14/85 k07g 2082 ms 
+11-30 16:27:42.740 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 15/85 k08 1929 ms 
+11-30 16:27:45.057 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 16/85 k08g 2279 ms 
+11-30 16:27:47.148 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 17/85 k09 2055 ms 
+11-30 16:27:55.153 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 18/85 k09g 7974 ms 
+11-30 16:27:57.023 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 19/85 k10 1841 ms 
+11-30 16:27:59.299 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 20/85 k10g 2209 ms 
+11-30 16:28:01.320 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 21/85 k11 1977 ms 
+11-30 16:28:03.818 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 22/85 k11g 2460 ms 
+11-30 16:28:05.808 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 23/85 k12 1952 ms 
+11-30 16:28:08.126 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 24/85 k12g 2283 ms 
+11-30 16:28:10.123 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 25/85 k13 1961 ms 
+11-30 16:28:12.326 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 26/85 k13g 2172 ms 
+11-30 16:28:14.601 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 27/85 k14 2241 ms 
+11-30 16:28:16.898 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 28/85 k14g 2203 ms 
+11-30 16:28:18.951 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 29/85 k15 2017 ms 
+11-30 16:28:21.261 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 30/85 k15g 2279 ms 
+11-30 16:28:23.249 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 31/85 k16 1957 ms 
+11-30 16:28:25.363 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 32/85 k16g 2083 ms 
+11-30 16:28:27.371 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 33/85 k17 1940 ms 
+11-30 16:28:29.516 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 34/85 k17g 2104 ms 
+11-30 16:28:31.592 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 35/85 k18 2045 ms 
+11-30 16:28:33.775 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 36/85 k18g 2152 ms 
+11-30 16:28:35.826 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 37/85 k19 2022 ms 
+11-30 16:28:38.164 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 38/85 k19g 2306 ms 
+11-30 16:28:40.267 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 39/85 k20 2019 ms 
+11-30 16:28:42.609 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 40/85 k20g 2279 ms 
+11-30 16:28:44.644 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 41/85 k21 1992 ms 
+11-30 16:28:47.167 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 42/85 k21g 2488 ms 
+11-30 16:28:49.134 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 43/85 k22 1933 ms 
+11-30 16:28:51.161 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 44/85 k22g 1995 ms 
+11-30 16:28:52.867 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 45/85 k23 1676 ms 
+11-30 16:28:54.648 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 46/85 k23g 1746 ms 
+11-30 16:28:56.794 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 47/85 k24 2109 ms 
+11-30 16:29:03.746 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 48/85 k24g 6919 ms 
+11-30 16:29:05.764 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 49/85 k25 1988 ms 
+11-30 16:29:08.215 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 50/85 k25g 2394 ms 
+11-30 16:29:10.264 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 51/85 k26 2014 ms 
+11-30 16:29:12.917 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 52/85 k26g 2611 ms 
+11-30 16:29:15.303 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 53/85 k27 2337 ms 
+11-30 16:29:17.910 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 54/85 k27g 2560 ms 
+11-30 16:29:19.831 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 55/85 k28 1887 ms 
+11-30 16:29:21.683 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 56/85 k28g 1822 ms 
+11-30 16:29:23.691 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 57/85 k29 1978 ms 
+11-30 16:29:25.993 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 58/85 k29g 2268 ms 
+11-30 16:29:28.087 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 59/85 k30 2057 ms 
+11-30 16:29:30.619 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 60/85 k30g 2500 ms 
+11-30 16:29:32.618 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 61/85 k31 1965 ms 
+11-30 16:29:34.786 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 62/85 k31g 2125 ms 
+11-30 16:29:36.802 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 63/85 k32 1980 ms 
+11-30 16:29:38.801 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 64/85 k32g 1960 ms 
+11-30 16:29:40.865 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 65/85 k33 2028 ms 
+11-30 16:29:42.994 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 66/85 k33g 2091 ms 
+11-30 16:29:45.048 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 67/85 k34 2018 ms 
+11-30 16:29:47.284 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 68/85 k34g 2191 ms 
+11-30 16:29:49.275 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 69/85 k35 1951 ms 
+11-30 16:29:51.568 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 70/85 k35g 2256 ms 
+11-30 16:29:53.502 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 71/85 k36 1898 ms 
+11-30 16:29:55.469 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 72/85 k36g 1935 ms 
+11-30 16:29:57.448 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 73/85 k37 1948 ms 
+11-30 16:29:59.578 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 74/85 k37g 2087 ms 
+11-30 16:30:01.618 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 75/85 k38 1989 ms 
+11-30 16:30:04.050 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 76/85 k38g 2393 ms 
+11-30 16:30:06.017 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 77/85 k39 1932 ms 
+11-30 16:30:08.271 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 78/85 k39g 2222 ms 
+11-30 16:30:10.261 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 79/85 k40 1936 ms 
+11-30 16:30:12.450 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 80/85 k40g 2141 ms 
+11-30 16:30:14.817 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 81/85 s01 2328 ms 
+11-30 16:30:17.100 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 82/85 s02 2250 ms 
+11-30 16:30:23.156 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 83/85 s03 6027 ms 
+11-30 16:30:25.600 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 84/85 s04 2414 ms 
+11-30 16:30:28.047 31986 32023 I G13Asr  : whisper/ggml-tiny.bin (ctx=0 th=4 beam=1) 85/85 s05 2415 ms 
+11-30 16:30:28.408 31986 32023 I G13Asr  : done run=a2-5-tts-20261130 rows=170 out=/storage/emulated/0/Android/data/tr.yasliasistan.speech.test/files/asr-olcum/a2-5-tts-20261130
