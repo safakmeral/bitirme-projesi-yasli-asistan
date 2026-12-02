@@ -1,5 +1,7 @@
 # UD-2: KT-1 uyum denetimi (30.11.2026)
 
+> **Not (test sayıları):** bu rapordaki 1468/1184 ve 1476/1188 30.11.2026 ve öncesine ait koşulardır. Güncel sayı (01.12.2026): `kanit/test-sayilari-2026-12-01.txt` (1810 koşu, 0 hata, 1486 farklı).
+
 > **Not (01.12.2026, danışman görüşmesi):** etik kurul başvurusu ve 65+ kullanıcı çalışması iptal edildi (Yol A uygulanmayacak); değerlendirme sistem düzeyinde sürer, danışman onay verince okuldan rızalı öğrencilerle kullanılabilirlik testi yapılır. Bu rapor o tarihten önceki durumu anlatır; bkz. `docs/SAPMALAR.md`.
 
 Kapsam: `git diff 3991889..HEAD`, README.md, kanit/, docs/olcum/. Kaynak: `hoca-geribildirim-hafta3.txt` (Hoca-H3), GEREKSINIMLER.md.
@@ -42,7 +44,7 @@ Durum: TAMAM / KISMEN / YOK. Yalnız bu repodaki kanıta bakıldı; rapor belges
 
 ### ORTA
 
-**B-04 | kanit/test-ciktisi-2026-11-30.txt:88-127 (ör. satır 88, 89, 109, 124) | Yerel Windows kullanıcı adı (`C:/Users/%USERNAME%/Desktop/muratproje/...`) ham çıktıda.** Gerçek kimlikle ilişkilenebilen kişisel veri; depo halka açılırsa/hocaya verilirse sızar. Hoca "kişisel veri yok" kontrolü istedi. Düzeltme: yol önekini `<PROJE>/` ile değiştir ve README/kanıt notuna "yol öneki maskelendi, başka değişiklik yok" yaz (aksi hâlde "değiştirilmemiş" iddiası zayıflar), ya da temiz bir dizinde yeniden koş.
+**B-04 | kanit/test-ciktisi-2026-11-30.txt:88-127 (ör. satır 88, 89, 109, 124) | Yerel Windows kullanıcı adı (`C:/Users/%USERNAME%/Desktop/<proje klasörü>/...`) ham çıktıda.** Gerçek kimlikle ilişkilenebilen kişisel veri; depo halka açılırsa/hocaya verilirse sızar. Hoca "kişisel veri yok" kontrolü istedi. Düzeltme: yol önekini `<PROJE>/` ile değiştir ve README/kanıt notuna "yol öneki maskelendi, başka değişiklik yok" yaz (aksi hâlde "değiştirilmemiş" iddiası zayıflar), ya da temiz bir dizinde yeniden koş.
 
 **B-05 | kanit/test-ciktisi-2026-11-30.txt:~43 (G-30 UYARI) + README.md:31-35 | KVKK: aydınlatma metninde veri sorumlusu ad/iletişim yer tutucusu hâlâ dolu (`[VERI_SORUMLUSU_AD, ILETISIM]`).** Ham çıktıdaki uyarı NFG-81/SS-13'e göre aydınlatma metni "tamamlandı" sayılamaz; README "Gizlilik (KVKK)" bölümü bunu belirtmiyor. Kanıt dosyası bu açığı gösterirken README olumlu tablo çiziyor. Düzeltme: README'ye "G-30 açık: veri sorumlusu bilgisi öğrenciden bekleniyor" notu; öğrenciden ad/iletişim alıp `app/veri-sorumlusu.properties` doldur.
 

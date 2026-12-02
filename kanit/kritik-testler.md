@@ -1,5 +1,7 @@
 # Test kanıtı (30.11.2026)
 
+> **Not:** bu dosyadaki sayılar 30.11.2026 koşusudur. Güncel sayı (01.12.2026): `kanit/test-sayilari-2026-12-01.txt` (1810 koşu, 0 hata, 1486 farklı test). Beş kritik test grubu güncel koşuda da geçti.
+
 Komut: `gradlew test --continue --rerun-tasks --no-build-cache` (önbellek kapalı, bütün görevler yeniden çalıştı: "102 executed").
 Ham konsol çıktısı: `kanit/test-ciktisi-2026-11-30.txt` → `BUILD SUCCESSFUL`. Sayılar JUnit XML raporlarından: `kanit/test-sayilari-2026-11-30.txt` (her test sınıfı tek satır).
 

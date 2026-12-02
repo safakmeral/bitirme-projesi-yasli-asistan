@@ -69,7 +69,7 @@ Vekil sunucu, telefon ile yapay zekâ (Gemini, yedek Groq) arasındaki küçük 
 
 ### 2.6 Cloudflare'e giriş ve anahtarları koyma
 1. PowerShell'i açın ve proje klasörünün içindeki `proxy` klasörüne geçin:
-   `cd "$HOME\Desktop\muratproje\proxy"`
+   `cd "<projenin indirildiği klasör>\proxy"`
 2. Girişi yapın: `npx wrangler login`
    - İlk seferde "Need to install the following packages: wrangler … Ok to proceed?" sorusuna `y` yazıp Enter'a basın (Cloudflare'in resmî, ücretsiz aracı indirilir).
    - Tarayıcı açılır; **Allow** (İzin ver) düğmesine basın. PowerShell'de "Successfully logged in" yazısını görün.

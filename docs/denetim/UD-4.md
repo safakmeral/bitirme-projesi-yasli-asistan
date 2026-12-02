@@ -2,6 +2,10 @@
 
 > **Not (01.12.2026, danışman görüşmesi):** etik kurul başvurusu ve 65+ kullanıcı çalışması iptal edildi (Yol A uygulanmayacak); değerlendirme sistem düzeyinde sürer, danışman onay verince okuldan rızalı öğrencilerle kullanılabilirlik testi yapılır. Bu rapor o tarihten önceki durumu anlatır; bkz. `docs/SAPMALAR.md`.
 
+> **Not (güncel test sayısı):** aşağıdaki "1791 koşu, 1471 farklı" 01.12.2026 öğleden önceki ara koşudur. Güncel sayı: `kanit/test-sayilari-2026-12-01.txt` (1810 koşu, 0 hata, 1486 farklı).
+>
+> **Not (kapanış):** orta bulgular O-1..O-6 01.12.2026'da kapatıldı; kararlar `docs/SAPMALAR.md` içindeki 01.12.2026 satırlarındadır (O-1: G-38 bulut yol sorusu; O-2..O-4: rehber hafızası; O-5: release APK; O-6: G-41 dokunuş izleme).
+
 Kapsam: `git diff --stat hafta-4..HEAD` (165 dosya), 01.12 tam test koşusu (1791 koşu, 0 hata, 1471 farklı). Kaynak sırası: hoca > öğrenci > makale. Cihazda denenmedi; yalnız kod, belge ve derleme çıktısı okundu.
 
 Özet: yüksek 0, orta 6, düşük 8. Gizli anahtar bulunmadı. Bulut kapısı, maskeleme, onay akışı ve yalnız-debug yoklar tasarım olarak doğru; bulgular çoğunlukla rıza/saklama/şeffaflık ve belge tutarlılığı.

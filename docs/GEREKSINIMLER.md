@@ -2,7 +2,7 @@
 
 Sürüm: 2026-11-17 (Aşama 1) + aynı gün öğrenci kararları işlendi (Rev.2). Hazırlayan: uyum denetimi.
 Öncelik sırası: hoca > öğrenci > makaleler. Çelişkiler Bölüm 6'dadır, silinmemiştir.
-Etiket: `[ÖĞRENCİ-KARAR 17.11.2026 (n)]` = öğrencinin 17.11.2026'da verdiği 6 karardan n. olanı. Karar günlüğü ve doğrulama maddeleri Ek D'dedir. Haftalık takvim sembolik, bağlayıcı değildir; kullanıcı testleri en sonda öğrenci tarafından uygun kişilerle yapılır. [ÖĞRENCİ-KARAR 17.11.2026 (6)] **Güncelleme [DANIŞMAN-KARAR 01.12.2026]:** danışmanla yüz yüze görüşmede etik kurul başvurusu ve 65+ kullanıcı çalışması iptal edildi; yerine danışman onay verdiğinde (en geç takvim sonu) okuldan rızalı öğrencilerle kullanılabilirlik testi yapılır. Kullanıcı testi bulguları danışmanın belirleyeceği biçimde raporlanır. Uygulamanın gizlilik/güvenlik özellikleri değişmez. Etkilenen maddeler aşağıda işaretlidir (NFG-64, DEG-09, DEG-10, DEG-29, HS-02, Ek D).
+Etiket: `[ÖĞRENCİ-KARAR 17.11.2026 (n)]` = öğrencinin 17.11.2026'da verdiği 6 karardan n. olanı. Karar günlüğü ve doğrulama maddeleri Ek D'dedir. Haftalık takvim sembolik, bağlayıcı değildir; kullanıcı testleri en sonda öğrenci tarafından uygun kişilerle yapılır. [ÖĞRENCİ-KARAR 17.11.2026 (6)] **Güncelleme [DANIŞMAN-KARAR 01.12.2026]:** danışmanla yüz yüze görüşmede etik kurul başvurusu ve 65+ kullanıcı çalışması iptal edildi; yerine danışman onay verdiğinde (en geç takvim sonu) okuldan rızalı öğrencilerle kullanılabilirlik testi yapılır. Kullanıcı testi bulguları danışmanın belirleyeceği biçimde raporlanır. Uygulamanın gizlilik/güvenlik özellikleri değişmez. Etkilenen maddeler aşağıda işaretlidir (NFG-61, NFG-63, NFG-64, DEG-01, DEG-02, DEG-03, DEG-06, DEG-07, DEG-08, DEG-09, DEG-10, DEG-29, ÇEL-08, HS-02, Ek A, Ek C, Ek D). Bu maddelerdeki yaşlı oturumu, etik başvurusu ve katılımcı ayrıntıları yalnız tarihsel nottur, plandan çıkarıldı (01.12.2026).
 
 ## Etiketler ve öncelikler
 - `[HOCA]` = `hoca-geribildirim-hafta2.txt`. `[ÖĞRENCİ: ...]` = `tam-degerlendirme.txt` (Şekil 1 = akış, Şekil 2 = mimari, Tablo 2-6, § numarası), `literatur-arsivi.txt`, vizyon özeti (proje tanımı; eski `docs/PROJE-VIZYONU.md` git geçmişinde) ("vizyon"), diyagramlar. `[MAKALE-NN]` = `docs/arastirma/notlar/NN_*.md`. `[ÇIKARIM]` = kaynakta açıkça yok, dayanağı satırda yazılı; hepsi Ek B'de listelidir.
@@ -189,9 +189,9 @@ Etiket: `[ÖĞRENCİ-KARAR 17.11.2026 (n)]` = öğrencinin 17.11.2026'da verdiğ
 - **NFG-58** (Olmalı) Veri buluta giderken görünür bir gösterge çıkar. [MAKALE-23]
 - **NFG-59** (Zorunlu) Her veri türü için saklama süresi tanımlıdır ve otomatik silinir (süre değerleri açık, SS-07). [ÖĞRENCİ: Tablo 5]
 - **NFG-60** (Zorunlu) İlgili kişi hakları (görme, silme, rızayı geri çekme) uygulanabilir. [ÖĞRENCİ: Tablo 5] [MAKALE-22]
-- **NFG-61** (Zorunlu) Araştırma verisi kodludur; ad/iletişim ayrı tutulur; ses kaydı yalnızca ayrı izinle, katılımcının telefonunda şifreli saklanır ve kelime hata oranı hesaplanıp kontrol edildikten sonra silinir. [ÖĞRENCİ: Tablo 5]
+- **NFG-61** (Zorunlu) Araştırma verisi kodludur; ad/iletişim ayrı tutulur; ses kaydı yalnızca ayrı izinle, katılımcının telefonunda şifreli saklanır ve kelime hata oranı hesaplanıp kontrol edildikten sonra silinir. [ÖĞRENCİ: Tablo 5] [DANIŞMAN-KARAR 01.12.2026] Yaşlı katılımcı verisi toplanmaz; kural yalnız danışman onayıyla yapılacak öğrenci testinde geçerlidir (kayıt alınırsa 7 gün içinde silinir, V-15).
 - **NFG-62** (Zorunlu) Çalışmada gerçek hesap, kişisel içerik ve gerçek banka/ödeme işlemi kullanılmaz; test telefonu ve kurgusal içerik kullanılır. [ÖĞRENCİ: Tablo 4, Tablo 5]
-- **NFG-63** (Zorunlu) Savunmasız grup önlemleri uygulanır: baskısız gönüllülük, yanında yakın, yorgunlukta ara, destek bilgisi. [ÖĞRENCİ: Tablo 5] [HOCA: 40 dk yük uyarısı]
+- **NFG-63** (Zorunlu) Savunmasız grup önlemleri uygulanır: baskısız gönüllülük, yanında yakın, yorgunlukta ara, destek bilgisi. [ÖĞRENCİ: Tablo 5] [HOCA: 40 dk yük uyarısı] [DANIŞMAN-KARAR 01.12.2026] Yaşlı çalışması plandan çıkarıldı; baskısız gönüllülük ve mola ilkeleri öğrenci testinde sürer.
 - **NFG-64** (Zorunlu) Etik karar/onay netleşmeden yaşlı katılımcıdan tez verisi toplanmaz. [ÖĞRENCİ: §6.2] [HOCA: Esas sorun 1] [DANIŞMAN-KARAR 01.12.2026] Yaşlı katılımcıyla çalışma iptal; yaşlı katılımcıdan hiç veri toplanmaz. Öğrenci katılımcılarla test yalnız danışman onayıyla ve rızayla.
 - **NFG-65** (Zorunlu) Erişilebilirlik izni istenmeden önce, menüye girmeden görülen bir uygulama içi bilgilendirme ve açık onay vardır. [ÖĞRENCİ: §5.5] [HOCA: Play notu yerinde]
 - **NFG-66** (Zorunlu) Play'e çıkılırsa API 31+ erişilebilirlik beyan formu doldurulur. [ÖĞRENCİ: §5.5]
@@ -235,16 +235,16 @@ Etiket: `[ÖĞRENCİ-KARAR 17.11.2026 (n)]` = öğrencinin 17.11.2026'da verdiğ
 
 ## 5. Değerlendirme ve başarı ölçütleri
 
-Araştırma soruları: AS1 (tek netleştirme sorusu görev başarısını/niyet anlamayı artırıyor mu), AS2 ("Sen yap" ve "Ben yapayım" kiplerinde yardımsız tamamlama), AS3 (risk dereceli onay akışı istenmeyen işlemi azaltıyor mu, istemler anlaşılıyor mu). [ÖĞRENCİ: §1.1] Seçilen etik yol (A/B) belgenin başına AS'lerin altına tek cümleyle yazılacaktır. [HOCA] Hocanın ve makalelerin eşik değeri vermediği ölçütlerde eşik öğrenciden istenir (Bölüm 8).
+Araştırma soruları: AS1 (tek netleştirme sorusu görev başarısını/niyet anlamayı artırıyor mu), AS2 ("Sen yap" ve "Ben yapayım" kiplerinde yardımsız tamamlama), AS3 (risk dereceli onay akışı istenmeyen işlemi azaltıyor mu, istemler anlaşılıyor mu). [ÖĞRENCİ: §1.1] Seçilen etik yol (A/B) belgenin başına AS'lerin altına tek cümleyle yazılacaktır. [HOCA] [DANIŞMAN-KARAR 01.12.2026] Karşılandı: Yol A plandan çıkarıldı; değerlendirme sistem düzeyinde yapılır, karar cümlesi raporda yazılıdır. Hocanın ve makalelerin eşik değeri vermediği ölçütlerde eşik öğrenciden istenir (Bölüm 8).
 
-- **DEG-01** (Zorunlu) Etik yol kararı (A: kurul başvurusu / B: sistem düzeyi değerlendirme) yazılı notlanır ve Tablo 6'ya işlenir. [HOCA: Esas sorun 1] [ÖĞRENCİ: §6.2]
-- **DEG-02** (Zorunlu) AS1 ölçümleri: görev başarısı, niyetin doğru anlaşılma oranı, ek tur sayısı; alt ölçüm Türkçe yaşlı konuşmasında kelime hata oranı. [ÖĞRENCİ: Tablo 2, §1.1] [MAKALE-06, 12]
-- **DEG-03** (Zorunlu) AS1 ayrı kısa blok olarak tasarlanır: her katılımcıya 2-3 eksik komut, bir kez netleştirmeli bir kez netleştirmesiz; ya da kaydedilmiş komutlar üzerinde çevrim dışı. Yol B'de STAQ benzeri Türkçe komut setinde niyet doğruluğu ölçülür. [HOCA: Esas sorun 1-2] [MAKALE-06]
+- **DEG-01** (Zorunlu) Etik yol kararı (A: kurul başvurusu / B: sistem düzeyi değerlendirme) yazılı notlanır ve Tablo 6'ya işlenir. [HOCA: Esas sorun 1] [ÖĞRENCİ: §6.2] [DANIŞMAN-KARAR 01.12.2026] Karşılandı: kurul başvurusu yok, sistem düzeyi değerlendirme; karar raporda ve `docs/SAPMALAR.md` içinde.
+- **DEG-02** (Zorunlu) AS1 ölçümleri: görev başarısı, niyetin doğru anlaşılma oranı, ek tur sayısı; alt ölçüm Türkçe yaşlı konuşmasında kelime hata oranı. [ÖĞRENCİ: Tablo 2, §1.1] [MAKALE-06, 12] [DANIŞMAN-KARAR 01.12.2026] Yaşlı konuşması toplanmaz; kelime hata oranı geliştiricinin kendi sesiyle ölçüldü (`docs/olcum/`), yaşlı sesiyle ölçülmedi.
+- **DEG-03** (Zorunlu) AS1 ayrı kısa blok olarak tasarlanır: her katılımcıya 2-3 eksik komut, bir kez netleştirmeli bir kez netleştirmesiz; ya da kaydedilmiş komutlar üzerinde çevrim dışı. Yol B'de STAQ benzeri Türkçe komut setinde niyet doğruluğu ölçülür. [HOCA: Esas sorun 1-2] [MAKALE-06] [DANIŞMAN-KARAR 01.12.2026] Katılımcılı blok plandan çıkarıldı; niyet doğruluğu kaydedilmiş Türkçe komut seti üzerinde çevrim dışı ölçülür. Katılımcılı deneme yalnız danışman onayıyla yapılacak öğrenci testinde olur.
 - **DEG-04** (Zorunlu) AS2 ölçümleri: yardımsız tamamlama oranı, süre, hata sayısı, kip tercihi. [ÖĞRENCİ: Tablo 2, Tablo 4] [MAKALE-05, 04]
 - **DEG-05** (Zorunlu) AS2'de ölçülen şey "öğrenmenin hemen ardından yardımsız tamamlama" olarak adlandırılır; uzun süreli kalıcılık iddia edilmez. [HOCA: küçük düzeltmeler] [MAKALE-05]
-- **DEG-06** (Zorunlu) AS3 ölçümleri: riskli görev setinde yanlışlıkla gerçekleşen işlem oranı; onay istemlerinin anlaşılırlığı (5'li ölçek). [ÖĞRENCİ: Tablo 2, Tablo 4] [HOCA: Yol B örneği] [MAKALE-16]
-- **DEG-07** (Zorunlu) AS3 senaryoları kurgusal ve kısadır; katılımcı başına en çok 2 senaryo. [HOCA: Esas sorun 2]
-- **DEG-08** (Zorunlu) Her oturum için dakika dakika akış (karşılama, alıştırma, görevler, anket, mola) yazılır; toplam 40 dk'yı aşarsa görev sayısı azaltılır. [HOCA: Esas sorun 2] [ÖĞRENCİ: Tablo 4: 2 oturum x ~40 dk]
+- **DEG-06** (Zorunlu) AS3 ölçümleri: riskli görev setinde yanlışlıkla gerçekleşen işlem oranı; onay istemlerinin anlaşılırlığı (5'li ölçek). [ÖĞRENCİ: Tablo 2, Tablo 4] [HOCA: Yol B örneği] [MAKALE-16] [DANIŞMAN-KARAR 01.12.2026] Yanlış işlem oranı sistem düzeyinde riskli görev setiyle ölçülür; 5'li ölçek yalnız danışman onayıyla yapılacak öğrenci testinde sorulur.
+- **DEG-07** (Koşullu: öğrenci testi) AS3 senaryoları kurgusal ve kısadır; katılımcı başına en çok 2 senaryo. [HOCA: Esas sorun 2] [DANIŞMAN-KARAR 01.12.2026] Yalnız danışman onayıyla yapılacak öğrenci testinde uygulanır; yaşlı oturumu plandan çıkarıldı.
+- **DEG-08** (Koşullu: öğrenci testi) Her oturum için dakika dakika akış (karşılama, alıştırma, görevler, anket, mola) yazılır; toplam 40 dk'yı aşarsa görev sayısı azaltılır. [HOCA: Esas sorun 2] [ÖĞRENCİ: Tablo 4: 2 oturum x ~40 dk] [DANIŞMAN-KARAR 01.12.2026] Yalnız danışman onayıyla yapılacak öğrenci testi için yazılır; yaşlı oturumları plandan çıkarıldı.
 - **DEG-09** (Zorunlu) Pilotla süre ölçülür: 1-2 genç yetişkinle süre pilotu; 40 dk aşılırsa görev azaltılır. [HOCA: Bahar 1-2] [ÖĞRENCİ: Tablo 6: 2-3 yaşlı pilot] [DANIŞMAN-KARAR 01.12.2026] Yaşlı pilot iptal; süre denemesi öğrenci testlerinin parçası olur.
 - **DEG-10** (Zorunlu) Katılımcı: 65+, Türkçe, kendi telefonu; hedef 16, alt sınır 12; denekler içi, sıra dengeli; iki oturum arasında en az bir gün. [ÖĞRENCİ: Tablo 4] [DANIŞMAN-KARAR 01.12.2026] **İptal:** 65+ katılımcı yok; katılımcılar okuldan rızalı öğrenciler, sayı ve desen danışman onayında belirlenir.
 - **DEG-11** (Zorunlu) Görevler: kip başına 4 (kişi arama, mesaj yazma, ayar, hava durumu); test telefonu/hesabı; gerçek banka işlemi yok. [ÖĞRENCİ: Tablo 4]
@@ -283,7 +283,7 @@ Araştırma soruları: AS1 (tek netleştirme sorusu görev başarısını/niyet 
 - **ÇEL-05 Whisper karşılaştırma kümesi.** Hoca: tiny, base, small. Öğrenci (§4.1, Tablo 2): small, medium, turbo. Makale: en iyi large-v3 (WER 0,12), small 0,26 (Hollandaca, MacBook M1). Kazanan: [HOCA]; medium/turbo telefonda çalışabiliyorsa isteğe bağlı eklenir. Etki: DEG-14, TK-02.
 - **ÇEL-06 Mod adları.** Vizyon: "Yap" / "Rehber". Revize belge: "Sen yap" / "Ben yapayım" (§1, §4.2). Hoca: "Sen yap". Kazanan: [HOCA] + [ÖĞRENCİ: belge]; bu belgede bu adlar kullanılır. Yaşlıya görünen etiket açık karardır (TK-13). Not: "Ben yapayım" kullanıcı bakışıyla adlandırılmıştır (dokunmayı yaşlı yapar).
 - **ÇEL-07 ExplorAR bulgusu.** Belge §3.1/§4.2: "adım adım izletmek öğrenmeyi hızlandırıyor ama kalıcılığı azaltıyor". Hoca: ExplorAR kalıcılığı ölçmedi, öğrenmeden hemen sonra yardımsız tamamlamayı ölçtü (AR talimatı 34,4 sn, ExplorAR 18,3 sn). Kazanan: [HOCA]; [MAKALE-05] aynı yönde. Etki: DEG-05, KD-11. Vizyondaki "Rehber modunda kullanıcı kendisi yaptığı için daha iyi öğrenir" varsayımı da kanıtlı değil, AS2 hipotezi olarak kalır [MAKALE-05, 04].
-- **ÇEL-08 Pilot kapsamı.** Hoca: Bahar 1-2 pilotu 1-2 genç yetişkinle süre ölçmek için. Tablo 6: Bahar 2'de 2-3 yaşlı pilot. Kazanan: [HOCA] süre pilotu için; yaşlı pilot (etik onaya bağlı) ayrıca sürebilir. Etki: DEG-09.
+- **ÇEL-08 Pilot kapsamı.** Hoca: Bahar 1-2 pilotu 1-2 genç yetişkinle süre ölçmek için. Tablo 6: Bahar 2'de 2-3 yaşlı pilot. Kazanan: [HOCA] süre pilotu için. [DANIŞMAN-KARAR 01.12.2026] Yaşlı pilot plandan çıkarıldı; süre denemesi danışman onayıyla yapılacak öğrenci testlerinin parçasıdır. Etki: DEG-09.
 - **ÇEL-09 Netleştirme sayısı.** Öğrenci: tek kısa soru. Makale: en çok 3 takip sorusu [MAKALE-06]. Kazanan: [ÖĞRENCİ] (+ [MAKALE-21] tek soru ilkesi). Etki: FG-06.
 - **ÇEL-10 Dil modeli "yalnızca eylem planı" ve netleştirme.** Şekil 2: dil modeli yalnızca eylem planı verir; fakat Şekil 1 adım 2 netleştirme/yeniden ifade ister ve makaleler bunu dil modeliyle yapar [MAKALE-06, 12]. ÇÖZÜLDÜ (17.11.2026): Şekil 2'deki "dil modeli yalnızca eylem planı" öğrencinin kendi belgesidir; öğrenci bunu "eylem planı veya netleştirme sorusu" olarak genişletmeyi onayladı. Netleştirme önce cihaz verisine bakan kurallarla, yetmezse aynı çağrıda dönen "netleştirme sorusu" alanıyla yapılır; ek tur yok. Kazanan: [ÖĞRENCİ-KARAR 17.11.2026 (3)] (öğrenci belgesini kendisi güncelledi; hoca çelişmiyor). Etki: FG-100..FG-102, NFG-24, TK-06, ÇEL-09 (tek soru sınırı korunur).
 - **ÇEL-15 Play uyumlu yürütücü.** Hocanın "gelecek çalışma 1" önerisi (insan-onaylı tarif, Play uyumu) vs öğrencinin "yalnız APK/demo yeter" kararı. Hoca bunu "Zorunlu değil" diye işaretlemişti, dolayısıyla açık bir zorunlu talep ihlal edilmedi. Kazanan: [ÖĞRENCİ-KARAR 17.11.2026 (1)]; KVKK/gizlilik değişmez. Etki: NFG-70 (planlanmadı), KD-12, TK-11.
@@ -353,20 +353,20 @@ Durum: KARAR VERİLDİ (17.11.2026): TK-01, TK-02 (yöntem), TK-06, TK-11, TK-15
 Belge işi = uygulama gereksinimi değil, rapor/teslim işidir.
 - [x] Etik yol kararı [DANIŞMAN-KARAR 01.12.2026]: başvuru yok, sistem düzeyi değerlendirme + danışman onayıyla öğrenci testleri. Eski madde: yazılı not; AS'lerin altına tek cümle; Tablo 6 güncelle (belge işi) → DEG-01, DEG-29, NFG-64, HS-01
 - [~] (iptal, [DANIŞMAN-KARAR 01.12.2026]) Yol A ise protokol, onam formu, aydınlatma taslağı Güz 1 sonu; kurul tarihleri (belge işi) → NFG-56, NFG-57, NFG-61, NFG-63
-- [ ] Yol B ise AS1-AS3 sistem düzeyinde yeniden yaz: AS3 yanlış işlem oranı, AS1 STAQ benzeri komut seti → DEG-02, DEG-03, DEG-06, DEG-15, DEG-16, DEG-22
-- [ ] Tablo 4: dakika dakika oturum akışı, toplam ≤40 dk → DEG-08, NFG-63
-- [ ] Tablo 4: AS1 için ayrı desen satırı; 2-3 eksik komut, netleştirmeli/siz veya çevrim dışı → DEG-03, FG-06, FG-07
-- [ ] AS3 senaryoları kurgusal, kısa, katılımcı başına ≤2 → DEG-07
+- [x] (hafta-4 raporu) Yol B'ye denk sistem düzeyi değerlendirme; AS1-AS3 sistem düzeyinde yeniden yazıldı: AS3 yanlış işlem oranı, AS1 STAQ benzeri komut seti → DEG-02, DEG-03, DEG-06, DEG-15, DEG-16, DEG-22
+- [~] ([DANIŞMAN-KARAR 01.12.2026] yaşlı oturumu plandan çıkarıldı; yalnız danışman onayıyla yapılacak öğrenci testi için) Tablo 4: dakika dakika oturum akışı, toplam ≤40 dk → DEG-08, NFG-63
+- [~] ([DANIŞMAN-KARAR 01.12.2026] katılımcılı desen plandan çıkarıldı; AS1 kaydedilmiş komut setinde çevrim dışı ölçülür) Tablo 4: AS1 için ayrı desen satırı; 2-3 eksik komut, netleştirmeli/siz veya çevrim dışı → DEG-03, FG-06, FG-07
+- [~] ([DANIŞMAN-KARAR 01.12.2026] yalnız danışman onayıyla yapılacak öğrenci testinde) AS3 senaryoları kurgusal, kısa, katılımcı başına ≤2 → DEG-07
 - [ ] Süre denemesi öğrenci testleriyle birlikte, danışman onayı gelince → DEG-09
 - [ ] ExplorAR cümlesi düzeltmesi (Bölüm 3, 4.2; belge işi) → ÇEL-07, DEG-05, KD-11
 - [ ] Xu vd. DOI/sayfa, Li vd. sayfa aralığı, AI beyanında Şekil 2 üretim notu (belge işi) → kapsam dışı (uygulama gereksinimi yok)
 - [ ] Radford 2023, Brooke 1996, Bangor 2008 incelendi/eklendi; Türkçe SUS kaynağı → DEG-12, DEG-14, HS-07
-- [ ] Whisper sürümleri telefonda hız ölçüm tablosu (Güz 2-3) → DEG-14, DEG-32, NFG-19, NFG-75, TK-02, ÇEL-05, ÇEL-16 (motor seçimi sonucundan bağımsız hazırlanır)
+- [x] (hafta-4, `docs/olcum/ozet-2026-12-01.md`) Whisper sürümleri telefonda hız ölçüm tablosu (Güz 2-3) → DEG-14, DEG-32, NFG-19, NFG-75, TK-02, ÇEL-05, ÇEL-16 (motor seçimi sonucundan bağımsız hazırlanır)
 - [ ] Güvenlik testlerinde riskli görev seti = AS3 senaryoları (Güz 4-5) → DEG-15, DEG-16, NFG-45
 - [ ] Ara rapor taslağına belgenin güncel sürümü (belge işi) → HS-09
-- [ ] Sonraki teslim: etik kararı notu, güncel Tablo 4, Android iskeletinden ekran görüntüsü/video → DEG-01, DEG-08, DEG-30
+- [x] (hafta-4 teslimi: karar notu, uygulama videoları) Sonraki teslim: etik kararı notu, güncel Tablo 4, Android iskeletinden ekran görüntüsü/video → DEG-01, DEG-08, DEG-30
 - [ ] (Zorunlu değil) Play uyumlu "Sen yap" sürümü → NFG-70, TK-11, FG-42. YAPILMAYACAK (öğrenci kararı 17.11.2026 (1)); hoca zorunlu tutmadığı için çelişki yok; hocaya raporda gerekçe yazılmalı.
-- [ ] (Zorunlu değil) Türkçe yaşlı komut veri kümesi → KD-06, DEG-22
+- [~] ([DANIŞMAN-KARAR 01.12.2026] yaşlı verisi toplanmaz) (Zorunlu değil) Türkçe yaşlı komut veri kümesi → KD-06, DEG-22
 - [ ] (Zorunlu değil) Whisper telefonda Türkçe başarım bağımsız bulgu → DEG-14
 - [ ] (Zorunlu değil) Aile katmanı genişletmesi → KD-05, TK-12, FG-61, FG-62
 - [ ] (Zorunlu değil) Yayın hedefi → kapsam dışı
@@ -389,5 +389,5 @@ FG-02, FG-27, FG-39, FG-50, FG-51, FG-75; NFG-01, NFG-03, NFG-13, NFG-23, NFG-32
 - Play Store yayını: yapılmayacak (öğrenci kararı 17.11.2026 (1)); ücret doğmaz.
 - Gemini/Groq ücretsiz katmanı: kota dolunca ücretli plana geçilmez; asistan yalnız cihaz içi modda sürer (NFG-25, FG-103).
 - İki markalı test telefonu (NFG-33): cihaz yoksa maliyet doğar (SS-09).
-- Kullanıcı çalışması: katılımcı ulaşımı/ikram/ses ekipmanı maliyeti hocayla netleştirilmeli (Tablo 4 kanalları). [ÇIKARIM]
+- Kullanıcı çalışması: katılımcı ulaşımı/ikram/ses ekipmanı maliyeti hocayla netleştirilmeli (Tablo 4 kanalları). [ÇIKARIM] [DANIŞMAN-KARAR 01.12.2026] 65+ çalışması plandan çıkarıldı; öğrenci testi okulda yapılır, maliyet beklenmez.
 - Whisper/gömme/küçük model dosyaları ve çizim (draw.io) ücretsizdir; paralı çalışma anı API'si yoktur.

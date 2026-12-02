@@ -1,23 +1,20 @@
-# gitleaks 8.30.1, 2026-12-01T16:01:49, commit 31c6daf (+ calisma klasoru: UD-4 duzeltmeleri, commit edilmemis)
-# Bulunan degerler --redact ile gizlenir; sahte ornek/test degerleri .gitleaksignore icinde.
---- gitleaks git . (tum git gecmisi):
-4:02PM INF 32 commits scanned.
-4:02PM INF scanned ~10394772 bytes (10.39 MB) in 20.7s
-4:02PM INF no leaks found
+# Gizli veri taramasi: gitleaks 8.30.1, 2026-12-02 13:01 (dosya adi ilk taramanin tarihini korur; bu icerik 02.12.2026 yeniden taramasidir)
+# Taranan hedef: TESLIM DEPOSU (hocaya verilen depo; tek commit + klasorun guncel hali). Gelistirme sirasindaki calisma deposu degil.
+# Ayarlar: depodaki .gitleaks.toml (varsayilan kurallar + sahte deger listesi) ve .gitleaksignore; bulunan degerler --redact ile gizlenir.
+# Komutlar: gitleaks git . --redact -c .gitleaks.toml --gitleaks-ignore-path .gitleaksignore
+#           gitleaks dir . --redact -c .gitleaks.toml --gitleaks-ignore-path .gitleaksignore
+# Yerel kullanici klasoru yolu ciktida gecmiyor (maske gerekmedi).
+--- gitleaks git . (teslim deposunun git gecmisi):
+1:01PM INF 1 commits scanned.
+1:01PM INF scanned ~9376375 bytes (9.38 MB) in 538ms
+1:01PM INF no leaks found
+--- gitleaks dir . (teslim deposu klasoru):
+1:01PM INF scanned ~9548270 bytes (9.55 MB) in 311ms
+1:01PM INF no leaks found
 
---- gitleaks dir . (calisma klasoru):
-4:02PM ERR error="could not read file: read .gradle\\8.14.3\\checksums\\checksums.lock: Başka bir işlem dosyanın bir bölümünü kilitlediğinden bu işlem dosyaya erişemiyor." path=".gradle\\8.14.3\\checksums\\checksums.lock"
-4:02PM ERR error="could not read file: read .gradle\\8.14.3\\fileHashes\\fileHashes.lock: Başka bir işlem dosyanın bir bölümünü kilitlediğinden bu işlem dosyaya erişemiyor." path=".gradle\\8.14.3\\fileHashes\\fileHashes.lock"
-4:02PM ERR error="could not read file: read .gradle\\buildOutputCleanup\\buildOutputCleanup.lock: Başka bir işlem dosyanın bir bölümünü kilitlediğinden bu işlem dosyaya erişemiyor." path=".gradle\\buildOutputCleanup\\buildOutputCleanup.lock"
-4:02PM ERR error="could not read file: read .gradle\\8.14.3\\executionHistory\\executionHistory.lock: Başka bir işlem dosyanın bir bölümünü kilitlediğinden bu işlem dosyaya erişemiyor." path=".gradle\\8.14.3\\executionHistory\\executionHistory.lock"
-4:04PM INF scanned ~398762862 bytes (398.76 MB) in 2m24s
-4:04PM WRN leaks found: 73
-
---- gitleaks dir kanit (kanit klasoru):
-4:04PM INF scanned ~107088 bytes (107.09 KB) in 55.9ms
-4:04PM INF no leaks found
-
---- ozet (dir . bulgularinin yeri, gitleaks --report-format json ile):
-70 build/g38k/bt.log (generic-api-key), 1 build/g38k/dark.log: cihaz log dosyalari, build/ .gitignore'da, depoya girmez.
-2 signing.properties (generic-api-key): release imza parolasi (UD-4 O-5), bilerek yerel; .gitignore'da, git gecmisinde yok (yukaridaki git taramasi: no leaks found).
-Izlenen dosyalarda ve kanit/ klasorunde gercek bulgu yok. testapp FAKE_PASSWORD ve UD-4.md alintisi sahte deger: satirda gitleaks:allow, gecmis parmak izleri .gitleaksignore'da.
+--- ozet:
+Sonuc: 0 bulgu (git gecmisi ve klasor).
+Muaf tutulan sahte degerler (gercek sir degil): proxy/.dev.vars.example ornek erisim kodu, proxy/test/helpers.js test sabiti,
+testapp/.../Ekranlar.kt G-29 sahte parolasi ve docs/denetim/UD-4.md icindeki alintisi. Liste: .gitleaks.toml ve .gitleaksignore.
+.gitleaksignore icindeki commit kimlikli parmak izleri gelistirme sirasindaki calisma deposuna aittir (README "Commit gecmisi").
+Onceki tarama (01.12.2026) calisma deposunda yapilmisti; teslim deposunu temsil etmedigi icin bu ciktiyla degistirildi.
