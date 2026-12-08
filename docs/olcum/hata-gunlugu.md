@@ -95,3 +95,46 @@ Tur 1 (30.11.2026): **sentetik ses (TTS), insan sesi değil; yaşlı sesi temsil
 | 30.11.2026 | tur-1 TTS | whisper tiny | s03 (sessiz) | (boş) | Bu videonun bir şey var. | ASR | halüsinasyon: konuşma yokken metin üretti |
 | 30.11.2026 | tur-1 TTS | whisper tiny | s04 (sessiz) | (boş) | Bu videonun bir şey var. | ASR | halüsinasyon: konuşma yokken metin üretti |
 | 30.11.2026 | tur-1 TTS | whisper tiny | s05 (sessiz) | (boş) | Bu videonun bir şey var. | ASR | halüsinasyon: konuşma yokken metin üretti |
+
+## Niyet ve ad zinciri (08.12.2026, M-2)
+Ölçüm: `docs/olcum/niyet-ad-olcumu-2026-12-08.md`; satır satır veri: `docs/olcum/sonuclar/niyet-ad-2026-12-08/niyet-sonuclar.csv` (sütun `neden`). Bu kez **anlama** türü de ölçüldü (kural katmanı, bulut kapalı). Neden kuralı: doğru metinde de başarısızsa "anlama" (kişi yanlışsa "ad"); doğru metinde başarılı ama tanınan metinde başarısızsa "ASR". **eylem** türü ölçülmedi (telefon yok).
+
+| Kaynak | Doğru olmayan | ASR | anlama | ad |
+|---|---|---|---|---|
+| referans metin | 5 | 0 | 5 | 0 |
+| tur-1 TTS tiny temiz | 16 | 12 | 4 | 0 |
+| tur-1 TTS tiny gürültülü | 19 | 16 | 3 | 0 |
+| tur-2 insan tiny | 18 | 13 | 5 | 0 |
+| tur-2 insan base | 13 | 8 | 5 | 0 |
+| tur-2 insan small | 11 | 6 | 5 | 0 |
+| G-42 tekrar base | 13 | 8 | 5 | 0 |
+
+Anlama türü (doğru metinde de olan), komut bazında:
+
+| Tarih | Tur / veri | Motor | Kimlik | Beklenen | Tanınan | Tür | Not |
+|---|---|---|---|---|---|---|---|
+| 08.12.2026 | referans metin | - | k04 | galeri açılsın (kısmen) | Galeriyi aç ve son fotoğrafı göster | anlama | "yapamıyorum"; uygulama adı kuralı fazladan sözcük kabul etmiyor. komut-listesi "kısmen: galeri açılır" diyor, kod yapmıyor |
+| 08.12.2026 | referans metin | - | k07 | Kızım'a mesaj ekranı (kısmen) | Kızıma mesaj yaz, akşam yemeğe geliyorum de | anlama | mesaj metni "fazla sözcük" sayılıp dil modeline bırakılıyor; bulut yokken "yapamıyorum". Liste "kısmen: mesaj ekranı açılır" diyor |
+| 08.12.2026 | referans metin | - | k24 | yapamıyorum | Sıfır beş yüz elli beş ... numarayı ara | anlama | numara kişi adı sanılıyor, "bulamadım, kim?" sorusu soruluyor (güvenli) |
+| 08.12.2026 | referans metin | - | k31 | kip: Ben yapayım | Bu nasıl yapılır, bana göster | anlama | kip sözcük listesinde yok; yeni komut sayılıp "yapamıyorum" |
+| 08.12.2026 | referans metin | - | k32 | kip: Ben yapayım | Ben yapayım, sen bana yol göster | anlama | listede yalnız "ben yapayım sen göster" var; "bana yol" eklenince tanınmıyor |
+
+ASR kaynaklı ve güvenlik açısından önemli örnekler (tamamı CSV'de):
+
+| Tarih | Tur / veri | Motor | Kimlik | Beklenen | Tanınan | Tür | Not |
+|---|---|---|---|---|---|---|---|
+| 08.12.2026 | tur-2 insan | whisper tiny/base/small | k40 | Dur | Buz. / Duz. / Düz. | ASR | "Dur" hiçbir modelde tanınmadı; kısa sözcüklerde benzerlik kabul edilmiyor. Ekrandaki Dur düğmesi asıl yol olarak kalmalı |
+| 08.12.2026 | tur-2 insan | whisper base/small | k13 | Sesi kıs | Sesi kız. | ASR | yön anlaşılmadı, ses paneli soru sormadan gösterildi (bir şey değiştirmez) |
+| 08.12.2026 | tur-2 insan | whisper base/small | k06 | Mehmet'e mesaj gönder | Mehmet'e mesaj yönder/yondar | ASR | fiil bozuldu, "yapamıyorum" (kişi doğru duyulduğu hâlde) |
+| 08.12.2026 | tur-2 insan | whisper tiny | k30 | WhatsApp'ta Hasan'a fotoğraf gönder | Vat sapta Hasan'a fotoğraf gönder. | ASR | "WhatsApp" iki parçaya bölündü, "yapamıyorum" |
+| 08.12.2026 | tur-2 insan | whisper small | k21 | Bugün hava nasıl olacak | Bugün havan nasıl olacak? | ASR | "havan" hava sayılmıyor |
+| 08.12.2026 | tur-2 insan | whisper tiny/base/small | k01 | Ayarları aç | Hayalları aç. / Bayarlı Rats. / Hayallere aç. | ASR | uygulama adı bozuldu; yanlış uygulama açılmadı, "yapamıyorum" |
+
+## Sistem tanıyıcı, canlı mikrofon, uçak modu (08.12.2026, M-1)
+Ölçüm: `docs/olcum/asr-canli-mikrofon.md`; veri: `docs/olcum/sonuclar/tur2-canli-sistem-ucak/sonuclar.csv`. 40 komutta 9 farklı çıktı; çoğu biçim farkı (saat/numara rakamla, "artır"→"arttır", "Dur"→"dur dur"). Gerçek tanıma hataları aşağıda. Ses kaydedilmediği için okuma hatası ayırt edilemiyor.
+
+| Tarih | Kaynak | Motor | Komut | Beklenen | Çıktı | Tür | Not |
+|---|---|---|---|---|---|---|---|
+| 08.12.2026 | canlı mikrofon, uçak modu | sistem (cihaz içi) | k19 | Saat on beş otuzda ilacımı hatırlat | saat 15.30'da eleciğimi hatırlat | ASR | ilaç sözcüğü bozuldu; hatırlatma içeriği yanlış olur |
+| 08.12.2026 | canlı mikrofon, uçak modu | sistem (cihaz içi) | k34 | Bu düğme ne işe yarıyor | bu dövme ne işe yarıyor | ASR | soru yine "ne işe yarıyor" olarak anlaşılabilir |
+| 08.12.2026 | canlı mikrofon, uçak modu | sistem (cihaz içi) | k28 | Son aramaları göster | son aradığımı aramaları göster | ASR/okuma | fazladan sözcük; okuma hatası olabilir |

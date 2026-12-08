@@ -75,6 +75,9 @@ interface ClarifyPhrases : ContactPhrases {
     /** "Sesi açayım mı?" / "Sesi kısayım mı?" / "Ses ayarını göstereyim mi?" */
     fun confirmVolume(up: Boolean?): String
 
+    /** M-2b: "Sesi açayım mı, kısayım mı?" (volume word with an unclear word, e.g. ASR "sesi kız"). */
+    fun askVolumeDirection(): String = "Sesi açayım mı, kısayım mı?"
+
     /** "Ekran ayarlarını açayım mı?" */
     fun confirmDisplaySettings(): String
 

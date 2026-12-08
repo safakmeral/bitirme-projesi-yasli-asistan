@@ -1,0 +1,5 @@
+run,engine,model,settings,source,condition,clip,audio_ms,process_ms,rtf,load_ms,peak_pss_mb,vad,n_ham,err_ham,wer_ham,n_noktalama,err_noktalama,wer_noktalama,n_turkce,err_turkce,wer_turkce,cer_turkce,hallucination,loop,error,reference,hypothesis
+canli-20261208-212702,system,android-ondevice,canli-mikrofon,canli,canli-mikrofon,k01,3198,1,0.0003,0,0,canli,2,1,0.5000,2,0,0.0000,2,0,0.0000,0.0000,,0,,Ayarları aç,ayarları aç
+canli-20261208-212702,system,android-ondevice,canli-mikrofon,canli,canli-mikrofon,k02,2562,1,0.0004,0,0,canli,2,1,0.5000,2,0,0.0000,2,0,0.0000,0.0000,,0,,WhatsApp'ı aç,whatsapp'ı aç
+canli-20261208-212702,system,android-ondevice,canli-mikrofon,canli,canli-mikrofon,k03,2565,2,0.0008,0,0,canli,2,1,0.5000,2,0,0.0000,2,0,0.0000,0.0000,,0,,Kamerayı aç,kamerayı aç
+canli-20261208-212702,system,android-ondevice,canli-mikrofon,canli,canli-sessiz,s01,7686,133,0.0173,0,0,canli,0,0,,0,0,,0,0,,,0,0,,,

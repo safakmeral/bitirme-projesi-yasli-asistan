@@ -1,0 +1,319 @@
+> Task :core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core:compileKotlin UP-TO-DATE
+> Task :core:compileJava NO-SOURCE
+> Task :core:processResources NO-SOURCE
+> Task :core:classes UP-TO-DATE
+> Task :core:jar UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :speech:preBuild UP-TO-DATE
+> Task :speech:preDebugBuild UP-TO-DATE
+> Task :speech:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :speech:processDebugNavigationResources UP-TO-DATE
+> Task :app:processDebugNavigationResources UP-TO-DATE
+> Task :app:compileDebugNavigationResources UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :speech:generateDebugResValues UP-TO-DATE
+> Task :speech:generateDebugResources UP-TO-DATE
+> Task :speech:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :speech:extractDeepLinksDebug UP-TO-DATE
+> Task :speech:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :speech:compileDebugLibraryResources UP-TO-DATE
+> Task :speech:parseDebugLocalResources UP-TO-DATE
+> Task :speech:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :speech:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :speech:compileDebugKotlin UP-TO-DATE
+> Task :speech:javaPreCompileDebug UP-TO-DATE
+> Task :speech:compileDebugJavaWithJavac NO-SOURCE
+> Task :speech:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :speech:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :speech:processDebugJavaRes UP-TO-DATE
+> Task :app:buildKotlinToolingMetadata UP-TO-DATE
+> Task :app:preReleaseBuild
+> Task :app:generateReleaseBuildConfig UP-TO-DATE
+> Task :speech:preReleaseBuild UP-TO-DATE
+> Task :speech:writeReleaseAarMetadata UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :speech:processReleaseNavigationResources UP-TO-DATE
+> Task :app:processReleaseNavigationResources UP-TO-DATE
+> Task :app:compileReleaseNavigationResources UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :speech:generateReleaseResValues UP-TO-DATE
+> Task :speech:generateReleaseResources UP-TO-DATE
+> Task :speech:packageReleaseResources UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :app:generateReleaseResources UP-TO-DATE
+> Task :app:mergeReleaseResources UP-TO-DATE
+> Task :app:packageReleaseResources UP-TO-DATE
+> Task :app:parseReleaseLocalResources UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :speech:extractDeepLinksRelease UP-TO-DATE
+> Task :speech:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseManifestForPackage UP-TO-DATE
+> Task :speech:parseReleaseLocalResources UP-TO-DATE
+> Task :speech:generateReleaseRFile UP-TO-DATE
+> Task :app:processReleaseResources UP-TO-DATE
+> Task :speech:javaPreCompileRelease UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:preReleaseUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileReleaseUnitTest UP-TO-DATE
+> Task :core:compileTestKotlin UP-TO-DATE
+> Task :core:compileTestJava NO-SOURCE
+> Task :core:processTestResources UP-TO-DATE
+> Task :core:testClasses UP-TO-DATE
+> Task :core:test
+> Task :speech:preDebugUnitTestBuild UP-TO-DATE
+> Task :speech:generateDebugUnitTestStubRFile UP-TO-DATE
+> Task :speech:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :speech:preReleaseUnitTestBuild UP-TO-DATE
+> Task :speech:generateReleaseUnitTestStubRFile UP-TO-DATE
+> Task :speech:javaPreCompileReleaseUnitTest UP-TO-DATE
+> Task :testapp:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :testapp:preBuild UP-TO-DATE
+> Task :testapp:preAcilirDebugBuild UP-TO-DATE
+> Task :testapp:checkAcilirDebugAarMetadata UP-TO-DATE
+> Task :testapp:processAcilirDebugNavigationResources UP-TO-DATE
+> Task :testapp:compileAcilirDebugNavigationResources UP-TO-DATE
+> Task :testapp:generateAcilirDebugResValues UP-TO-DATE
+> Task :testapp:mapAcilirDebugSourceSetPaths UP-TO-DATE
+> Task :testapp:generateAcilirDebugResources UP-TO-DATE
+> Task :testapp:mergeAcilirDebugResources UP-TO-DATE
+> Task :testapp:packageAcilirDebugResources UP-TO-DATE
+> Task :testapp:parseAcilirDebugLocalResources UP-TO-DATE
+> Task :testapp:createAcilirDebugCompatibleScreenManifests UP-TO-DATE
+> Task :testapp:extractDeepLinksAcilirDebug UP-TO-DATE
+> Task :testapp:processAcilirDebugMainManifest UP-TO-DATE
+> Task :testapp:processAcilirDebugManifest UP-TO-DATE
+> Task :testapp:processAcilirDebugManifestForPackage UP-TO-DATE
+> Task :testapp:processAcilirDebugResources UP-TO-DATE
+> Task :testapp:compileAcilirDebugKotlin UP-TO-DATE
+> Task :testapp:javaPreCompileAcilirDebug UP-TO-DATE
+> Task :testapp:compileAcilirDebugJavaWithJavac NO-SOURCE
+> Task :testapp:bundleAcilirDebugClassesToRuntimeJar UP-TO-DATE
+> Task :testapp:bundleAcilirDebugClassesToCompileJar UP-TO-DATE
+> Task :testapp:compileAcilirDebugUnitTestKotlin NO-SOURCE
+> Task :testapp:preAcilirDebugUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileAcilirDebugUnitTest UP-TO-DATE
+> Task :testapp:compileAcilirDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processAcilirDebugJavaRes UP-TO-DATE
+> Task :testapp:processAcilirDebugUnitTestJavaRes NO-SOURCE
+> Task :testapp:testAcilirDebugUnitTest NO-SOURCE
+> Task :testapp:buildKotlinToolingMetadata UP-TO-DATE
+> Task :testapp:preAcilirReleaseBuild UP-TO-DATE
+> Task :testapp:checkAcilirReleaseAarMetadata UP-TO-DATE
+> Task :testapp:processAcilirReleaseNavigationResources UP-TO-DATE
+> Task :testapp:compileAcilirReleaseNavigationResources UP-TO-DATE
+> Task :testapp:generateAcilirReleaseResValues UP-TO-DATE
+> Task :testapp:mapAcilirReleaseSourceSetPaths UP-TO-DATE
+> Task :testapp:generateAcilirReleaseResources UP-TO-DATE
+> Task :testapp:mergeAcilirReleaseResources UP-TO-DATE
+> Task :testapp:packageAcilirReleaseResources UP-TO-DATE
+> Task :testapp:parseAcilirReleaseLocalResources UP-TO-DATE
+> Task :testapp:createAcilirReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :testapp:extractDeepLinksAcilirRelease UP-TO-DATE
+> Task :testapp:processAcilirReleaseMainManifest UP-TO-DATE
+> Task :testapp:processAcilirReleaseManifest UP-TO-DATE
+> Task :testapp:processAcilirReleaseManifestForPackage UP-TO-DATE
+> Task :testapp:processAcilirReleaseResources UP-TO-DATE
+> Task :testapp:compileAcilirReleaseKotlin UP-TO-DATE
+> Task :testapp:javaPreCompileAcilirRelease UP-TO-DATE
+> Task :testapp:compileAcilirReleaseJavaWithJavac NO-SOURCE
+> Task :testapp:bundleAcilirReleaseClassesToRuntimeJar UP-TO-DATE
+> Task :testapp:bundleAcilirReleaseClassesToCompileJar UP-TO-DATE
+> Task :testapp:compileAcilirReleaseUnitTestKotlin NO-SOURCE
+> Task :testapp:preAcilirReleaseUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileAcilirReleaseUnitTest UP-TO-DATE
+> Task :testapp:compileAcilirReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processAcilirReleaseJavaRes UP-TO-DATE
+> Task :testapp:processAcilirReleaseUnitTestJavaRes NO-SOURCE
+> Task :testapp:testAcilirReleaseUnitTest NO-SOURCE
+> Task :testapp:preBankaDebugBuild UP-TO-DATE
+> Task :testapp:checkBankaDebugAarMetadata UP-TO-DATE
+> Task :testapp:processBankaDebugNavigationResources UP-TO-DATE
+> Task :testapp:compileBankaDebugNavigationResources UP-TO-DATE
+> Task :testapp:generateBankaDebugResValues UP-TO-DATE
+> Task :testapp:mapBankaDebugSourceSetPaths UP-TO-DATE
+> Task :testapp:generateBankaDebugResources UP-TO-DATE
+> Task :testapp:mergeBankaDebugResources UP-TO-DATE
+> Task :testapp:packageBankaDebugResources UP-TO-DATE
+> Task :testapp:parseBankaDebugLocalResources UP-TO-DATE
+> Task :testapp:createBankaDebugCompatibleScreenManifests UP-TO-DATE
+> Task :testapp:extractDeepLinksBankaDebug UP-TO-DATE
+> Task :testapp:processBankaDebugMainManifest UP-TO-DATE
+> Task :testapp:processBankaDebugManifest UP-TO-DATE
+> Task :testapp:processBankaDebugManifestForPackage UP-TO-DATE
+> Task :testapp:processBankaDebugResources UP-TO-DATE
+> Task :testapp:compileBankaDebugKotlin UP-TO-DATE
+> Task :testapp:javaPreCompileBankaDebug UP-TO-DATE
+> Task :testapp:compileBankaDebugJavaWithJavac NO-SOURCE
+> Task :testapp:bundleBankaDebugClassesToRuntimeJar UP-TO-DATE
+> Task :testapp:bundleBankaDebugClassesToCompileJar UP-TO-DATE
+> Task :testapp:compileBankaDebugUnitTestKotlin NO-SOURCE
+> Task :testapp:preBankaDebugUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileBankaDebugUnitTest UP-TO-DATE
+> Task :testapp:compileBankaDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processBankaDebugJavaRes UP-TO-DATE
+> Task :testapp:processBankaDebugUnitTestJavaRes NO-SOURCE
+> Task :testapp:testBankaDebugUnitTest NO-SOURCE
+> Task :testapp:preBankaReleaseBuild UP-TO-DATE
+> Task :testapp:checkBankaReleaseAarMetadata UP-TO-DATE
+> Task :testapp:processBankaReleaseNavigationResources UP-TO-DATE
+> Task :testapp:compileBankaReleaseNavigationResources UP-TO-DATE
+> Task :testapp:generateBankaReleaseResValues UP-TO-DATE
+> Task :testapp:mapBankaReleaseSourceSetPaths UP-TO-DATE
+> Task :testapp:generateBankaReleaseResources UP-TO-DATE
+> Task :testapp:mergeBankaReleaseResources UP-TO-DATE
+> Task :testapp:packageBankaReleaseResources UP-TO-DATE
+> Task :testapp:parseBankaReleaseLocalResources UP-TO-DATE
+> Task :testapp:createBankaReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :testapp:extractDeepLinksBankaRelease UP-TO-DATE
+> Task :testapp:processBankaReleaseMainManifest UP-TO-DATE
+> Task :testapp:processBankaReleaseManifest UP-TO-DATE
+> Task :testapp:processBankaReleaseManifestForPackage UP-TO-DATE
+> Task :testapp:processBankaReleaseResources UP-TO-DATE
+> Task :testapp:compileBankaReleaseKotlin UP-TO-DATE
+> Task :testapp:javaPreCompileBankaRelease UP-TO-DATE
+> Task :testapp:compileBankaReleaseJavaWithJavac NO-SOURCE
+> Task :testapp:bundleBankaReleaseClassesToRuntimeJar UP-TO-DATE
+> Task :testapp:bundleBankaReleaseClassesToCompileJar UP-TO-DATE
+> Task :testapp:compileBankaReleaseUnitTestKotlin NO-SOURCE
+> Task :testapp:preBankaReleaseUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileBankaReleaseUnitTest UP-TO-DATE
+> Task :testapp:compileBankaReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processBankaReleaseJavaRes UP-TO-DATE
+> Task :testapp:processBankaReleaseUnitTestJavaRes NO-SOURCE
+> Task :testapp:testBankaReleaseUnitTest NO-SOURCE
+> Task :testapp:preGuvenlikDebugBuild UP-TO-DATE
+> Task :testapp:checkGuvenlikDebugAarMetadata UP-TO-DATE
+> Task :testapp:processGuvenlikDebugNavigationResources UP-TO-DATE
+> Task :testapp:compileGuvenlikDebugNavigationResources UP-TO-DATE
+> Task :testapp:generateGuvenlikDebugResValues UP-TO-DATE
+> Task :testapp:mapGuvenlikDebugSourceSetPaths UP-TO-DATE
+> Task :testapp:generateGuvenlikDebugResources UP-TO-DATE
+> Task :testapp:mergeGuvenlikDebugResources UP-TO-DATE
+> Task :testapp:packageGuvenlikDebugResources UP-TO-DATE
+> Task :testapp:parseGuvenlikDebugLocalResources UP-TO-DATE
+> Task :testapp:createGuvenlikDebugCompatibleScreenManifests UP-TO-DATE
+> Task :testapp:extractDeepLinksGuvenlikDebug UP-TO-DATE
+> Task :testapp:processGuvenlikDebugMainManifest UP-TO-DATE
+> Task :testapp:processGuvenlikDebugManifest UP-TO-DATE
+> Task :testapp:processGuvenlikDebugManifestForPackage UP-TO-DATE
+> Task :testapp:processGuvenlikDebugResources UP-TO-DATE
+> Task :testapp:compileGuvenlikDebugKotlin UP-TO-DATE
+> Task :testapp:javaPreCompileGuvenlikDebug UP-TO-DATE
+> Task :testapp:compileGuvenlikDebugJavaWithJavac NO-SOURCE
+> Task :testapp:bundleGuvenlikDebugClassesToRuntimeJar UP-TO-DATE
+> Task :testapp:bundleGuvenlikDebugClassesToCompileJar UP-TO-DATE
+> Task :testapp:compileGuvenlikDebugUnitTestKotlin NO-SOURCE
+> Task :testapp:preGuvenlikDebugUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileGuvenlikDebugUnitTest UP-TO-DATE
+> Task :testapp:compileGuvenlikDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processGuvenlikDebugJavaRes UP-TO-DATE
+> Task :testapp:processGuvenlikDebugUnitTestJavaRes NO-SOURCE
+> Task :testapp:testGuvenlikDebugUnitTest NO-SOURCE
+> Task :testapp:preGuvenlikReleaseBuild UP-TO-DATE
+> Task :testapp:checkGuvenlikReleaseAarMetadata UP-TO-DATE
+> Task :testapp:processGuvenlikReleaseNavigationResources UP-TO-DATE
+> Task :testapp:compileGuvenlikReleaseNavigationResources UP-TO-DATE
+> Task :testapp:generateGuvenlikReleaseResValues UP-TO-DATE
+> Task :testapp:mapGuvenlikReleaseSourceSetPaths UP-TO-DATE
+> Task :testapp:generateGuvenlikReleaseResources UP-TO-DATE
+> Task :testapp:mergeGuvenlikReleaseResources UP-TO-DATE
+> Task :testapp:packageGuvenlikReleaseResources UP-TO-DATE
+> Task :testapp:parseGuvenlikReleaseLocalResources UP-TO-DATE
+> Task :testapp:createGuvenlikReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :testapp:extractDeepLinksGuvenlikRelease UP-TO-DATE
+> Task :testapp:processGuvenlikReleaseMainManifest UP-TO-DATE
+> Task :testapp:processGuvenlikReleaseManifest UP-TO-DATE
+> Task :testapp:processGuvenlikReleaseManifestForPackage UP-TO-DATE
+> Task :testapp:processGuvenlikReleaseResources UP-TO-DATE
+> Task :testapp:compileGuvenlikReleaseKotlin UP-TO-DATE
+> Task :testapp:javaPreCompileGuvenlikRelease UP-TO-DATE
+> Task :testapp:compileGuvenlikReleaseJavaWithJavac NO-SOURCE
+> Task :testapp:bundleGuvenlikReleaseClassesToRuntimeJar UP-TO-DATE
+> Task :testapp:bundleGuvenlikReleaseClassesToCompileJar UP-TO-DATE
+> Task :testapp:compileGuvenlikReleaseUnitTestKotlin NO-SOURCE
+> Task :testapp:preGuvenlikReleaseUnitTestBuild UP-TO-DATE
+> Task :testapp:javaPreCompileGuvenlikReleaseUnitTest UP-TO-DATE
+> Task :testapp:compileGuvenlikReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :testapp:processGuvenlikReleaseJavaRes UP-TO-DATE
+> Task :testapp:processGuvenlikReleaseUnitTestJavaRes NO-SOURCE
+> Task :testapp:testGuvenlikReleaseUnitTest NO-SOURCE
+> Task :testapp:test UP-TO-DATE
+> Task :app:kspDebugKotlin
+> Task :speech:compileDebugUnitTestKotlin
+> Task :speech:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :speech:processDebugUnitTestJavaRes UP-TO-DATE
+
+> Task :speech:compileReleaseKotlin
+w: file:///C:/Users/<kullanici>/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/tts/AndroidTtsBackend.kt:131:39 'static field KEY_FEATURE_NETWORK_SYNTHESIS: String' is deprecated. Deprecated in Java.
+w: file:///C:/Users/<kullanici>/Desktop/muratproje/speech/src/main/java/tr/yasliasistan/speech/whisper/WhisperEngine.kt:137:22 This declaration overrides a deprecated member but is not marked as deprecated itself. Add the '@Deprecated' annotation or suppress the diagnostic.
+
+> Task :speech:testDebugUnitTest
+> Task :speech:compileReleaseJavaWithJavac NO-SOURCE
+> Task :speech:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :speech:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :speech:processReleaseJavaRes UP-TO-DATE
+> Task :app:kspReleaseKotlin
+> Task :speech:compileReleaseUnitTestKotlin
+> Task :speech:compileReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :speech:processReleaseUnitTestJavaRes UP-TO-DATE
+> Task :speech:testReleaseUnitTest
+> Task :speech:test
+
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/<kullanici>/Desktop/muratproje/app/src/main/java/tr/yasliasistan/app/accessibility/NodeTreeCopier.kt:53:28 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileReleaseKotlin
+w: file:///C:/Users/<kullanici>/Desktop/muratproje/app/src/main/java/tr/yasliasistan/app/accessibility/NodeTreeCopier.kt:53:28 'var isChecked: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugJavaWithJavac UP-TO-DATE
+> Task :app:processDebugJavaRes UP-TO-DATE
+> Task :app:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleReleaseClassesToRuntimeJar
+> Task :app:processReleaseJavaRes UP-TO-DATE
+> Task :app:bundleReleaseClassesToCompileJar
+> Task :app:kspReleaseUnitTestKotlin
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:compileReleaseUnitTestKotlin
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :app:testDebugUnitTest
+> Task :app:compileReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processReleaseUnitTestJavaRes UP-TO-DATE
+> Task :app:testReleaseUnitTest
+> Task :app:test
+
+BUILD SUCCESSFUL in 1m 9s
+229 actionable tasks: 21 executed, 208 up-to-date
+EXIT=0
+
+# Ozet (Gradle JUnit XML raporlarindan, <modul>/build/test-results/<gorev>/TEST-*.xml)
+# Kosu: 08.12.2026, gradlew test --continue (proje kokunde); rapor zamanlari 2026-12-08T19:02:09Z - 19:03:07Z
+# Toplam test kosusu: 1819; basarisiz: 0; hata: 0; atlanan: 0; farkli test: 1495
+# Gorev bazinda: core:test 1171; app:testDebugUnitTest 196; app:testReleaseUnitTest 196; speech:testDebugUnitTest 128; speech:testReleaseUnitTest 128
+# Not: kosu ile farkli test arasindaki fark app ve speech testlerinin debug ve release icin ikiser kez calismasindan gelir.
+# Ciktida yalniz bilgisayarin kullanici klasoru yolu maskelendi; baska degisiklik yapilmadi.

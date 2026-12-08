@@ -9,8 +9,12 @@
 | tiny | 74 MB | %55,7 | %18,1 | 8 | 2,25 sn | 0,91 | 0,55 sn | 301 MB | 5 |
 | base | 141 MB | %34,4 | %12,4 | 16 | 4,25 sn | 1,71 | 0,62 sn | 412 MB | 5 |
 | small | 465 MB | %16,8 | %5,5 | 23 | 14,95 sn | 6,02 | 1,82 sn | 935 MB | 5 |
+| sistem tanıyıcı, canlı telefon mikrofonu (08.12.2026, uçak modu) | — | %6,9 | %3,4 | 31 | 0,006 sn (ölçüt farklı, güvenilmez) | — | — | — | 0 |
+| base, aynı oturum, PC mikrofonu, dosya (08.12.2026) | 141 MB | %44,3 | %14,9 | 9 | 4,52 sn | 1,95 | 0,68 sn | 425 MB | 0 |
 
 "Tam doğru" = Türkçe normalleştirmeden sonra hiç kelime hatası yok. "Süre" = ses verildikten metin çıkana dek çözme süresi; canlı kullanımda buna konuşma sonu (VAD) beklemesi eklenir. Sessiz kliplerde süre daha uzun (tiny 2,1 / base 4,7 / small 22,7 sn). Ölçüm sırasında kullanıcı telefonu iki kez kısa süre kullandı; base koşusu bu yüzden tekrarlandı, iki koşu aynı sonucu verdi (4,26 / 4,25 sn).
+
+*08.12.2026 satırları (son iki satır) ayrı bir oturumdan: aynı öğrenci, aynı 40 komut, ama farklı kayıt. Base satırı tur 2 tablosundaki base ile aynı ses değildir; WER farkı (%34,4 ↔ %44,3) kayıt farkından gelir. Sistem satırı doğrudan karşılaştırılmaz; ayrıntı ve sınırlar: `asr-canli-mikrofon.md`.*
 
 Örnekler: k33 "Sen yap" → tiny "Saniye yap", base "Saniyap", small "Sen yap" (doğru). k40 "Dur" → üçü de yanlış ("Buz", "Duz", "Düz"). Sessizlikte üç model de altyazı kalıbı uyduruyor (base: "Bu dizinin betimlemesi TRT tarafından...", small: "Altyazı M.K."); bu, Whisper'ın bilinen davranışı. Uygulamada sessizlik eşiği/VAD ve bu kalıpların süzülmesi gerekir (tur 2 notu geçerli).
 

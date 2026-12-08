@@ -1,10 +1,12 @@
 package tr.yasliasistan.core.clarify
 
 import tr.yasliasistan.core.decision.Action
+import tr.yasliasistan.core.decision.Command
 import tr.yasliasistan.core.decision.Decision
 import tr.yasliasistan.core.decision.InstalledAppsSource
 import tr.yasliasistan.core.decision.SystemScreen
 import tr.yasliasistan.core.decision.VolumeChange
+import tr.yasliasistan.core.dialog.ConfirmationParser
 import tr.yasliasistan.core.text.TurkishText
 
 /**
@@ -37,6 +39,37 @@ internal object SettingsIntents {
     private fun volume(tokens: List<String>, phrases: ClarifyPhrases): Decision? {
         if (tokens.any(CommandWords::isOffVerb)) return null // mute / silent mode: not a rule here
         val up = CommandWords.direction(tokens)
+        // M-2b: "sesi kız" / "sesi biz" (a misheard verb): the direction was said but not understood,
+        // so one question instead of the panel. A plain "ses" / "ses ayarı" still shows the panel (FG-102).
+        if (up == null && tokens.any(::isUnclearVolumeWord)) {
+            return Decision.Ask(phrases.askVolumeDirection(), { answerVolume(it, phrases) }, 2)
+        }
+        return volumeAct(up, phrases)
+    }
+
+    /** Words that may stand next to "ses" without giving a direction. */
+    private val neutralVolumeWords = setOf(
+        "ayar", "ayari", "ayarini", "ayarla", "ayarlar", "ayarlari", "ayarlarini", "ayarlayin", "ayarlayalim",
+        "seviye", "seviyesi", "seviyesini", "duzey", "duzeyi", "duzeyini", "panel", "paneli", "panelini",
+        "nerede", "nasil", "telefonun", "telefonumun", "zil", "zili", "medya", "bildirim", "arama",
+    )
+
+    private fun isUnclearVolumeWord(token: String) =
+        !CommandWords.isVolumeNoun(token) && !CommandWords.isFiller(token) && token !in neutralVolumeWords &&
+            !token.startsWith("goster")
+
+    /** Answer to [ClarifyPhrases.askVolumeDirection]; never a second question (FG-06). */
+    private fun answerVolume(answer: Command, phrases: ClarifyPhrases): Decision? {
+        if (ConfirmationParser.parse(answer.raw) == ConfirmationParser.Answer.NO) return Decision.Say(phrases.cancelled())
+        val up = CommandWords.direction(answer.tokens)
+        return when {
+            up != null -> volumeAct(up, phrases)
+            answer.tokens.any(CommandWords::isVolumeNoun) -> volumeAct(null, phrases) // still unclear: the panel
+            else -> null // a new command
+        }
+    }
+
+    private fun volumeAct(up: Boolean?, phrases: ClarifyPhrases): Decision {
         val change = when (up) {
             true -> VolumeChange.UP
             false -> VolumeChange.DOWN

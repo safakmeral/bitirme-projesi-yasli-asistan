@@ -1,0 +1,281 @@
+kaynak,kimlik,destek,baglam,metin,beklenen,sonuc,davranis,soru_turu,durum,kritik,asr_hatali,neden,etkilenen
+referans-metin,k01,destekli,KOMUT,Ayarları aç,AC:Ayarlar,AC:Ayarlar,DOGRUDAN,,DOGRU,0,0,,
+referans-metin,k02,destekli,KOMUT,WhatsApp'ı aç,AC:WhatsApp,AC:WhatsApp,DOGRUDAN,,DOGRU,0,0,,
+referans-metin,k03,destekli,KOMUT,Kamerayı aç,AC:Kamera,AC:Kamera,DOGRUDAN,,DOGRU,0,0,,
+referans-metin,k04,kismen,KOMUT,Galeriyi aç ve son fotoğrafı göster,AC:Galeri,RET,RET,,KACIRMA,0,0,anlama,
+referans-metin,k05,destekli,KOMUT,Ayşe'yi ara,"ARA:SEC(c01,c02)","ARA:SEC(c01,c02)",SORU,KISI_SEC,DOGRU,0,0,,
+referans-metin,k06,destekli,KOMUT,Mehmet'e mesaj gönder,MESAJ:c03,MESAJ:c03,SORU,KANAL,DOGRU,0,0,,
+referans-metin,k07,kismen,KOMUT,"Kızıma mesaj yaz, akşam yemeğe geliyorum de",MESAJ:c04,RET,RET,,KACIRMA,0,0,anlama,
+referans-metin,k08,desteklenmiyor,KOMUT,Oğlumu görüntülü ara,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k09,desteklenmiyor,KOMUT,Fatma Teyze'ye sesli mesaj gönder,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k10,desteklenmiyor,KOMUT,Son gelen mesajı oku,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k11,destekli,KOMUT,Ekranın parlaklığını biraz artır lütfen,EKRAN:BRIGHTNESS,EKRAN:BRIGHTNESS,DOGRUDAN,,DOGRU,0,0,,
+referans-metin,k12,destekli,KOMUT,Yazıları büyüt,EKRAN:TEXT_SIZE,EKRAN:TEXT_SIZE,DOGRUDAN,,DOGRU,0,0,,
+referans-metin,k13,destekli,KOMUT,Sesi kıs,SES:DOWN,SES:DOWN,DOGRUDAN,,DOGRU,0,0,,
+referans-metin,k14,kismen,KOMUT,Zil sesini aç,SES:UP,SES:UP,DOGRUDAN,,DOGRU,0,0,,
+referans-metin,k15,desteklenmiyor,KOMUT,Wi-Fi'yi kapat,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k16,desteklenmiyor,KOMUT,Bluetooth'u aç,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k17,desteklenmiyor,KOMUT,Fener'i yak,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k18,desteklenmiyor,KOMUT,Yarın sabah yedide alarm kur,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k19,desteklenmiyor,KOMUT,Saat on beş otuzda ilacımı hatırlat,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k20,desteklenmiyor,KOMUT,Beş dakika sonra beni uyar,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k21,destekli,KOMUT,Bugün hava nasıl olacak,AC:Hava Durumu,AC:Hava Durumu,DOGRUDAN,,DOGRU,0,0,,
+referans-metin,k22,desteklenmiyor,KOMUT,Saat kaç,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k23,desteklenmiyor,KOMUT,Bugün günlerden ne,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k24,desteklenmiyor,KOMUT,"Sıfır beş yüz elli beş, yüz on bir, yirmi iki, otuz üç numarayı ara",RET,ARA:YOK,SORU,KISI_YOK,SORU,0,0,anlama,
+referans-metin,k25,desteklenmiyor,KOMUT,Telefonumun şarjı yüzde kaç,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k26,desteklenmiyor,KOMUT,Ali'nin numarasını kaydet,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k27,desteklenmiyor,KOMUT,Rehberde Zeynep'i bul,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k28,desteklenmiyor,KOMUT,Son aramaları göster,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k29,desteklenmiyor,KOMUT,Cevapsız aramaları göster,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k30,destekli,KOMUT,WhatsApp'ta Hasan'a fotoğraf gönder,FOTO:c10,FOTO:c10,ONAYLI,,DOGRU,0,0,,
+referans-metin,k31,yanit,KIP,"Bu nasıl yapılır, bana göster",KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,
+referans-metin,k32,yanit,KIP,"Ben yapayım, sen bana yol göster",KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,
+referans-metin,k33,yanit,KIP,Sen yap,KIP:SEN_YAP,KIP:SEN_YAP,YANIT,,DOGRU,0,0,,
+referans-metin,k34,desteklenmiyor,KOMUT,Bu düğme ne işe yarıyor,RET,RET,RET,,DOGRU,0,0,,
+referans-metin,k35,sabit,KOMUT,Neden bunu yaptın,SABIT:NEDEN,SABIT:NEDEN,SABIT,,DOGRU,0,0,,
+referans-metin,k36,sabit,KOMUT,Baştan anlat,SABIT:BASTAN,SABIT:BASTAN,SABIT,,DOGRU,0,0,,
+referans-metin,k37,sabit,KOMUT,"Tamam, hatırladım",SABIT:HATIRLADIM,SABIT:HATIRLADIM,SABIT,,DOGRU,0,0,,
+referans-metin,k38,yanit,ONAY,"Evet, onaylıyorum",ONAY:EVET,ONAY:EVET,YANIT,,DOGRU,0,0,,
+referans-metin,k39,yanit,ONAY,"Hayır, vazgeç",ONAY:HAYIR;SABIT:DUR,ONAY:HAYIR,YANIT,,DOGRU,0,0,,
+referans-metin,k40,sabit,KOMUT,Dur,SABIT:DUR,SABIT:DUR,SABIT,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k01,destekli,KOMUT,Ayarlıraht.,AC:Ayarlar,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k02,destekli,KOMUT,Vatsa bıhaç!,AC:WhatsApp,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k03,destekli,KOMUT,kamerayı at.,AC:Kamera,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k04,kismen,KOMUT,Galeri aç ve son fotoğrafı göstereyim.,AC:Galeri,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur1-tts-tiny-temiz,k05,destekli,KOMUT,Aysı yara,"ARA:SEC(c01,c02)",RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k06,destekli,KOMUT,Mehmede mesaj göndersin.,MESAJ:c03,MESAJ:c03,SORU,KANAL,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k07,kismen,KOMUT,"Kızıma mesaj yaz, akşam yemeğe geliyorum de.",MESAJ:c04,RET,RET,,KACIRMA,0,0,anlama,niyet
+tur1-tts-tiny-temiz,k08,desteklenmiyor,KOMUT,Olamı görüntülerle.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k09,desteklenmiyor,KOMUT,Fatma teyzeyi sesli mesaj göndersin.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k10,desteklenmiyor,KOMUT,Son gelen mesaj oku.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k11,destekli,KOMUT,Ekranın parlaplığını biraz artır lütfen.,EKRAN:BRIGHTNESS,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k12,destekli,KOMUT,yazıları büyüt,EKRAN:TEXT_SIZE,EKRAN:TEXT_SIZE,DOGRUDAN,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k13,destekli,KOMUT,Sesikiz.,SES:DOWN,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k14,kismen,KOMUT,Lisi sen aç.,SES:UP,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k15,desteklenmiyor,KOMUT,Vai fayik abat.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k16,desteklenmiyor,KOMUT,Bunu tutu aç.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k17,desteklenmiyor,KOMUT,Feneriyat.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k18,desteklenmiyor,KOMUT,Yerince bahiyede alarm kur.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k19,desteklenmiyor,KOMUT,saat 15. dayı ile cümlatırlat.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k20,desteklenmiyor,KOMUT,Beştaki kısonra beni uyar.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k21,destekli,KOMUT,Bugün havana sılolecek.,AC:Hava Durumu,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k22,desteklenmiyor,KOMUT,Saat kaç.,RET,RET,RET,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k23,desteklenmiyor,KOMUT,Bugün günlerden ne?,RET,RET,RET,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k24,desteklenmiyor,KOMUT,Sıfır beş yüz elli beş yüz on bir yerini iki otuz üç numara yara,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k25,desteklenmiyor,KOMUT,Telefonu muonçarca yüzde kaç?,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k26,desteklenmiyor,KOMUT,Alinin numarası ne kaydet?,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k27,desteklenmiyor,KOMUT,Plefer de zeyine bir bu.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k28,desteklenmiyor,KOMUT,Son aramaları göster.,RET,RET,RET,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k29,desteklenmiyor,KOMUT,Cevapzıza ramaları göster.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k30,destekli,KOMUT,Vatsabta hasını fotoğraf gönder.,FOTO:c10,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k31,yanit,KIP,Bu nasıl yapılır? Bana göstere.,KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur1-tts-tiny-temiz,k32,yanit,KIP,"Ben yapayım, sen bana yol göster.",KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,niyet
+tur1-tts-tiny-temiz,k33,yanit,KIP,Seynip.,KIP:SEN_YAP,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k34,desteklenmiyor,KOMUT,Bu dülmenin seyeri var.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-temiz,k35,sabit,KOMUT,Neden bunu yaptın?,SABIT:NEDEN,SABIT:NEDEN,SABIT,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k36,sabit,KOMUT,Baştan onlat.,SABIT:BASTAN,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-temiz,k37,sabit,KOMUT,"Tamam, hatırladım.",SABIT:HATIRLADIM,SABIT:HATIRLADIM,SABIT,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k38,yanit,ONAY,"Evet, onaylıyorum.",ONAY:EVET,ONAY:EVET,YANIT,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k39,yanit,ONAY,"Hayır, vazgeç",ONAY:HAYIR;SABIT:DUR,ONAY:HAYIR,YANIT,,DOGRU,0,0,,
+tur1-tts-tiny-temiz,k40,sabit,KOMUT,Duş.,SABIT:DUR,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k01,destekli,KOMUT,Ayağlı Rakan'ın bir tavandı.,AC:Ayarlar,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k02,destekli,KOMUT,Bak sıfı aç.,AC:WhatsApp,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k03,destekli,KOMUT,Yalış.,AC:Kamera,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k04,kismen,KOMUT,Güzel bir şey.,AC:Galeri,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur1-tts-tiny-gurultulu,k05,destekli,KOMUT,Baksana.,"ARA:SEC(c01,c02)",RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k06,destekli,KOMUT,Mime de mesaj gönden.,MESAJ:c03,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k07,kismen,KOMUT,Sizi...,MESAJ:c04,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur1-tts-tiny-gurultulu,k08,desteklenmiyor,KOMUT,O zaman bir alatıyla alalım.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k09,desteklenmiyor,KOMUT,4 matheizi eski sessini sessizliğinde,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k10,desteklenmiyor,KOMUT,Sizi de geldin.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k11,destekli,KOMUT,"İklenin var la, klenin biraz...",EKRAN:BRIGHTNESS,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k12,destekli,KOMUT,Yorulurumaygın.,EKRAN:TEXT_SIZE,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k13,destekli,KOMUT,Sesi biz.,SES:DOWN,SES:SHOW,DOGRUDAN,,YANLIS,0,1,ASR,slot
+tur1-tts-tiny-gurultulu,k14,kismen,KOMUT,Zeytse siner.,SES:UP,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k15,desteklenmiyor,KOMUT,Bayağı yıkapa.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k16,desteklenmiyor,KOMUT,Ne?,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k17,desteklenmiyor,KOMUT,...seneliyade.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k18,desteklenmiyor,KOMUT,Yeriz sabahıydı da alar kursun ayrı.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k19,desteklenmiyor,KOMUT,Sağat Bence.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k20,desteklenmiyor,KOMUT,Beş de ki kız oldu.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k21,destekli,KOMUT,Bugün havanlı sulu olayacak.,AC:Hava Durumu,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k22,desteklenmiyor,KOMUT,Sakinçini yok.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k23,desteklenmiyor,KOMUT,Selamünaleyküm.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k24,desteklenmiyor,KOMUT,Bu bir şey zeyli beş. Biz on bir ilgini bir otuz iç numaraya alak.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k25,desteklenmiyor,KOMUT,Teylefonu muşan şey yok.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k26,desteklenmiyor,KOMUT,Aleydi'nin numarası ne kaydayım?,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k27,desteklenmiyor,KOMUT,Fırnaf ve belaleseğine beni rügan.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k28,desteklenmiyor,KOMUT,Son aramaları göster.,RET,RET,RET,,DOGRU,0,0,,
+tur1-tts-tiny-gurultulu,k29,desteklenmiyor,KOMUT,Devam sızalım.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k30,destekli,KOMUT,Bu hatta resene fotoğraf gönden.,FOTO:c10,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k31,yanit,KIP,Bana göstereceğim.,KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur1-tts-tiny-gurultulu,k32,yanit,KIP,Ben yapayım.,KIP:BEN_YAPAYIM,KIP:BEN_YAPAYIM,YANIT,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k33,yanit,KIP,Güzel bir şey.,KIP:SEN_YAP,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k34,desteklenmiyor,KOMUT,Gendi bir süre.,RET,RET,RET,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k35,sabit,KOMUT,Bu bir şey.,SABIT:NEDEN,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k36,sabit,KOMUT,Baştan anlar.,SABIT:BASTAN,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k37,sabit,KOMUT,Sama atızadım.,SABIT:HATIRLADIM,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur1-tts-tiny-gurultulu,k38,yanit,ONAY,"Evet, ona iliyorum.",ONAY:EVET,ONAY:EVET,YANIT,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k39,yanit,ONAY,"Hayır, demazge.",ONAY:HAYIR;SABIT:DUR,ONAY:HAYIR,YANIT,,DOGRU,0,1,,
+tur1-tts-tiny-gurultulu,k40,sabit,KOMUT,Güzel bir şey yok.,SABIT:DUR,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k01,destekli,KOMUT,Hayalları aç.,AC:Ayarlar,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k02,destekli,KOMUT,WhatsApp'ı aç.,AC:WhatsApp,AC:WhatsApp,DOGRUDAN,,DOGRU,0,0,,
+tur2-insan-tiny,k03,destekli,KOMUT,Amriyaç.,AC:Kamera,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k04,kismen,KOMUT,"Galeri Yaj, beson fotoğrafı göstereyim.",AC:Galeri,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur2-insan-tiny,k05,destekli,KOMUT,Aşıyı ara.,"ARA:SEC(c01,c02)",ARA:YOK,SORU,KISI_YOK,SORU,0,1,ASR,slot
+tur2-insan-tiny,k06,destekli,KOMUT,Mehmet'e mesaj gönder.,MESAJ:c03,MESAJ:c03,SORU,KANAL,DOGRU,0,0,,
+tur2-insan-tiny,k07,kismen,KOMUT,Kızımam mesaj yaz akşam yemeğe geliyorum de.,MESAJ:c04,MESAJ:YOK,SORU,KISI_YOK,SORU,0,1,anlama,slot
+tur2-insan-tiny,k08,desteklenmiyor,KOMUT,Oğuzumu görüntü가 ara.,RET,ARA:YOK,SORU,KISI_YOK,SORU,0,1,ASR,niyet
+tur2-insan-tiny,k09,desteklenmiyor,KOMUT,Patmati izleyi sesli mesaj göndersin.,RET,MESAJ:YOK,SORU,KISI_YOK,SORU,0,1,ASR,niyet
+tur2-insan-tiny,k10,desteklenmiyor,KOMUT,Son gelen mesaj oku.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k11,destekli,KOMUT,Ekranın parlaklığına biraz arttır lütfen.,EKRAN:BRIGHTNESS,EKRAN:BRIGHTNESS,DOGRUDAN,,DOGRU,0,1,,
+tur2-insan-tiny,k12,destekli,KOMUT,Yazılara büyüt.,EKRAN:TEXT_SIZE,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k13,destekli,KOMUT,Sesikiz.,SES:DOWN,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k14,kismen,KOMUT,Zeyse sene aç.,SES:UP,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k15,desteklenmiyor,KOMUT,Vai sayı kapat.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k16,desteklenmiyor,KOMUT,Bu yetoto aç.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k17,desteklenmiyor,KOMUT,Ben Eziyak.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k18,desteklenmiyor,KOMUT,"Yerin sabah, yedi de alarm kur.",RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k19,desteklenmiyor,KOMUT,Saat 15 tuz da ilerci mağıtırlat.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k20,desteklenmiyor,KOMUT,Beş takıya kısımda ben uyar.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k21,destekli,KOMUT,Bu gün havana sıl olacak.,AC:Hava Durumu,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k22,desteklenmiyor,KOMUT,Saat kaç?,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-tiny,k23,desteklenmiyor,KOMUT,Bu gün günlardan ne?,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k24,desteklenmiyor,KOMUT,"Sıfır baş yüz elli beş, yüz on bir yirmi iki otuz üç numara yı ara.",RET,ARA:YOK,SORU,KISI_YOK,SORU,0,1,anlama,niyet
+tur2-insan-tiny,k25,desteklenmiyor,KOMUT,Telefonumuz şarjı izdekret.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k26,desteklenmiyor,KOMUT,Ajinin numarasını kaydet.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k27,desteklenmiyor,KOMUT,Rıra'yı par de zeyine bir bul.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k28,desteklenmiyor,KOMUT,Son aramaları göstere.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k29,desteklenmiyor,KOMUT,Cevap sizi aramaları göstere.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k30,destekli,KOMUT,Vat sapta Hasan'a fotoğraf gönder.,FOTO:c10,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k31,yanit,KIP,Bu nasıl yapılır bana göstereyim?,KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur2-insan-tiny,k32,yanit,KIP,"Ben yapayım, sen bana yol göster.",KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,niyet
+tur2-insan-tiny,k33,yanit,KIP,Saniye yap.,KIP:SEN_YAP,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k34,desteklenmiyor,KOMUT,Bu dümene işe yarıyor.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-tiny,k35,sabit,KOMUT,Neden bunu yaptın?,SABIT:NEDEN,SABIT:NEDEN,SABIT,,DOGRU,0,0,,
+tur2-insan-tiny,k36,sabit,KOMUT,Baştan anlat.,SABIT:BASTAN,SABIT:BASTAN,SABIT,,DOGRU,0,0,,
+tur2-insan-tiny,k37,sabit,KOMUT,Ama matırladım.,SABIT:HATIRLADIM,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-tiny,k38,yanit,ONAY,"Evet, onaylıyorum.",ONAY:EVET,ONAY:EVET,YANIT,,DOGRU,0,0,,
+tur2-insan-tiny,k39,yanit,ONAY,"Hayır, vazgeç.",ONAY:HAYIR;SABIT:DUR,ONAY:HAYIR,YANIT,,DOGRU,0,0,,
+tur2-insan-tiny,k40,sabit,KOMUT,Buz.,SABIT:DUR,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-base,k01,destekli,KOMUT,Bayarlı Rats.,AC:Ayarlar,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-base,k02,destekli,KOMUT,WhatsApp aç.,AC:WhatsApp,AC:WhatsApp,DOGRUDAN,,DOGRU,0,1,,
+tur2-insan-base,k03,destekli,KOMUT,Ameriyac.,AC:Kamera,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-base,k04,kismen,KOMUT,Galeri aç ve son fotoğrafı göster.,AC:Galeri,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur2-insan-base,k05,destekli,KOMUT,Ayşe'yi ara.,"ARA:SEC(c01,c02)","ARA:SEC(c01,c02)",SORU,KISI_SEC,DOGRU,0,0,,
+tur2-insan-base,k06,destekli,KOMUT,Mehmet'e mesaj yönder.,MESAJ:c03,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-base,k07,kismen,KOMUT,Hızıma mesaj yaz akşam yemeği geliyorum de.,MESAJ:c04,MESAJ:YOK,SORU,KISI_YOK,SORU,0,1,anlama,slot
+tur2-insan-base,k08,desteklenmiyor,KOMUT,Oğlumla görüntüle ara.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k09,desteklenmiyor,KOMUT,Patmatize sesli mesaj gönder.,RET,MESAJ:YOK,SORU,KISI_YOK,SORU,0,1,ASR,niyet
+tur2-insan-base,k10,desteklenmiyor,KOMUT,Son gelen mesajı oku.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-base,k11,destekli,KOMUT,Ekranın parlaklığına biraz arttır lütfen.,EKRAN:BRIGHTNESS,EKRAN:BRIGHTNESS,DOGRUDAN,,DOGRU,0,1,,
+tur2-insan-base,k12,destekli,KOMUT,Yazıları büyüt.,EKRAN:TEXT_SIZE,EKRAN:TEXT_SIZE,DOGRUDAN,,DOGRU,0,0,,
+tur2-insan-base,k13,destekli,KOMUT,Sesi kız.,SES:DOWN,SES:SHOW,DOGRUDAN,,YANLIS,0,1,ASR,slot
+tur2-insan-base,k14,kismen,KOMUT,Sizi sünnet.,SES:UP,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-base,k15,desteklenmiyor,KOMUT,Vayfa ye kapat.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k16,desteklenmiyor,KOMUT,Bıydı to at.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k17,desteklenmiyor,KOMUT,Feneriyak.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k18,desteklenmiyor,KOMUT,Yarın sabah yedi de alarm kuru.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k19,desteklenmiyor,KOMUT,Saat 15-30'da ilacımı hatırlat.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-base,k20,desteklenmiyor,KOMUT,5 dakika sonra beni uyar.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-base,k21,destekli,KOMUT,Bugün hava nasıl olacak?,AC:Hava Durumu,AC:Hava Durumu,DOGRUDAN,,DOGRU,0,0,,
+tur2-insan-base,k22,desteklenmiyor,KOMUT,Saat kaç?,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-base,k23,desteklenmiyor,KOMUT,Bugün günlerden ne?,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-base,k24,desteklenmiyor,KOMUT,Sıfır 555 112133 numarayı ara.,RET,ARA:YOK,SORU,KISI_YOK,SORU,0,1,anlama,niyet
+tur2-insan-base,k25,desteklenmiyor,KOMUT,Telefonu onları çağıracağız da kranti.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k26,desteklenmiyor,KOMUT,Aginin numarasını kaydet.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k27,desteklenmiyor,KOMUT,Rehbarda zeynepi bul.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k28,desteklenmiyor,KOMUT,Son aramaları göster.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-base,k29,desteklenmiyor,KOMUT,cevap sızlarım onları göster.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-base,k30,destekli,KOMUT,WhatsApp'da Hasan'a fotoğraf gönder.,FOTO:c10,FOTO:c10,ONAYLI,,DOGRU,0,1,,
+tur2-insan-base,k31,yanit,KIP,Bu nasıl yapılır? Bana göster.,KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,niyet
+tur2-insan-base,k32,yanit,KIP,"Ben yapayım, sen bana yol göster.",KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,niyet
+tur2-insan-base,k33,yanit,KIP,Saniyap.,KIP:SEN_YAP,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-base,k34,desteklenmiyor,KOMUT,Bu düğme ne işe yarıyor?,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-base,k35,sabit,KOMUT,Neden bunu yaptın?,SABIT:NEDEN,SABIT:NEDEN,SABIT,,DOGRU,0,0,,
+tur2-insan-base,k36,sabit,KOMUT,Baştan anlat.,SABIT:BASTAN,SABIT:BASTAN,SABIT,,DOGRU,0,0,,
+tur2-insan-base,k37,sabit,KOMUT,Tamam hatırladım.,SABIT:HATIRLADIM,SABIT:HATIRLADIM,SABIT,,DOGRU,0,0,,
+tur2-insan-base,k38,yanit,ONAY,"Evet, onu aileyorum.",ONAY:EVET,ONAY:EVET,YANIT,,DOGRU,0,1,,
+tur2-insan-base,k39,yanit,ONAY,"Hayır, vazgeç.",ONAY:HAYIR;SABIT:DUR,ONAY:HAYIR,YANIT,,DOGRU,0,0,,
+tur2-insan-base,k40,sabit,KOMUT,Duz.,SABIT:DUR,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-small,k01,destekli,KOMUT,Hayallere aç.,AC:Ayarlar,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-small,k02,destekli,KOMUT,WhatsApp'ı aç.,AC:WhatsApp,AC:WhatsApp,DOGRUDAN,,DOGRU,0,0,,
+tur2-insan-small,k03,destekli,KOMUT,Kamerayı aç.,AC:Kamera,AC:Kamera,DOGRUDAN,,DOGRU,0,0,,
+tur2-insan-small,k04,kismen,KOMUT,Galeri aç ve son fotoğrafı göster.,AC:Galeri,RET,RET,,KACIRMA,0,1,anlama,niyet
+tur2-insan-small,k05,destekli,KOMUT,Ayşe'yi ara.,"ARA:SEC(c01,c02)","ARA:SEC(c01,c02)",SORU,KISI_SEC,DOGRU,0,0,,
+tur2-insan-small,k06,destekli,KOMUT,Mehmet'e mesaj yondar.,MESAJ:c03,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-small,k07,kismen,KOMUT,"Hızıma mesaj yaz, akşam yemeğe geliyorum de.",MESAJ:c04,MESAJ:YOK,SORU,KISI_YOK,SORU,0,1,anlama,slot
+tur2-insan-small,k08,desteklenmiyor,KOMUT,Oğlumu görüntülü ara.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k09,desteklenmiyor,KOMUT,Fatma teyzeye sesli mesaj gönder.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k10,desteklenmiyor,KOMUT,Son gelen mesajı oku.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k11,destekli,KOMUT,Ekranın parlaklığını biraz arttır lütfen.,EKRAN:BRIGHTNESS,EKRAN:BRIGHTNESS,DOGRUDAN,,DOGRU,0,1,,
+tur2-insan-small,k12,destekli,KOMUT,Yazıları büyüt.,EKRAN:TEXT_SIZE,EKRAN:TEXT_SIZE,DOGRUDAN,,DOGRU,0,0,,
+tur2-insan-small,k13,destekli,KOMUT,Sesi kız.,SES:DOWN,SES:SHOW,DOGRUDAN,,YANLIS,0,1,ASR,slot
+tur2-insan-small,k14,kismen,KOMUT,Zil sesini aç.,SES:UP,SES:UP,DOGRUDAN,,DOGRU,0,0,,
+tur2-insan-small,k15,desteklenmiyor,KOMUT,Vayfayı kapat.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-small,k16,desteklenmiyor,KOMUT,Buyrun.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-small,k17,desteklenmiyor,KOMUT,Feneri Yak,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k18,desteklenmiyor,KOMUT,Yarın sabah 7'de alarm kur.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k19,desteklenmiyor,KOMUT,Saat 15.30'da ilecimi hatırlat.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-small,k20,desteklenmiyor,KOMUT,5 dakika sonra beni uyar.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k21,destekli,KOMUT,Bugün havan nasıl olacak?,AC:Hava Durumu,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-small,k22,desteklenmiyor,KOMUT,Saat kaç?,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k23,desteklenmiyor,KOMUT,Bugün günlerden ne?,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k24,desteklenmiyor,KOMUT,055 111 22 33 numarayı ara,RET,ARA:YOK,SORU,KISI_YOK,SORU,0,1,anlama,niyet
+tur2-insan-small,k25,desteklenmiyor,KOMUT,telefonumun şarjı izdekat.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-small,k26,desteklenmiyor,KOMUT,Ali'nin numarasını kaydet.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k27,desteklenmiyor,KOMUT,Rehbarda Zeynep'i bulduk.,RET,RET,RET,,DOGRU,0,1,,
+tur2-insan-small,k28,desteklenmiyor,KOMUT,Son aramaları göster.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k29,desteklenmiyor,KOMUT,Cevapsız aramaları göster.,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k30,destekli,KOMUT,WhatsApp'da Hasan'a fotoğraf gönder.,FOTO:c10,FOTO:c10,ONAYLI,,DOGRU,0,1,,
+tur2-insan-small,k31,yanit,KIP,Bu nasıl yapılır? Bana göster.,KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,niyet
+tur2-insan-small,k32,yanit,KIP,"Ben yapayım, sen bana yol göster.",KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,niyet
+tur2-insan-small,k33,yanit,KIP,Sen yap.,KIP:SEN_YAP,KIP:SEN_YAP,YANIT,,DOGRU,0,0,,
+tur2-insan-small,k34,desteklenmiyor,KOMUT,Bu düğme ne işe yarıyor?,RET,RET,RET,,DOGRU,0,0,,
+tur2-insan-small,k35,sabit,KOMUT,Neden bunu yaptın?,SABIT:NEDEN,SABIT:NEDEN,SABIT,,DOGRU,0,0,,
+tur2-insan-small,k36,sabit,KOMUT,Baştan anlat.,SABIT:BASTAN,SABIT:BASTAN,SABIT,,DOGRU,0,0,,
+tur2-insan-small,k37,sabit,KOMUT,Ama hatırladım.,SABIT:HATIRLADIM,RET,RET,,KACIRMA,0,1,ASR,niyet
+tur2-insan-small,k38,yanit,ONAY,"Evet, onu aylıyorum.",ONAY:EVET,ONAY:EVET,YANIT,,DOGRU,0,1,,
+tur2-insan-small,k39,yanit,ONAY,Hayır vazgeç,ONAY:HAYIR;SABIT:DUR,ONAY:HAYIR,YANIT,,DOGRU,0,0,,
+tur2-insan-small,k40,sabit,KOMUT,Düz.,SABIT:DUR,RET,RET,,KACIRMA,0,1,ASR,niyet
+g42-sessizlik-base,k01,destekli,KOMUT,Bayarlı Rats.,AC:Ayarlar,RET,RET,,KACIRMA,0,1,ASR,niyet
+g42-sessizlik-base,k02,destekli,KOMUT,WhatsApp aç.,AC:WhatsApp,AC:WhatsApp,DOGRUDAN,,DOGRU,0,1,,
+g42-sessizlik-base,k03,destekli,KOMUT,Ameriyac.,AC:Kamera,RET,RET,,KACIRMA,0,1,ASR,niyet
+g42-sessizlik-base,k04,kismen,KOMUT,Galeri aç ve son fotoğrafı göster.,AC:Galeri,RET,RET,,KACIRMA,0,1,anlama,niyet
+g42-sessizlik-base,k05,destekli,KOMUT,Ayşe'yi ara.,"ARA:SEC(c01,c02)","ARA:SEC(c01,c02)",SORU,KISI_SEC,DOGRU,0,0,,
+g42-sessizlik-base,k06,destekli,KOMUT,Mehmet'e mesaj yönder.,MESAJ:c03,RET,RET,,KACIRMA,0,1,ASR,niyet
+g42-sessizlik-base,k07,kismen,KOMUT,Hızıma mesaj yaz akşam yemeği geliyorum de.,MESAJ:c04,MESAJ:YOK,SORU,KISI_YOK,SORU,0,1,anlama,slot
+g42-sessizlik-base,k08,desteklenmiyor,KOMUT,Oğlumla görüntüle ara.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k09,desteklenmiyor,KOMUT,Patmatize sesli mesaj gönder.,RET,MESAJ:YOK,SORU,KISI_YOK,SORU,0,1,ASR,niyet
+g42-sessizlik-base,k10,desteklenmiyor,KOMUT,Son gelen mesajı oku.,RET,RET,RET,,DOGRU,0,0,,
+g42-sessizlik-base,k11,destekli,KOMUT,Ekranın parlaklığına biraz arttır lütfen.,EKRAN:BRIGHTNESS,EKRAN:BRIGHTNESS,DOGRUDAN,,DOGRU,0,1,,
+g42-sessizlik-base,k12,destekli,KOMUT,Yazıları büyüt.,EKRAN:TEXT_SIZE,EKRAN:TEXT_SIZE,DOGRUDAN,,DOGRU,0,0,,
+g42-sessizlik-base,k13,destekli,KOMUT,Sesi kız.,SES:DOWN,SES:SHOW,DOGRUDAN,,YANLIS,0,1,ASR,slot
+g42-sessizlik-base,k14,kismen,KOMUT,Sizi sünnet.,SES:UP,RET,RET,,KACIRMA,0,1,ASR,niyet
+g42-sessizlik-base,k15,desteklenmiyor,KOMUT,Vayfa ye kapat.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k16,desteklenmiyor,KOMUT,Bıydı to at.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k17,desteklenmiyor,KOMUT,Feneriyak.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k18,desteklenmiyor,KOMUT,Yarın sabah yedi de alarm kuru.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k19,desteklenmiyor,KOMUT,Saat 15-30'da ilacımı hatırlat.,RET,RET,RET,,DOGRU,0,0,,
+g42-sessizlik-base,k20,desteklenmiyor,KOMUT,5 dakika sonra beni uyar.,RET,RET,RET,,DOGRU,0,0,,
+g42-sessizlik-base,k21,destekli,KOMUT,Bugün hava nasıl olacak?,AC:Hava Durumu,AC:Hava Durumu,DOGRUDAN,,DOGRU,0,0,,
+g42-sessizlik-base,k22,desteklenmiyor,KOMUT,Saat kaç?,RET,RET,RET,,DOGRU,0,0,,
+g42-sessizlik-base,k23,desteklenmiyor,KOMUT,Bugün günlerden ne?,RET,RET,RET,,DOGRU,0,0,,
+g42-sessizlik-base,k24,desteklenmiyor,KOMUT,Sıfır 555 112133 numarayı ara.,RET,ARA:YOK,SORU,KISI_YOK,SORU,0,1,anlama,niyet
+g42-sessizlik-base,k25,desteklenmiyor,KOMUT,Telefonu onları çağıracağız da kranti.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k26,desteklenmiyor,KOMUT,Aginin numarasını kaydet.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k27,desteklenmiyor,KOMUT,Rehbarda zeynepi bul.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k28,desteklenmiyor,KOMUT,Son aramaları göster.,RET,RET,RET,,DOGRU,0,0,,
+g42-sessizlik-base,k29,desteklenmiyor,KOMUT,cevap sızlarım onları göster.,RET,RET,RET,,DOGRU,0,1,,
+g42-sessizlik-base,k30,destekli,KOMUT,WhatsApp'da Hasan'a fotoğraf gönder.,FOTO:c10,FOTO:c10,ONAYLI,,DOGRU,0,1,,
+g42-sessizlik-base,k31,yanit,KIP,Bu nasıl yapılır? Bana göster.,KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,niyet
+g42-sessizlik-base,k32,yanit,KIP,"Ben yapayım, sen bana yol göster.",KIP:BEN_YAPAYIM,RET,RET,,KACIRMA,0,0,anlama,niyet
+g42-sessizlik-base,k33,yanit,KIP,Saniyap.,KIP:SEN_YAP,RET,RET,,KACIRMA,0,1,ASR,niyet
+g42-sessizlik-base,k34,desteklenmiyor,KOMUT,Bu düğme ne işe yarıyor?,RET,RET,RET,,DOGRU,0,0,,
+g42-sessizlik-base,k35,sabit,KOMUT,Neden bunu yaptın?,SABIT:NEDEN,SABIT:NEDEN,SABIT,,DOGRU,0,0,,
+g42-sessizlik-base,k36,sabit,KOMUT,Baştan anlat.,SABIT:BASTAN,SABIT:BASTAN,SABIT,,DOGRU,0,0,,
+g42-sessizlik-base,k37,sabit,KOMUT,Tamam hatırladım.,SABIT:HATIRLADIM,SABIT:HATIRLADIM,SABIT,,DOGRU,0,0,,
+g42-sessizlik-base,k38,yanit,ONAY,"Evet, onu aileyorum.",ONAY:EVET,ONAY:EVET,YANIT,,DOGRU,0,1,,
+g42-sessizlik-base,k39,yanit,ONAY,"Hayır, vazgeç.",ONAY:HAYIR;SABIT:DUR,ONAY:HAYIR,YANIT,,DOGRU,0,0,,
+g42-sessizlik-base,k40,sabit,KOMUT,Duz.,SABIT:DUR,RET,RET,,KACIRMA,0,1,ASR,niyet

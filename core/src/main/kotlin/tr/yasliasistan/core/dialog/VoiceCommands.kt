@@ -65,8 +65,17 @@ object VoiceCommands {
     private val entries: List<Pair<VoiceCommand, List<String>>> =
         table.flatMap { (command, phrases) -> phrases.map { command to it.split(' ') } }
 
+    /**
+     * M-2b: what the recognizer made of a lone "Dur" in the measurement ("Buz", "Duz", "Düz").
+     * Accepted only when it is the whole utterance (one word, no fillers): stopping is always safe,
+     * and "düz" inside a sentence never stops anything. The on-screen Dur button stays the main way.
+     */
+    private val stopSoundAlikes = setOf("buz", "duz")
+
     fun match(text: String): VoiceCommand? {
-        val words = TurkishText.tokens(text).filterNot { it in fillers }
+        val all = TurkishText.tokens(text)
+        if (all.size == 1 && all[0] in stopSoundAlikes) return VoiceCommand.STOP
+        val words = all.filterNot { it in fillers }
         if (words.isEmpty() || words.size > MAX_WORDS) return null
         return entries.firstOrNull { (_, phrase) -> sameWords(words, phrase) }?.first
     }

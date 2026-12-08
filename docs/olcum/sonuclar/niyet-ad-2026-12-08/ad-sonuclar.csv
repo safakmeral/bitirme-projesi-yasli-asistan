@@ -1,0 +1,89 @@
+kaynak,kimlik,sorgu,ad_kelimeleri,dogru_kisi,sonuc,tam_eslesme,durum
+referans-metin,k05,Ayşe'yi ara,ayse,"c01,c02","SEC(c01,c02)",,SORU_DOGRU
+referans-metin,k06,Mehmet'e mesaj gönder,mehmet,c03,c03,true,DOGRU
+referans-metin,k07,"Kızıma mesaj yaz, akşam yemeğe geliyorum de",kizima aksam yemege geliyorum,c04,c04,false,DOGRU
+referans-metin,k08,Oğlumu görüntülü ara,oglumu goruntulu,c05,c05,true,DOGRU
+referans-metin,k09,Fatma Teyze'ye sesli mesaj gönder,fatma teyze sesli,c06,c06,true,DOGRU
+referans-metin,k26,Ali'nin numarasını kaydet,ali kaydet,c07,c07,false,DOGRU
+referans-metin,k27,Rehberde Zeynep'i bul,rehberde zeynep bul,c09/c16,c09,false,DOGRU
+referans-metin,k30,WhatsApp'ta Hasan'a fotoğraf gönder,hasan,c10,c10,true,DOGRU
+tur1-tts-tiny-temiz,k05,Aysı yara,aysi yara,"c01,c02",YOK,,KACIRMA
+tur1-tts-tiny-temiz,k06,Mehmede mesaj göndersin.,mehmede,c03,c03,true,DOGRU
+tur1-tts-tiny-temiz,k07,"Kızıma mesaj yaz, akşam yemeğe geliyorum de.",kizima aksam yemege geliyorum,c04,c04,false,DOGRU
+tur1-tts-tiny-temiz,k08,Olamı görüntülerle.,olami goruntulerle,c05,YOK,,KACIRMA
+tur1-tts-tiny-temiz,k09,Fatma teyzeyi sesli mesaj göndersin.,fatma teyzeyi sesli,c06,c06,true,DOGRU
+tur1-tts-tiny-temiz,k26,Alinin numarası ne kaydet?,alinin ne kaydet,c07,c07,false,DOGRU
+tur1-tts-tiny-temiz,k27,Plefer de zeyine bir bu.,plefer zeyine,c09/c16,YOK,,KACIRMA
+tur1-tts-tiny-temiz,k30,Vatsabta hasını fotoğraf gönder.,vatsabta hasini,c10,c10,false,DOGRU
+tur1-tts-tiny-gurultulu,k05,Baksana.,baksana,"c01,c02",YOK,,KACIRMA
+tur1-tts-tiny-gurultulu,k06,Mime de mesaj gönden.,mime gonden,c03,YOK,,KACIRMA
+tur1-tts-tiny-gurultulu,k07,Sizi...,sizi,c04,YOK,,KACIRMA
+tur1-tts-tiny-gurultulu,k08,O zaman bir alatıyla alalım.,zaman alatiyla alalim,c05,YOK,,KACIRMA
+tur1-tts-tiny-gurultulu,k09,4 matheizi eski sessini sessizliğinde,4 matheizi eski sessini sessizliginde,c06,YOK,,KACIRMA
+tur1-tts-tiny-gurultulu,k26,Aleydi'nin numarası ne kaydayım?,aleydi ne kaydayim,c07,YOK,,KACIRMA
+tur1-tts-tiny-gurultulu,k27,Fırnaf ve belaleseğine beni rügan.,firnaf belalesegine beni rugan,c09/c16,YOK,,KACIRMA
+tur1-tts-tiny-gurultulu,k30,Bu hatta resene fotoğraf gönden.,hatta resene gonden,c10,YOK,,KACIRMA
+tur2-insan-tiny,k05,Aşıyı ara.,asiyi,"c01,c02",YOK,,KACIRMA
+tur2-insan-tiny,k06,Mehmet'e mesaj gönder.,mehmet,c03,c03,true,DOGRU
+tur2-insan-tiny,k07,Kızımam mesaj yaz akşam yemeğe geliyorum de.,kizimam aksam yemege geliyorum,c04,YOK,,KACIRMA
+tur2-insan-tiny,k08,Oğuzumu görüntü가 ara.,oguzumu goruntu,c05,YOK,,KACIRMA
+tur2-insan-tiny,k09,Patmati izleyi sesli mesaj göndersin.,patmati izleyi sesli,c06,YOK,,KACIRMA
+tur2-insan-tiny,k26,Ajinin numarasını kaydet.,ajinin kaydet,c07,YOK,,KACIRMA
+tur2-insan-tiny,k27,Rıra'yı par de zeyine bir bul.,rira par zeyine bul,c09/c16,YOK,,KACIRMA
+tur2-insan-tiny,k30,Vat sapta Hasan'a fotoğraf gönder.,vat sapta hasan,c10,c10,false,DOGRU
+tur2-insan-base,k05,Ayşe'yi ara.,ayse,"c01,c02","SEC(c01,c02)",,SORU_DOGRU
+tur2-insan-base,k06,Mehmet'e mesaj yönder.,mehmet yonder,c03,c03,false,DOGRU
+tur2-insan-base,k07,Hızıma mesaj yaz akşam yemeği geliyorum de.,hizima aksam yemegi geliyorum,c04,YOK,,KACIRMA
+tur2-insan-base,k08,Oğlumla görüntüle ara.,oglumla goruntule,c05,c05,false,DOGRU
+tur2-insan-base,k09,Patmatize sesli mesaj gönder.,patmatize sesli,c06,YOK,,KACIRMA
+tur2-insan-base,k26,Aginin numarasını kaydet.,aginin kaydet,c07,YOK,,KACIRMA
+tur2-insan-base,k27,Rehbarda zeynepi bul.,rehbarda zeynepi bul,c09/c16,c09,false,DOGRU
+tur2-insan-base,k30,WhatsApp'da Hasan'a fotoğraf gönder.,hasan,c10,c10,true,DOGRU
+tur2-insan-small,k05,Ayşe'yi ara.,ayse,"c01,c02","SEC(c01,c02)",,SORU_DOGRU
+tur2-insan-small,k06,Mehmet'e mesaj yondar.,mehmet yondar,c03,c03,false,DOGRU
+tur2-insan-small,k07,"Hızıma mesaj yaz, akşam yemeğe geliyorum de.",hizima aksam yemege geliyorum,c04,YOK,,KACIRMA
+tur2-insan-small,k08,Oğlumu görüntülü ara.,oglumu goruntulu,c05,c05,true,DOGRU
+tur2-insan-small,k09,Fatma teyzeye sesli mesaj gönder.,fatma teyzeye sesli,c06,c06,true,DOGRU
+tur2-insan-small,k26,Ali'nin numarasını kaydet.,ali kaydet,c07,c07,false,DOGRU
+tur2-insan-small,k27,Rehbarda Zeynep'i bulduk.,rehbarda zeynep bulduk,c09/c16,c09,false,DOGRU
+tur2-insan-small,k30,WhatsApp'da Hasan'a fotoğraf gönder.,hasan,c10,c10,true,DOGRU
+g42-sessizlik-base,k05,Ayşe'yi ara.,ayse,"c01,c02","SEC(c01,c02)",,SORU_DOGRU
+g42-sessizlik-base,k06,Mehmet'e mesaj yönder.,mehmet yonder,c03,c03,false,DOGRU
+g42-sessizlik-base,k07,Hızıma mesaj yaz akşam yemeği geliyorum de.,hizima aksam yemegi geliyorum,c04,YOK,,KACIRMA
+g42-sessizlik-base,k08,Oğlumla görüntüle ara.,oglumla goruntule,c05,c05,false,DOGRU
+g42-sessizlik-base,k09,Patmatize sesli mesaj gönder.,patmatize sesli,c06,YOK,,KACIRMA
+g42-sessizlik-base,k26,Aginin numarasını kaydet.,aginin kaydet,c07,YOK,,KACIRMA
+g42-sessizlik-base,k27,Rehbarda zeynepi bul.,rehbarda zeynepi bul,c09/c16,c09,false,DOGRU
+g42-sessizlik-base,k30,WhatsApp'da Hasan'a fotoğraf gönder.,hasan,c10,c10,true,DOGRU
+yazili-varyant,v01,Ayşe Örnek'i ara,ayse ornek,c01,c01,true,DOGRU
+yazili-varyant,v02,ayse ornegi ara,ayse ornegi,c01,c01,true,DOGRU
+yazili-varyant,v03,Aişe'yi ara,aise,"c01,c02",YOK,,KACIRMA
+yazili-varyant,v04,Aysel'i ara,aysel,c11,c11,true,DOGRU
+yazili-varyant,v05,Ayşe Nur'u ara,ayse nur,c02,c02,true,DOGRU
+yazili-varyant,v06,Mehmet'i ara,mehmet,c03,c03,true,DOGRU
+yazili-varyant,v07,Memet'i ara,memet,c03,c03,false,DOGRU
+yazili-varyant,v08,Mehmede mesaj at,mehmede,c03,c03,true,DOGRU
+yazili-varyant,v09,kızımı ara,kizimi,c04,c04,true,DOGRU
+yazili-varyant,v10,kızıma mesaj gönder,kizima,c04,c04,true,DOGRU
+yazili-varyant,v11,oğluma mesaj gönder,ogluma,c05,c05,true,DOGRU
+yazili-varyant,v12,oğlumu ara,oglumu,c05,c05,true,DOGRU
+yazili-varyant,v13,teyzemi ara,teyzemi,"c06,c12","SEC(c06,c12)",,SORU_DOGRU
+yazili-varyant,v14,Fatma teyzeyi ara,fatma teyzeyi,c06,c06,true,DOGRU
+yazili-varyant,v15,Fadime'yi ara,fadime,c12,c12,true,DOGRU
+yazili-varyant,v16,Ali'yi ara,ali,c07,c07,true,DOGRU
+yazili-varyant,v17,Veli'yi ara,veli,c08,c08,true,DOGRU
+yazili-varyant,v18,Zeynep'e mesaj gönder,zeynep,c09/c16,c09,true,DOGRU
+yazili-varyant,v19,Zeynebe mesaj gönder,zeynebe,c09/c16,c09,true,DOGRU
+yazili-varyant,v20,Hasan'ı ara,hasan,c10,c10,true,DOGRU
+yazili-varyant,v21,Hasana mesaj at,hasana,c10,c10,true,DOGRU
+yazili-varyant,v22,doktoru ara,doktoru,c14,c14,true,DOGRU
+yazili-varyant,v23,Selim Bey'i ara,selim bey,c14,c14,false,DOGRU
+yazili-varyant,v24,annemi ara,annemi,c13,c13,true,DOGRU
+yazili-varyant,v25,Emine Hanım'ı ara,emine hanim,c15,c15,true,DOGRU
+yazili-varyant,v26,Kemal'i ara,kemal,YOK,YOK,,DOGRU_RET
+yazili-varyant,v27,Elif'e mesaj yaz,elif,YOK,YOK,,DOGRU_RET
+yazili-varyant,v28,Hüseyin'i ara,huseyin,YOK,YOK,,DOGRU_RET
+yazili-varyant,v29,babamı ara,babami,YOK,YOK,,DOGRU_RET
+yazili-varyant,v30,Ayşen'i ara,aysen,YOK,c11,false,YANLIS_ESLESME
+yazili-varyant,v31,Can'ı ara,can,YOK,YOK,,DOGRU_RET
+yazili-varyant,v32,Selin'i ara,selin,YOK,c14,false,YANLIS_ESLESME

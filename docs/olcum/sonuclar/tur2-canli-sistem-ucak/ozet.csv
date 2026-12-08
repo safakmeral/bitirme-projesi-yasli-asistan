@@ -1,0 +1,3 @@
+engine,model,settings,condition,clips,failures,wer_ham,wer_noktalama,wer_turkce,cer_turkce,mean_process_ms,median_process_ms,rtf,max_load_ms,peak_pss_mb,silent_clips,hallucinations,loops
+system,android-ondevice,canli-mikrofon,canli-mikrofon,40,0,0.4685,0.1736,0.0687,0.0345,6.0250,3.0000,0.0024,0,0,0,0,0
+system,android-ondevice,canli-mikrofon,canli-sessiz,5,0,,,,,136.4000,136.0000,0.0178,0,0,5,0,0

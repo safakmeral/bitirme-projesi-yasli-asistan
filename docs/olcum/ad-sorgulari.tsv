@@ -1,0 +1,35 @@
+# Ad eşleştirme için ek sorgular (yazılı, ASR yok): yazım/ses varyantları ve rehberde olmayan adlar. Uydurma.
+# kisi: doğru kişi; "," = birden çok kişi (sorulmalı), "/" = aynı kişinin kayıtları, YOK = rehberde yok (eşleşmemeli).
+id	sorgu	kisi	not
+v01	Ayşe Örnek'i ara	c01	tam ad
+v02	ayse ornegi ara	c01	ASCII yazım + ünsüz yumuşaması
+v03	Aişe'yi ara	c01,c02	ASR benzeri bozulma
+v04	Aysel'i ara	c11	benzer ad
+v05	Ayşe Nur'u ara	c02	iki adlı kişi
+v06	Mehmet'i ara	c03	
+v07	Memet'i ara	c03	konuşma dili
+v08	Mehmede mesaj at	c03	t/d yumuşaması
+v09	kızımı ara	c04	akrabalık
+v10	kızıma mesaj gönder	c04	
+v11	oğluma mesaj gönder	c05	
+v12	oğlumu ara	c05	
+v13	teyzemi ara	c06,c12	iki teyze
+v14	Fatma teyzeyi ara	c06	
+v15	Fadime'yi ara	c12	
+v16	Ali'yi ara	c07	ilk ad önceliği (Veli Ali değil)
+v17	Veli'yi ara	c08	
+v18	Zeynep'e mesaj gönder	c09/c16	aynı kişinin iki kaydı
+v19	Zeynebe mesaj gönder	c09/c16	p/b yumuşaması
+v20	Hasan'ı ara	c10	
+v21	Hasana mesaj at	c10	kesmesiz
+v22	doktoru ara	c14	unvan
+v23	Selim Bey'i ara	c14	unvan + ad
+v24	annemi ara	c13	
+v25	Emine Hanım'ı ara	c15	
+v26	Kemal'i ara	YOK	rehberde yok
+v27	Elif'e mesaj yaz	YOK	rehberde yok
+v28	Hüseyin'i ara	YOK	rehberde yok
+v29	babamı ara	YOK	akrabalık, rehberde yok
+v30	Ayşen'i ara	YOK	rehberde yok; Aysel'e bir harf yakın
+v31	Can'ı ara	YOK	kısa ad, rehberde yok
+v32	Selin'i ara	YOK	rehberde yok; Selim'e bir harf yakın

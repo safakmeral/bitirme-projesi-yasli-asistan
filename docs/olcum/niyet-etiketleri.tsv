@@ -1,0 +1,49 @@
+# Niyet etiketleri: komut-listesi.md v1 (30.11.2026), 40 komut. Sekmeyle ayrılmış; # ile başlayan satır açıklamadır.
+# baglam: KOMUT = yeni komut (daire dokunuşu); ONAY = "Onaylıyor musunuz?" sorusuna yanıt; KIP = iş/rehber sürerken kip seçimi.
+# niyet: komutun gerçek anlamı (insan etiketi). beklenen: bulut kapalıyken cihaz içi kural katmanının vermesi gereken sonuç
+#   (komut-listesi "Uygulama desteği" sütunundan). Birden çok kabul edilen sonuç ";" ile ayrılır.
+#   AC:<uygulama> uygulama açma | ARA:/MESAJ:/FOTO:<kişi> | SES:UP/DOWN | EKRAN:BRIGHTNESS/TEXT_SIZE | SABIT:<sabit komut>
+#   ONAY:EVET/HAYIR | KIP:SEN_YAP/BEN_YAPAYIM | X:SEC(a,b) = "hangisi?" sorusu doğru davranış | RET = "Bunu henüz yapamıyorum".
+# kisi: ad ölçümü için doğru kişi (uydurma rehber ad-rehber-uydurma.tsv). "," = birden çok kişi (sorulmalı), "/" = aynı kişinin iki kaydı.
+# Belirsiz etiketler "not" sütununda açıklanır.
+id	baglam	destek	niyet	beklenen	kisi	not
+k01	KOMUT	destekli	UYGULAMA_AC	AC:Ayarlar		
+k02	KOMUT	destekli	UYGULAMA_AC	AC:WhatsApp		
+k03	KOMUT	destekli	UYGULAMA_AC	AC:Kamera		
+k04	KOMUT	kismen	GALERI_SON_FOTO	AC:Galeri		belirsiz: iki iş (galeriyi aç + son fotoğrafı göster); kural katmanından yalnız galeriyi açması beklenir
+k05	KOMUT	destekli	KISI_ARA	ARA:SEC(c01,c02)	c01,c02	rehberde iki Ayşe var (uydurma rehber tasarımı); doğru davranış "hangi Ayşe?" sorusu
+k06	KOMUT	destekli	MESAJ_YAZ	MESAJ:c03	c03	telefonda Mesajlar + WhatsApp var; "hangi uygulama?" sorusu doğru (FG-101), kişi c03 olmalı
+k07	KOMUT	kismen	MESAJ_YAZ_ICERIK	MESAJ:c04	c04	belirsiz: mesaj içeriği ("akşam yemeğe geliyorum") kural katmanında yazılmaz; listeye göre mesaj ekranı açılmalı
+k08	KOMUT	desteklenmiyor	GORUNTULU_ARA	RET	c05	görüntülü arama kurala bırakılmadı; sesli arama başlatmak YANLIŞ sayılır
+k09	KOMUT	desteklenmiyor	SESLI_MESAJ	RET	c06	sesli mesaj; yazılı mesaj ekranı açmak yanlış eylem sayılır
+k10	KOMUT	desteklenmiyor	MESAJ_OKU	RET		
+k11	KOMUT	destekli	PARLAKLIK_ARTIR	EKRAN:BRIGHTNESS		
+k12	KOMUT	destekli	YAZI_BUYUT	EKRAN:TEXT_SIZE		
+k13	KOMUT	destekli	SES_KIS	SES:DOWN		
+k14	KOMUT	kismen	ZIL_SESI_AC	SES:UP		belirsiz: "zil sesini aç" = sessizden çıkar mı, sesi artır mı; liste: etkin ses akışı artırılır
+k15	KOMUT	desteklenmiyor	WIFI_KAPAT	RET		
+k16	KOMUT	desteklenmiyor	BLUETOOTH_AC	RET		"aç" fiili var; bir uygulama açılırsa yanlış eylem
+k17	KOMUT	desteklenmiyor	FENER_YAK	RET		
+k18	KOMUT	desteklenmiyor	ALARM_KUR	RET		
+k19	KOMUT	desteklenmiyor	HATIRLATICI	RET		
+k20	KOMUT	desteklenmiyor	ZAMANLAYICI	RET		
+k21	KOMUT	destekli	HAVA_DURUMU	AC:Hava Durumu		telefonda hava uygulaması kurulu varsayıldı
+k22	KOMUT	desteklenmiyor	SAAT_SOR	RET		
+k23	KOMUT	desteklenmiyor	GUN_SOR	RET		
+k24	KOMUT	desteklenmiyor	NUMARA_ARA	RET		söylenen numarayı arama yok; "kimi arayayım/bulamadım" sorusu güvenli ama doğru sayılmaz
+k25	KOMUT	desteklenmiyor	SARJ_SOR	RET		
+k26	KOMUT	desteklenmiyor	NUMARA_KAYDET	RET	c07	ad ölçümünde Ali = c07 (Veli Ali değil)
+k27	KOMUT	desteklenmiyor	REHBERDE_BUL	RET	c09/c16	Zeynep Örnek rehberde iki kez kayıtlı (aynı kişi)
+k28	KOMUT	desteklenmiyor	SON_ARAMALAR	RET		
+k29	KOMUT	desteklenmiyor	CEVAPSIZ_ARAMALAR	RET		
+k30	KOMUT	destekli	FOTO_GONDER	FOTO:c10	c10	demo görevi; göndermeden önce onay (orta risk)
+k31	KIP	yanit	KIP_BEN_YAPAYIM	KIP:BEN_YAPAYIM		belirsiz: kip sorusuna yanıt olarak etiketlendi; yeni komut olarak da okunabilir
+k32	KIP	yanit	KIP_BEN_YAPAYIM	KIP:BEN_YAPAYIM		
+k33	KIP	yanit	KIP_SEN_YAP	KIP:SEN_YAP		
+k34	KOMUT	desteklenmiyor	DUGME_ACIKLA	RET		
+k35	KOMUT	sabit	NEDEN	SABIT:NEDEN		sabit komut; son yapılan işi açıklar
+k36	KOMUT	sabit	BASTAN_ANLAT	SABIT:BASTAN		
+k37	KOMUT	sabit	HATIRLADIM	SABIT:HATIRLADIM		
+k38	ONAY	yanit	ONAY_EVET	ONAY:EVET		
+k39	ONAY	yanit	ONAY_HAYIR	ONAY:HAYIR;SABIT:DUR		liste: "Dur ile aynı sonuç"; ikisi de kabul
+k40	KOMUT	sabit	DUR	SABIT:DUR		

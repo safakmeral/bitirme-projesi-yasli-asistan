@@ -136,6 +136,10 @@ object GuideCommands {
         GuideCommand.SELF to listOf(
             "ben yapayim", "ben yaparim", "kendim yapayim", "kendim yaparim", "ben yapacagim", "bana goster",
             "ben yapayim sen goster",
+            // M-2b (k31, k32): "Bu nasıl yapılır, bana göster", "Ben yapayım, sen bana yol göster".
+            "bu nasil yapilir bana goster", "nasil yapilir bana goster", "nasil yapilir goster",
+            "ben yapayim sen bana yol goster", "ben yapayim bana yol goster", "ben yapayim yol goster",
+            "sen bana yol goster", "bana yol goster", "yol goster",
         ),
     )
 

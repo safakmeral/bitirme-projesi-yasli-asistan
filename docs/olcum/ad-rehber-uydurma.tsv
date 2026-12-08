@@ -1,0 +1,20 @@
+# Uydurma kişi rehberi (ad eşleştirme ölçümü, 08.12.2026). Tüm adlar ve soyadlar uydurmadır; gerçek kişi yoktur.
+# Tasarım: aynı ad (Ayşe x2), benzer ad (Aysel), akrabalık takma adları (Kızım, Oğlum, Annem), aynı sıfat (Teyze x2),
+# ikinci ad olarak geçen ad (Veli Ali), unvan (Doktor, Hanım) ve aynı kişinin iki kaydı (Zeynep Örnek x2).
+id	ad
+c01	Ayşe Örnek
+c02	Ayşe Nur Deneme
+c03	Mehmet Deneme
+c04	Kızım
+c05	Oğlum
+c06	Fatma Teyze
+c07	Ali Kurmaca
+c08	Veli Ali Sınama
+c09	Zeynep Örnek
+c10	Hasan Uydurma
+c11	Aysel Uydurma
+c12	Fadime Teyze
+c13	Annem
+c14	Doktor Selim
+c15	Emine Hanım
+c16	Zeynep Örnek

@@ -4,6 +4,8 @@
 
 Kaynak: `core/src/main/kotlin/tr/yasliasistan/core/asr/AsrCommandSet.kt` (bu liste ile aynı; değişirse ikisi birlikte değişir).
 
+**v1.1 (08.12.2026, yalnız destek sütunu):** k04 ve k07 "kısmen" → "desteklenmiyor". M-2'de bulunan uyumsuzluk, liste düzeltildi; ölçüm sonuçları v1 etiketleriyle kaldı. Komut metinleri ve kimlikler değişmedi (v2 gerekmez).
+
 **"Uygulama desteği" sütunu (30.11.2026 kod durumu):** bu liste konuşma tanımayı ölçer; komutların bir kısmını uygulama henüz **yapamaz**. Bunlar listede kaldı (tanıma ölçümü için gerekli: sayılar, saatler, özel adlar), ama "desteklenmiyor" diye işaretli ve görev başarısı ölçümüne katılmaz.
 - **destekli**: cihaz içi kural katmanı karşılar (uygulama açma, arama/mesaj ekranı, ses, ayar ekranı, hava uygulaması, demo fotoğraf görevi).
 - **kısmen**: işin bir bölümü yapılır (açıklama satırda).
@@ -18,10 +20,10 @@ Tüm adlar, sayılar ve içerikler **uydurmadır**; kişisel veri yoktur. Sayıl
 | k01 | Ayarları aç | destekli |
 | k02 | WhatsApp'ı aç | destekli |
 | k03 | Kamerayı aç | destekli |
-| k04 | Galeriyi aç ve son fotoğrafı göster | kısmen: galeri açılır; "son fotoğrafı göster" adımı yok |
+| k04 | Galeriyi aç ve son fotoğrafı göster | desteklenmiyor (v1.1): kural katmanı "yapamıyorum" der (uygulama adının yanında başka iş kabul etmez); v1'de "kısmen" yazıyordu |
 | k05 | Ayşe'yi ara | destekli (kişi rehberde olmalı; aramayı kullanıcı başlatır) |
 | k06 | Mehmet'e mesaj gönder | destekli (mesaj ekranı açılır; gönderilmez) |
-| k07 | Kızıma mesaj yaz, akşam yemeğe geliyorum de | kısmen: mesaj ekranı açılır; söylenen içerik yazılmaz |
+| k07 | Kızıma mesaj yaz, akşam yemeğe geliyorum de | desteklenmiyor (v1.1): mesaj metni olan komut dil modeline bırakılır; bulut izni yokken "yapamıyorum"; v1'de "kısmen" yazıyordu |
 | k08 | Oğlumu görüntülü ara | desteklenmiyor (görüntülü arama kurala bırakılmadı) |
 | k09 | Fatma Teyze'ye sesli mesaj gönder | desteklenmiyor |
 | k10 | Son gelen mesajı oku | desteklenmiyor |

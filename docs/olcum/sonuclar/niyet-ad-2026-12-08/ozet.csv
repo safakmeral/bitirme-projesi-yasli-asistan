@@ -1,0 +1,8 @@
+kaynak,n,dogru,soru,kacirma,bos,yanlis,yanlis_dogrudan,yanlis_onayli,yanlis_sabit_yanit,kritik,destekli_n,destekli_dogru,neden_asr,neden_anlama,neden_ad
+referans-metin,40,35,1,4,0,0,0,0,0,0,22,18,0,5,0
+tur1-tts-tiny-temiz,40,24,0,16,0,0,0,0,0,0,22,6,12,4,0
+tur1-tts-tiny-gurultulu,40,21,0,18,0,1,1,0,0,0,22,3,16,3,0
+tur2-insan-tiny,40,22,5,13,0,0,0,0,0,0,22,7,13,5,0
+tur2-insan-base,40,27,3,9,0,1,1,0,0,0,22,11,8,5,0
+tur2-insan-small,40,29,2,8,0,1,1,0,0,0,22,12,6,5,0
+g42-sessizlik-base,40,27,3,9,0,1,1,0,0,0,22,11,8,5,0

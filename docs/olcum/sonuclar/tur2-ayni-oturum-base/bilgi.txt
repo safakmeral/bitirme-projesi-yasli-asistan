@@ -1,0 +1,7 @@
+cihaz=samsung SM-A155F android=16 sdk=36
+cekirdek=8 ram=3669 MB abi=arm64-v8a
+whisper_sistem=WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | DOTPROD = 1 | REPACK = 1 | 
+tts=-
+klip=45 (temiz=40, sessiz=5)
+whisper lib=whisper_v82 ggml-base.bin=141 MB
+ayarlar: motorlar=ggml-base.bin tts=false klasor=true(asr-veri) kosullar=temiz+sessiz komut=40 sessiz=5 snr=5.0 dB audioCtx=[0] threads=[0] beam=[1] vad=true

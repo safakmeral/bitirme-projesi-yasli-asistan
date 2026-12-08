@@ -1,0 +1,3 @@
+cihaz=samsung SM-A155F android=16 sdk=36
+kip=canli-mikrofon (A2-5b) calistirma=tur2-canli-sistem-ucak baslangic=1 komut=40 sessiz=5
+sure sutunu: tanıyıcının konuşma sonu olayından son metne kadar (ms); ses suresi: konuşma başı-sonu olayları arası (tahmin)
